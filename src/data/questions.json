@@ -1,0 +1,5661 @@
+{
+  "title": "Ngân hàng Pháp luật đại cương (Bùi Phong Đẹp Trai)",
+  "chapters": [
+    {
+      "id": 1,
+      "title": "Chương 1: Một số vấn đề cơ bản về Nhà nước",
+      "count": 24
+    },
+    {
+      "id": 2,
+      "title": "Chương 2: Một số vấn đề chung về Pháp luật",
+      "count": 66
+    },
+    {
+      "id": 3,
+      "title": "Chương 3: Luật Hiến pháp",
+      "count": 39
+    },
+    {
+      "id": 4,
+      "title": "Chương 4: Luật Hành chính",
+      "count": 12
+    },
+    {
+      "id": 5,
+      "title": "Chương 5: Luật Phòng, chống tham nhũng",
+      "count": 8
+    },
+    {
+      "id": 6,
+      "title": "Chương 6: Luật Dân sự - Hôn nhân & Gia đình",
+      "count": 31
+    },
+    {
+      "id": 7,
+      "title": "Chương 7: Luật Hình sự",
+      "count": 20
+    },
+    {
+      "id": 8,
+      "title": "Chương 8: Luật Lao động",
+      "count": 15
+    }
+  ],
+  "total": 215,
+  "questions": [
+    {
+      "id": "ch4_q1_n23",
+      "chapter": 4,
+      "chapterTitle": "Chương 4: Luật Hành chính",
+      "num": "23",
+      "question": "Thành phần của quan hệ pháp luật hành chính gồm:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Chủ thể, nội dung, khách thể"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "Quan hệ pháp luật hành chính gồm 3 thành phần: Chủ thể (bên mang quyền lực hành chính và bên đối tượng quản lý), Nội dung (quyền và nghĩa vụ hành chính) và Khách thể (trật tự quản lý hành chính nhà nước)."
+    },
+    {
+      "id": "ch5_q2_n24",
+      "chapter": 5,
+      "chapterTitle": "Chương 5: Luật Phòng, chống tham nhũng",
+      "num": "24",
+      "question": "Theo quy định của Luật Phòng, chống tham nhũng năm 2018 thì tham nhũng là...?",
+      "options": [
+        {
+          "letter": "C",
+          "text": "Tham nhũng là hành vi của người có chức vụ, quyền hạn đã lợi dụng chức vụ, quyền hạn đó vì vụ lợi."
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "Theo khoản 1 Điều 3 Luật Phòng, chống tham nhũng 2018 (hiệu lực từ 01/07/2019), tham nhũng hội đủ 3 dấu hiệu: chủ thể là người có chức vụ, quyền hạn + hành vi lợi dụng chức vụ, quyền hạn đó + mục đích vì vụ lợi."
+    },
+    {
+      "id": "ch5_q3_n25",
+      "chapter": 5,
+      "chapterTitle": "Chương 5: Luật Phòng, chống tham nhũng",
+      "num": "25",
+      "question": "Theo Luật Phòng, chống tham nhũng, khi phát hiện có dấu hiệu tham nhũng trong cơ quan, tổ chức, đơn vị thì cán bộ, công chức, viên chức phải báo cáo với ai?",
+      "options": [
+        {
+          "letter": "B",
+          "text": "Báo cáo ngay với người đứng đầu cơ quan, tổ chức, đơn vị đó; trường hợp người đứng đầu cơ quan, tổ chức, đơn vị có liên quan đến hành vi tham nhũng thì phải báo cáo với người đứng đầu cơ quan, tổ chức, đơn vị có thẩm quyền quản lý cán bộ."
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "Để xử lý đúng thẩm quyền và tránh bao che, cán bộ, công chức, viên chức phải báo cáo ngay cho người đứng đầu cơ quan, đơn vị mình; trường hợp người đứng đầu có liên quan thì báo cáo lên người đứng đầu cơ quan, đơn vị có thẩm quyền quản lý cán bộ."
+    },
+    {
+      "id": "ch1_q4_n1",
+      "chapter": 1,
+      "chapterTitle": "Chương 1: Một số vấn đề cơ bản về Nhà nước",
+      "num": "1",
+      "question": "Tổ chức thị tộc là:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Một xã hội độc lập"
+        },
+        {
+          "letter": "B",
+          "text": "Một tổ chức độc lập"
+        },
+        {
+          "letter": "C",
+          "text": "Cộng đồng người có cùng quan hệ huyết thống"
+        },
+        {
+          "letter": "D",
+          "text": "Một tập đoàn người không cùng quan hệ huyết thống"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": "Trong xã hội cộng sản nguyên thủy (chưa có Nhà nước), tế bào tổ chức xã hội là thị tộc — cộng đồng người gắn kết tự nhiên dựa trên quan hệ huyết thống, sống quây quần và lao động chung."
+    },
+    {
+      "id": "ch1_q5_n6",
+      "chapter": 1,
+      "chapterTitle": "Chương 1: Một số vấn đề cơ bản về Nhà nước",
+      "num": "6",
+      "question": "Tổ chức có quyền lực công là:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Công ty"
+        },
+        {
+          "letter": "B",
+          "text": "Đoàn thanh niên cộng sản HCM"
+        },
+        {
+          "letter": "C",
+          "text": "Các tổ chức xã hội"
+        },
+        {
+          "letter": "D",
+          "text": "Nhà nước"
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "Thiết lập quyền lực công cộng đặc biệt (tách rời khỏi xã hội và nắm bộ máy cưỡng chế chuyên nghiệp như quân đội, cảnh sát, nhà tù) là dấu hiệu đặc trưng riêng có của Nhà nước, khác với tổ chức thị tộc hay tổ chức xã hội thông thường."
+    },
+    {
+      "id": "ch3_q6_n21",
+      "chapter": 3,
+      "chapterTitle": "Chương 3: Luật Hiến pháp",
+      "num": "21",
+      "question": "Tướng lĩnh quân đội/công an được bầu hay bổ nhiệm bởi:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Tổng bí thư Đảng"
+        },
+        {
+          "letter": "B",
+          "text": "Chủ tịch nước"
+        },
+        {
+          "letter": "C",
+          "text": "Chủ tịch Quốc hội"
+        },
+        {
+          "letter": "D",
+          "text": "Quốc hội"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": "Theo Điều 88 Hiến pháp 2013, Chủ tịch nước thống lĩnh lực lượng vũ trang nhân dân, giữ chức Chủ tịch Hội đồng Quốc phòng và An ninh, có thẩm quyền phong, thăng, giáng, tước quân hàm cấp tướng, chuẩn đô đốc, phó đô đốc, đô đốc hải quân."
+    },
+    {
+      "id": "ch3_q7_n27",
+      "chapter": 3,
+      "chapterTitle": "Chương 3: Luật Hiến pháp",
+      "num": "27",
+      "question": "Theo quy định của Hiến pháp 2013, người có quyền công bố Hiến pháp, luật là:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Chủ tịch Quốc hội"
+        },
+        {
+          "letter": "B",
+          "text": "Chủ tịch nước"
+        },
+        {
+          "letter": "C",
+          "text": "Tổng bí thư"
+        },
+        {
+          "letter": "D",
+          "text": "Thủ tướng Chính phủ"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": "Theo Điều 88 Hiến pháp 2013, sau khi Quốc hội thông qua Hiến pháp và luật (hoặc UBTVQH thông qua pháp lệnh), Chủ tịch nước là chủ thể thực hiện quyền công bố Hiến pháp, luật, pháp lệnh."
+    },
+    {
+      "id": "ch2_q8_n28",
+      "chapter": 2,
+      "chapterTitle": "Chương 2: Một số vấn đề chung về Pháp luật",
+      "num": "28",
+      "question": "Tuân thủ pháp luật là một hình thức thực hiện pháp luật, trong đó:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Các chủ thể pháp luật tiến hành những hoạt động mà pháp luật không cấm"
+        },
+        {
+          "letter": "B",
+          "text": "Các chủ thể pháp luật kiềm chế không tiến hành những hành vi mà pháp luật ngăn cấm"
+        },
+        {
+          "letter": "C",
+          "text": "Các chủ thể pháp luật thực hiện nghĩa vụ pháp lý của mình bằng hành động tích cực"
+        },
+        {
+          "letter": "D",
+          "text": "Các chủ thể pháp luật thực hiện quyền của mình do pháp luật quy định"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": "Có 4 hình thức thực hiện pháp luật: Tuân thủ (kiềm chế KHÔNG làm điều luật cấm — hành vi thụ động), Thi hành (chủ động làm điều luật bắt buộc), Sử dụng (thực hiện quyền cho phép) và Áp dụng (cơ quan có thẩm quyền giải quyết)."
+    },
+    {
+      "id": "ch2_q9_n35",
+      "chapter": 2,
+      "chapterTitle": "Chương 2: Một số vấn đề chung về Pháp luật",
+      "num": "35",
+      "question": "Trong mối quan hệ giữa pháp luật và kinh tế thì:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Pháp luật là yếu tố quyết định kinh tế"
+        },
+        {
+          "letter": "B",
+          "text": "Kinh tế là yếu tố quyết định pháp luật"
+        },
+        {
+          "letter": "C",
+          "text": "Pháp luật là yếu tố quyết định kinh tế nhưng kinh tế có tính độc lập tương đối tác động trở lại pháp luật"
+        },
+        {
+          "letter": "D",
+          "text": "Kinh tế là yếu tố quyết định pháp luật nhưng pháp luật có tính độc lập tương đối tác động trở lại kinh tế"
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "Theo học thuyết Mác – Lênin, kinh tế (cơ sở hạ tầng) đóng vai trò quyết định sự ra đời, nội dung và biến đổi của pháp luật; đồng thời pháp luật (kiến trúc thượng tầng) có tính độc lập tương đối, tác động trở lại thúc đẩy hoặc kìm hãm kinh tế."
+    },
+    {
+      "id": "ch2_q10_n36",
+      "chapter": 2,
+      "chapterTitle": "Chương 2: Một số vấn đề chung về Pháp luật",
+      "num": "36",
+      "question": "Tính giai cấp của pháp luật thể hiện ở chỗ:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Pháp luật là sản phẩm của xã hội có giai cấp"
+        },
+        {
+          "letter": "B",
+          "text": "Pháp luật là ý chí của giai cấp thống trị"
+        },
+        {
+          "letter": "C",
+          "text": "Pháp luật là công cụ để điều chỉnh các mối quan hệ giai cấp"
+        },
+        {
+          "letter": "D",
+          "text": "Đều đúng"
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "Tính giai cấp của pháp luật thể hiện toàn diện trên cả 3 mặt: chỉ nảy sinh trong xã hội có giai cấp, phản ánh ý chí của giai cấp thống trị được đề lên thành luật và là công cụ điều chỉnh quan hệ giai cấp phục vụ lợi ích giai cấp cầm quyền."
+    },
+    {
+      "id": "ch2_q11_n39",
+      "chapter": 2,
+      "chapterTitle": "Chương 2: Một số vấn đề chung về Pháp luật",
+      "num": "39",
+      "question": "Thời điểm năng lực pháp luật và năng lực hành vi của pháp nhân được nhà nước công nhận là:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Cùng một thời điểm"
+        },
+        {
+          "letter": "B",
+          "text": "Năng lực pháp luật được công nhận trước năng lực hành vi"
+        },
+        {
+          "letter": "C",
+          "text": "Năng lực hành vi công nhận trước năng lực pháp luật"
+        },
+        {
+          "letter": "D",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "Khác với cá nhân, pháp nhân (doanh nghiệp, cơ quan, tổ chức...) có năng lực pháp luật và năng lực hành vi phát sinh cùng một thời điểm (kể từ khi được Nhà nước cho phép thành lập/công nhận) và chấm dứt cùng lúc khi giải thể."
+    },
+    {
+      "id": "ch2_q12_n41",
+      "chapter": 2,
+      "chapterTitle": "Chương 2: Một số vấn đề chung về Pháp luật",
+      "num": "41",
+      "question": "Thời điểm năng lực pháp luật và năng lực hành vi của cá nhân được nhà nước công nhận là:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Cùng một thời điểm"
+        },
+        {
+          "letter": "B",
+          "text": "Năng lực pháp luật được công nhận trước năng lực hành vi"
+        },
+        {
+          "letter": "C",
+          "text": "Năng lực hành vi được công nhận trước năng lực pháp luật"
+        },
+        {
+          "letter": "D",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": "Ở cá nhân, năng lực pháp luật có ngay từ khi sinh ra (vì vậy được công nhận trước), còn năng lực hành vi chỉ hình thành và hoàn thiện dần theo độ tuổi và khả năng nhận thức, làm chủ hành vi."
+    },
+    {
+      "id": "ch2_q13_n57",
+      "chapter": 2,
+      "chapterTitle": "Chương 2: Một số vấn đề chung về Pháp luật",
+      "num": "57",
+      "question": "Thi hành pháp luật là một hình thức thực hiện pháp luật, trong đó:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Các chủ thể pháp luật thực hiện nghĩa vụ pháp lý của mình bằng hành động tích cực"
+        },
+        {
+          "letter": "B",
+          "text": "Các chủ thể pháp luật tiến hành những hoạt động mà pháp luật cấm"
+        },
+        {
+          "letter": "C",
+          "text": "Các chủ thể pháp luật kiềm chế không tiến hành những hành động mà pháp luật ngăn cấm"
+        },
+        {
+          "letter": "D",
+          "text": "Các chủ thể pháp luật thực hiện quyền chủ thể của mình do pháp luật quy định"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "Thi hành pháp luật (chấp hành pháp luật) là việc chủ thể chủ động thực hiện nghĩa vụ pháp lý của mình bằng hành động tích cực (ví dụ: nộp thuế, thực hiện nghĩa vụ quân sự). Trái ngược với Tuân thủ là kiềm chế không làm điều cấm."
+    },
+    {
+      "id": "ch2_q14_n58",
+      "chapter": 2,
+      "chapterTitle": "Chương 2: Một số vấn đề chung về Pháp luật",
+      "num": "58",
+      "question": "Trong khoa học pháp lý có bao nhiêu hình thức lỗi:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "2"
+        },
+        {
+          "letter": "B",
+          "text": "3"
+        },
+        {
+          "letter": "C",
+          "text": "4"
+        },
+        {
+          "letter": "D",
+          "text": "5"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "Khoa học pháp lý phân chia thành 2 hình thức lỗi: Lỗi cố ý (gồm cố ý trực tiếp và cố ý gián tiếp) và Lỗi vô ý (gồm vô ý vì quá tự tin và vô ý do cẩu thả).\n💡 Ghi chú trong đề: Gồm lỗi cố ý và lỗi vô ý."
+    },
+    {
+      "id": "ch2_q15_n59",
+      "chapter": 2,
+      "chapterTitle": "Chương 2: Một số vấn đề chung về Pháp luật",
+      "num": "59",
+      "question": "Tính quy phạm phổ biến là đặc trưng của:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Pháp luật"
+        },
+        {
+          "letter": "B",
+          "text": "Đạo đức"
+        },
+        {
+          "letter": "C",
+          "text": "Tôn giáo"
+        },
+        {
+          "letter": "D",
+          "text": "Tổ chức xã hội"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "Pháp luật có 5 đặc trưng cơ bản, đứng đầu là tính quyền lực nhà nước và tính quy phạm phổ biến — tạo ra khuôn mẫu xử sự chung áp dụng cho mọi cá nhân, tổ chức trong hoàn cảnh dự liệu trên toàn lãnh thổ."
+    },
+    {
+      "id": "ch2_q16_n75",
+      "chapter": 2,
+      "chapterTitle": "Chương 2: Một số vấn đề chung về Pháp luật",
+      "num": "75",
+      "question": "Thông thường vi phạm pháp luật được phân thành các loại:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Tội phạm và vi phạm pháp luật khác"
+        },
+        {
+          "letter": "B",
+          "text": "Vi phạm pháp luật hình sự; vi phạm pháp luật dân sự; vi phạm pháp luật hành chính và vi phạm kỷ luật"
+        },
+        {
+          "letter": "C",
+          "text": "Tùy thuộc mức độ nguy hiểm của hành vi"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": "Căn cứ tính chất, mức độ nguy hiểm cho xã hội và khách thể bị xâm hại, vi phạm pháp luật chia thành 4 loại: vi phạm hình sự (tội phạm), vi phạm dân sự, vi phạm hành chính và vi phạm kỷ luật."
+    },
+    {
+      "id": "ch2_q17_n89",
+      "chapter": 2,
+      "chapterTitle": "Chương 2: Một số vấn đề chung về Pháp luật",
+      "num": "89",
+      "question": "Trong các yếu tố cấu thành hệ thống pháp luật, yếu tố được xem là đơn vị nhỏ nhất trong hệ thống pháp luật là?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Quy phạm pháp luật"
+        },
+        {
+          "letter": "B",
+          "text": "Chế định pháp luật"
+        },
+        {
+          "letter": "C",
+          "text": "Ngành luật"
+        },
+        {
+          "letter": "D",
+          "text": "Tất cả đều đúng"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "Cấu trúc bên trong của hệ thống pháp luật từ lớn đến nhỏ gồm: Hệ thống pháp luật → Ngành luật → Chế định pháp luật → Quy phạm pháp luật (tế bào/đơn vị nhỏ nhất mang đầy đủ bộ phận Giả định – Quy định – Chế tài)."
+    },
+    {
+      "id": "ch6_q18_n100",
+      "chapter": 6,
+      "chapterTitle": "Chương 6: Luật Dân sự - Hôn nhân & Gia đình",
+      "num": "100",
+      "question": "Trong các quan hệ pháp luật dân sự:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Các bên bình đẳng về địa vị pháp lý"
+        },
+        {
+          "letter": "B",
+          "text": "Các bên không bình đẳng về địa vị pháp lý"
+        },
+        {
+          "letter": "C",
+          "text": "Tùy từng trường hợp mà các bên bình đẳng hoặc không bình đẳng về địa vị pháp lý"
+        },
+        {
+          "letter": "D",
+          "text": "Cả A, B, C đều sai"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "Phương pháp điều chỉnh đặc trưng của Luật Dân sự là bình đẳng, tự nguyện, tự thỏa thuận và tự định đoạt: mọi chủ thể tham gia (kể cả Nhà nước khi giao dịch dân sự) đều bình đẳng về địa vị pháp lý."
+    },
+    {
+      "id": "ch7_q19_n115",
+      "chapter": 7,
+      "chapterTitle": "Chương 7: Luật Hình sự",
+      "num": "115",
+      "question": "Trách nhiệm hình sự là trách nhiệm pháp lý do:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Tòa án áp dụng đối với chủ thể vi phạm hình sự"
+        },
+        {
+          "letter": "B",
+          "text": "Viện kiểm sát áp dụng đối với chủ thể vi phạm hình sự"
+        },
+        {
+          "letter": "C",
+          "text": "Công an áp dụng đối với chủ thể vi phạm hình sự"
+        },
+        {
+          "letter": "D",
+          "text": "Chính phủ áp dụng đối với chủ thể vi phạm hình sự"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "Trách nhiệm hình sự là trách nhiệm pháp lý nghiêm khắc nhất, chỉ do Tòa án nhân danh Nhà nước xét xử và áp dụng đối với chủ thể thực hiện hành vi phạm tội theo Bộ luật Hình sự."
+    },
+    {
+      "id": "ch7_q20_n117",
+      "chapter": 7,
+      "chapterTitle": "Chương 7: Luật Hình sự",
+      "num": "117",
+      "question": "Tội phạm ít nghiêm trọng là tội phạm có khung hình phạt:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Cao nhất là 7 năm tù"
+        },
+        {
+          "letter": "B",
+          "text": "Cao nhất là 3 năm tù"
+        },
+        {
+          "letter": "C",
+          "text": "Cao nhất là 15 năm tù"
+        },
+        {
+          "letter": "D",
+          "text": "Trên 15 năm tù"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": "Theo Điều 9 Bộ luật Hình sự 2015, tội phạm ít nghiêm trọng có mức cao nhất của khung hình phạt là phạt tiền, phạt cải tạo không giam giữ hoặc phạt tù đến 3 năm. (Lưu ý đề gốc ghi chú: bản in cũ nhầm 7 năm tù, đáp án đúng theo luật là cao nhất 3 năm tù).\n💡 Ghi chú trong đề: Trong bản gốc in nhầm 7 năm tù, đáp án chuẩn theo Bộ luật Hình sự là cao nhất đến 3 năm tù."
+    },
+    {
+      "id": "ch7_q21_n118",
+      "chapter": 7,
+      "chapterTitle": "Chương 7: Luật Hình sự",
+      "num": "118",
+      "question": "Tội danh được quy định trong Luật Hình sự là một trong những dấu hiệu xác định:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Tính nguy hiểm cho xã hội"
+        },
+        {
+          "letter": "B",
+          "text": "Tính có lỗi của chủ thể hành vi vi phạm"
+        },
+        {
+          "letter": "C",
+          "text": "Tính trái pháp luật hình sự"
+        },
+        {
+          "letter": "D",
+          "text": "Tính chịu hình phạt"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": "Tội phạm có 5 đặc trưng, trong đó 'tính trái pháp luật hình sự' thể hiện nguyên tắc hành vi chỉ bị coi là tội phạm khi được quy định cụ thể thành tội danh và hình phạt trong Bộ luật Hình sự."
+    },
+    {
+      "id": "ch7_q22_n123",
+      "chapter": 7,
+      "chapterTitle": "Chương 7: Luật Hình sự",
+      "num": "123",
+      "question": "Tội phạm đặc biệt nghiêm trọng là tội phạm có khung hình phạt:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Cao nhất là 7 năm tù"
+        },
+        {
+          "letter": "B",
+          "text": "Cao nhất là 3 năm tù"
+        },
+        {
+          "letter": "C",
+          "text": "Cao nhất là 15 năm tù"
+        },
+        {
+          "letter": "D",
+          "text": "Trên 15 năm tù"
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "Theo Điều 9 BLHS 2015, mức cao nhất khung hình phạt của 4 loại tội phạm lần lượt là: Ít nghiêm trọng (≤ 3 năm), Nghiêm trọng (> 3–7 năm), Rất nghiêm trọng (> 7–15 năm) và Đặc biệt nghiêm trọng (> 15–20 năm, chung thân hoặc tử hình).\n💡 Ghi chú trong đề: Từ trên 15 năm đến 20 năm, chung thân hoặc tử hình."
+    },
+    {
+      "id": "ch8_q23_n136",
+      "chapter": 8,
+      "chapterTitle": "Chương 8: Luật Lao động",
+      "num": "136",
+      "question": "Tiền lương là một chế định của ngành luật?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Dân sự"
+        },
+        {
+          "letter": "B",
+          "text": "Hành chính"
+        },
+        {
+          "letter": "C",
+          "text": "Bảo hiểm xã hội"
+        },
+        {
+          "letter": "D",
+          "text": "Lao động"
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "Tiền lương, hợp đồng lao động, thời giờ làm việc – nghỉ ngơi và kỷ luật lao động là những chế định nòng cốt thuộc ngành Luật Lao động (Bộ luật Lao động 2019)."
+    },
+    {
+      "id": "ch8_q24_n140",
+      "chapter": 8,
+      "chapterTitle": "Chương 8: Luật Lao động",
+      "num": "140",
+      "question": "Hình thức của thỏa ước lao động tập thể là thỏa thuận bằng văn bản giữa tập thể người lao động với người sử dụng lao động về điều kiện lao động và sử dụng lao động, quyền và nghĩa vụ của hai bên trong quan hệ lao động?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Bằng văn bản"
+        },
+        {
+          "letter": "B",
+          "text": "Bằng lời nói"
+        },
+        {
+          "letter": "C",
+          "text": "Cả A & B đều đúng"
+        },
+        {
+          "letter": "D",
+          "text": "Cả A & B đều sai"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "Theo Bộ luật Lao động 2019, thỏa ước lao động tập thể là văn bản thỏa thuận giữa tập thể người lao động và người sử dụng lao động nhằm bảo đảm giá trị pháp lý thống nhất, bắt buộc lập bằng văn bản."
+    },
+    {
+      "id": "ch3_q25_n14",
+      "chapter": 3,
+      "chapterTitle": "Chương 3: Luật Hiến pháp",
+      "num": "14",
+      "question": "Theo Hiến pháp năm 2013, Đảng Cộng sản Việt Nam là:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Là lực lượng lãnh đạo Nhà nước và xã hội"
+        },
+        {
+          "letter": "B",
+          "text": "Là đơn vị lãnh đạo Nhà nước và xã hội"
+        },
+        {
+          "letter": "C",
+          "text": "Là tổ chức lãnh đạo Nhà nước và xã hội"
+        },
+        {
+          "letter": "D",
+          "text": "Là lực lượng trung thành lãnh đạo Nhà nước và xã hội"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "Khoản 1 Điều 4 Hiến pháp 2013 khẳng định chính xác: Đảng Cộng sản Việt Nam — đội tiên phong của giai cấp công nhân, nhân dân lao động và dân tộc Việt Nam — 'là lực lượng lãnh đạo Nhà nước và xã hội'."
+    },
+    {
+      "id": "ch3_q26_n44",
+      "chapter": 3,
+      "chapterTitle": "Chương 3: Luật Hiến pháp",
+      "num": "44",
+      "question": "Theo Hiến pháp năm 2013, chủ thể nào giám sát tối cao đối với hoạt động của Nhà nước?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Mặt trận Tổ quốc"
+        },
+        {
+          "letter": "B",
+          "text": "Quốc hội"
+        },
+        {
+          "letter": "C",
+          "text": "Chính phủ"
+        },
+        {
+          "letter": "D",
+          "text": "Đảng Cộng sản Việt Nam"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": "Quốc hội là cơ quan quyền lực nhà nước cao nhất, thực hiện 3 quyền lớn: Lập hiến – lập pháp; Quyết định các vấn đề quan trọng của đất nước; Giám sát tối cao đối với toàn bộ hoạt động của Nhà nước."
+    },
+    {
+      "id": "ch3_q27_n45",
+      "chapter": 3,
+      "chapterTitle": "Chương 3: Luật Hiến pháp",
+      "num": "45",
+      "question": "Theo Hiến pháp năm 2013, Quốc hội là?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Tổ chức quyền lực nhà nước cao nhất của nước CHXHCNVN"
+        },
+        {
+          "letter": "B",
+          "text": "Cơ quan hành chính nhà nước cao nhất của nước CHXHCNVN"
+        },
+        {
+          "letter": "C",
+          "text": "Cơ quan đại biểu cao nhất của dân tộc Việt Nam"
+        },
+        {
+          "letter": "D",
+          "text": "Cơ quan đại biểu cao nhất của Nhân dân, cơ quan quyền lực nhà nước cao nhất của nước CHXHCNVN"
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "Điều 69 Hiến pháp 2013 quy định nguyên văn: 'Quốc hội là cơ quan đại biểu cao nhất của Nhân dân, cơ quan quyền lực nhà nước cao nhất của nước Cộng hòa xã hội chủ nghĩa Việt Nam.'"
+    },
+    {
+      "id": "ch3_q28_n46",
+      "chapter": 3,
+      "chapterTitle": "Chương 3: Luật Hiến pháp",
+      "num": "46",
+      "question": "Theo Hiến pháp năm 2013, Chính phủ là?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Cơ quan hành chính nhà nước cao nhất của cơ quan quyền lực nhà nước cao nhất"
+        },
+        {
+          "letter": "B",
+          "text": "Cơ quan chấp hành của Quốc hội"
+        },
+        {
+          "letter": "C",
+          "text": "Cơ quan hành chính nhà nước cao nhất của nước CHXHCNVN"
+        },
+        {
+          "letter": "D",
+          "text": "Đáp án B và C đúng"
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "Điều 94 Hiến pháp 2013 xác định Chính phủ vừa là cơ quan hành chính nhà nước cao nhất thực hiện quyền hành pháp (C), vừa là cơ quan chấp hành của Quốc hội (B) → Đáp án B và C đúng."
+    },
+    {
+      "id": "ch3_q29_n51",
+      "chapter": 3,
+      "chapterTitle": "Chương 3: Luật Hiến pháp",
+      "num": "51",
+      "question": "Theo Hiến pháp năm 2013, cấp chính quyền địa phương gồm?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Hội đồng nhân dân và Ủy ban nhân dân"
+        },
+        {
+          "letter": "B",
+          "text": "Quốc hội và Chính phủ"
+        },
+        {
+          "letter": "C",
+          "text": "Ủy ban nhân dân và các sở, phòng, ban"
+        },
+        {
+          "letter": "D",
+          "text": "Tất cả đáp án trên đều sai"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "Điều 111 Hiến pháp 2013 quy định cấp chính quyền địa phương gồm có Hội đồng nhân dân (cơ quan quyền lực ở địa phương) và Ủy ban nhân dân (cơ quan chấp hành của HĐND và cơ quan hành chính ở địa phương)."
+    },
+    {
+      "id": "ch3_q30_n43",
+      "chapter": 3,
+      "chapterTitle": "Chương 3: Luật Hiến pháp",
+      "num": "43",
+      "question": "Theo Hiến pháp năm 2013, nhiệm kỳ của Quốc hội là?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "3 năm"
+        },
+        {
+          "letter": "B",
+          "text": "4 năm"
+        },
+        {
+          "letter": "C",
+          "text": "5 năm"
+        },
+        {
+          "letter": "D",
+          "text": "6 năm"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": "Theo Điều 71 Hiến pháp 2013, nhiệm kỳ của mỗi khóa Quốc hội là 5 năm (kể từ ngày khai mạc kỳ họp thứ nhất Quốc hội khóa đó đến ngày khai mạc kỳ họp thứ nhất Quốc hội khóa sau)."
+    },
+    {
+      "id": "ch4_q31_n17",
+      "chapter": 4,
+      "chapterTitle": "Chương 4: Luật Hành chính",
+      "num": "17",
+      "question": "Thành phần của quan hệ pháp luật hành chính gồm:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Chủ thể, nội dung, khách thể"
+        },
+        {
+          "letter": "B",
+          "text": "Chủ thể, mặt khách quan, khách thể"
+        },
+        {
+          "letter": "C",
+          "text": "Chủ thể, mặt chủ quan, khách thể"
+        },
+        {
+          "letter": "D",
+          "text": "Chủ thể, mặt khách quan, mặt chủ quan, khách thể"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "Mọi quan hệ pháp luật hành chính đều cấu thành từ 3 yếu tố: Chủ thể, Nội dung (quyền và nghĩa vụ pháp lý hành chính) và Khách thể (trật tự quản lý hành chính). Tránh nhầm với 4 yếu tố cấu thành vi phạm."
+    },
+    {
+      "id": "ch5_q32_n21",
+      "chapter": 5,
+      "chapterTitle": "Chương 5: Luật Phòng, chống tham nhũng",
+      "num": "21",
+      "question": "Theo Luật Phòng, chống tham nhũng, khi phát hiện dấu hiệu tham nhũng trong cơ quan, tổ chức, đơn vị thì cán bộ, công chức, viên chức phải báo cáo với?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Báo cáo ngay cho cơ quan thanh tra"
+        },
+        {
+          "letter": "B",
+          "text": "Báo ngay với người đứng đầu cơ quan, tổ chức, đơn vị đó; trường hợp người đứng đầu cơ quan, tổ chức, đơn vị có liên quan đến hành vi tham nhũng thì phải báo với người đứng đầu cơ quan, tổ chức, đơn vị có thẩm quyền quản lý cán bộ"
+        },
+        {
+          "letter": "C",
+          "text": "Báo ngay cho cơ quan cảnh sát điều tra"
+        },
+        {
+          "letter": "D",
+          "text": "Báo ngay cho lãnh đạo trực tiếp của mình"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": "Cán bộ, công chức, viên chức phải báo ngay với người đứng đầu cơ quan, tổ chức, đơn vị mình; nếu người đứng đầu liên quan đến hành vi tham nhũng thì báo với người đứng đầu cấp có thẩm quyền quản lý cán bộ đó."
+    },
+    {
+      "id": "ch8_q33_n30",
+      "chapter": 8,
+      "chapterTitle": "Chương 8: Luật Lao động",
+      "num": "30",
+      "question": "Thời gian nghỉ hàng năm của người lao động làm công việc nặng nhọc, độc hại?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "10 ngày"
+        },
+        {
+          "letter": "B",
+          "text": "12 ngày"
+        },
+        {
+          "letter": "C",
+          "text": "14 ngày"
+        },
+        {
+          "letter": "D",
+          "text": "16 ngày"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": "Bộ luật Lao động 2019 (Điều 113) quy định phép năm nguyên lương cho người làm đủ 12 tháng: 12 ngày (bình thường), 14 ngày (nặng nhọc, độc hại, nguy hiểm hoặc người chưa thành niên/khuyết tật), 16 ngày (đặc biệt nặng nhọc, độc hại)."
+    },
+    {
+      "id": "ch8_q34_n34",
+      "chapter": 8,
+      "chapterTitle": "Chương 8: Luật Lao động",
+      "num": "34",
+      "question": "Theo quy định của pháp luật lao động, độ tuổi lao động tối thiểu là bao nhiêu?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Từ đủ 15 tuổi"
+        },
+        {
+          "letter": "B",
+          "text": "Từ đủ 16 tuổi"
+        },
+        {
+          "letter": "C",
+          "text": "Từ đủ 17 tuổi"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "Khoản 1 Điều 3 Bộ luật Lao động 2019 quy định độ tuổi lao động tối thiểu của người lao động là từ đủ 15 tuổi trở lên (trừ một số công việc nhẹ đặc thù theo danh mục của Bộ LĐTBXH)."
+    },
+    {
+      "id": "ch7_q35_n35",
+      "chapter": 7,
+      "chapterTitle": "Chương 7: Luật Hình sự",
+      "num": "35",
+      "question": "Theo quy định trong Bộ luật Hình sự Việt Nam năm 2015, người từ đủ bao nhiêu tuổi phải chịu trách nhiệm hình sự về mọi tội phạm, trừ những tội mà bộ luật này có quy định khác?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "13"
+        },
+        {
+          "letter": "B",
+          "text": "14"
+        },
+        {
+          "letter": "C",
+          "text": "15"
+        },
+        {
+          "letter": "D",
+          "text": "16"
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "Theo Điều 12 BLHS 2015: Người từ đủ 16 tuổi trở lên phải chịu trách nhiệm hình sự về mọi tội phạm (trừ tội có quy định riêng); từ đủ 14 đến dưới 16 tuổi chỉ chịu TNHS với một số tội rất nghiêm trọng, đặc biệt nghiêm trọng do cố ý."
+    },
+    {
+      "id": "ch7_q36_n36",
+      "chapter": 7,
+      "chapterTitle": "Chương 7: Luật Hình sự",
+      "num": "36",
+      "question": "Theo quy định của pháp luật hình sự, hành vi nguy hiểm cho xã hội là hành vi?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Gây thiệt hại cho xã hội hoặc đe dọa gây thiệt hại đáng kể cho xã hội"
+        },
+        {
+          "letter": "B",
+          "text": "Gây thiệt hại lợi ích của xã hội"
+        },
+        {
+          "letter": "C",
+          "text": "Gây hoảng loạn về tinh thần cho mọi người"
+        },
+        {
+          "letter": "D",
+          "text": "Trái quy định của pháp luật"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "Tính nguy hiểm cho xã hội (gây thiệt hại hoặc đe dọa gây thiệt hại đáng kể cho các quan hệ xã hội được BLHS bảo vệ) là đặc trưng vật chất cơ bản nhất phân biệt tội phạm với các vi phạm pháp luật khác."
+    },
+    {
+      "id": "ch7_q37_n37",
+      "chapter": 7,
+      "chapterTitle": "Chương 7: Luật Hình sự",
+      "num": "37",
+      "question": "Tội phạm là?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Hành vi vi phạm pháp luật"
+        },
+        {
+          "letter": "B",
+          "text": "Hành vi vi phạm pháp luật hình sự, dân sự hoặc hành chính"
+        },
+        {
+          "letter": "C",
+          "text": "Người có hành vi gây hại cho xã hội"
+        },
+        {
+          "letter": "D",
+          "text": "Hành vi nguy hiểm cho xã hội, trái pháp luật hình sự và theo quy định của Bộ luật Hình sự phải bị xử lý hình sự"
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "Theo khoản 1 Điều 8 BLHS 2015, tội phạm hội đủ các dấu hiệu: hành vi nguy hiểm cho xã hội, được quy định trong BLHS (trái pháp luật hình sự), có lỗi, do người có năng lực TNHS hoặc pháp nhân thương mại thực hiện và phải bị xử lý hình sự."
+    },
+    {
+      "id": "ch7_q38_n40",
+      "chapter": 7,
+      "chapterTitle": "Chương 7: Luật Hình sự",
+      "num": "40",
+      "question": "Tội phạm có những loại nào dưới đây?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Tội phạm ít nghiêm trọng"
+        },
+        {
+          "letter": "B",
+          "text": "Tội phạm rất nghiêm trọng"
+        },
+        {
+          "letter": "C",
+          "text": "Tội phạm đặc biệt nghiêm trọng"
+        },
+        {
+          "letter": "D",
+          "text": "Tất cả đều đúng"
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "Điều 9 BLHS 2015 chia tội phạm thành 4 loại dựa trên mức độ nguy hiểm và khung hình phạt: tội phạm ít nghiêm trọng, nghiêm trọng, rất nghiêm trọng và đặc biệt nghiêm trọng → Tất cả đều đúng.\n💡 Ghi chú trong đề: Gồm: tội ít nghiêm trọng, nghiêm trọng, rất nghiêm trọng và đặc biệt nghiêm trọng."
+    },
+    {
+      "id": "ch3_q39_n50",
+      "chapter": 3,
+      "chapterTitle": "Chương 3: Luật Hiến pháp",
+      "num": "50",
+      "question": "Trong bộ máy nhà nước ta, cơ quan nào thực hiện quyền công tố và kiểm sát hoạt động tư pháp?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Ủy ban Thường vụ Quốc hội"
+        },
+        {
+          "letter": "B",
+          "text": "Tòa án"
+        },
+        {
+          "letter": "C",
+          "text": "Chủ tịch nước"
+        },
+        {
+          "letter": "D",
+          "text": "Viện kiểm sát"
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "Điều 107 Hiến pháp 2013 quy định Viện kiểm sát nhân dân là cơ quan thực hành quyền công tố (truy tố bị can/bị cáo) và kiểm sát hoạt động tư pháp (giám sát tính hợp pháp trong điều tra, xét xử, thi hành án)."
+    },
+    {
+      "id": "ch5_q40_n20",
+      "chapter": 5,
+      "chapterTitle": "Chương 5: Luật Phòng, chống tham nhũng",
+      "num": "20",
+      "question": "Theo quy định của Luật Phòng, chống tham nhũng năm 2018 thì tham nhũng là?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Tham nhũng là hành vi của cán bộ, công chức nhà nước đã lợi dụng chức vụ, quyền hạn đó vì vụ lợi"
+        },
+        {
+          "letter": "B",
+          "text": "Tham nhũng là hành vi lợi dụng chức vụ, quyền hạn để vụ lợi"
+        },
+        {
+          "letter": "C",
+          "text": "Tham nhũng là hành vi của người có chức vụ, quyền hạn đã lợi dụng chức vụ, quyền hạn đó vì vụ lợi"
+        },
+        {
+          "letter": "D",
+          "text": "Tham nhũng là hành vi cửa quyền, hách dịch, đòi hỏi, gây khó khăn, phiền hà của người có chức vụ, quyền hạn trong khi thực hiện nhiệm vụ, công vụ"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": "Tham nhũng theo Điều 3 Luật PCTN 2018 là hành vi của người có chức vụ, quyền hạn đã lợi dụng chức vụ, quyền hạn đó vì vụ lợi (áp dụng cho cả khu vực nhà nước và khu vực ngoài nhà nước)."
+    },
+    {
+      "id": "ch3_q41_n10",
+      "chapter": 3,
+      "chapterTitle": "Chương 3: Luật Hiến pháp",
+      "num": "10",
+      "question": "Từ năm 1945 đến nay nhà nước ta đã ban hành những bản Hiến pháp nào?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Hiến pháp năm 1946, 1959, 1980, 2000, 2013"
+        },
+        {
+          "letter": "B",
+          "text": "Hiến pháp năm 1946, 1959, 1980, 1992, 2013"
+        },
+        {
+          "letter": "C",
+          "text": "Hiến pháp năm 1945, 1950, 1980, 1992, 2013"
+        },
+        {
+          "letter": "D",
+          "text": "Hiến pháp năm 1945, 1960, 1980, 1992, 2013"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": "Lịch sử lập hiến Việt Nam gồm đúng 5 bản Hiến pháp: 1946 (bản đầu tiên), 1959, 1980, 1992 (thời kỳ Đổi mới) và 2013 (đang có hiệu lực hiện hành)."
+    },
+    {
+      "id": "ch1_q42_n2",
+      "chapter": 1,
+      "chapterTitle": "Chương 1: Một số vấn đề cơ bản về Nhà nước",
+      "num": "2",
+      "question": "Hình thái kinh tế - xã hội nào chưa có nhà nước:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Hình thái kinh tế - xã hội xã hội chủ nghĩa"
+        },
+        {
+          "letter": "B",
+          "text": "Hình thái kinh tế - xã hội tư bản chủ nghĩa"
+        },
+        {
+          "letter": "C",
+          "text": "Hình thái kinh tế - xã hội cộng sản nguyên thủy"
+        },
+        {
+          "letter": "D",
+          "text": "Hình thái kinh tế - xã hội chiếm hữu nô lệ"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": "Trong 5 hình thái KT-XH, hình thái cộng sản nguyên thủy chưa có chế độ tư hữu và chưa phân chia thành các giai cấp đối kháng nên chưa có Nhà nước (mọi người sống theo tổ chức thị tộc, bộ lạc)."
+    },
+    {
+      "id": "ch1_q43_n13",
+      "chapter": 1,
+      "chapterTitle": "Chương 1: Một số vấn đề cơ bản về Nhà nước",
+      "num": "13",
+      "question": "Hình thức nhà nước Việt Nam dưới góc độ chính thể là:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Hình thức chính thể cộng hòa dân chủ tư sản"
+        },
+        {
+          "letter": "B",
+          "text": "Hình thức chính thể cộng hòa Dân chủ nhân dân"
+        },
+        {
+          "letter": "C",
+          "text": "Hình thức chính thể quân chủ lập hiến"
+        },
+        {
+          "letter": "D",
+          "text": "Hình thức chính thể quân chủ chuyên chế"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": "Xét theo hình thức chính thể, Nhà nước CHXHCN Việt Nam theo chính thể Cộng hòa Dân chủ nhân dân (quyền lực tối cao thuộc về cơ quan đại diện do nhân dân bầu ra theo nhiệm kỳ: Quốc hội và HĐND)."
+    },
+    {
+      "id": "ch2_q44_n40",
+      "chapter": 2,
+      "chapterTitle": "Chương 2: Một số vấn đề chung về Pháp luật",
+      "num": "40",
+      "question": "Hình thức pháp luật sử dụng phổ biến ở Việt Nam là:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Văn bản quy phạm pháp luật"
+        },
+        {
+          "letter": "B",
+          "text": "Tập quán pháp"
+        },
+        {
+          "letter": "C",
+          "text": "Tiền lệ pháp"
+        },
+        {
+          "letter": "D",
+          "text": "Học thuyết pháp lý"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "Trong 3 nguồn pháp luật (tập quán pháp, tiền lệ pháp/án lệ và văn bản quy phạm pháp luật), Việt Nam sử dụng chủ yếu và phổ biến nhất là Văn bản quy phạm pháp luật (Hiến pháp, Luật, Pháp lệnh, Nghị định, Thông tư...)."
+    },
+    {
+      "id": "ch2_q45_n44",
+      "chapter": 2,
+      "chapterTitle": "Chương 2: Một số vấn đề chung về Pháp luật",
+      "num": "44",
+      "question": "Hành vi trái pháp luật nào sau đây là dạng hành vi không hành động?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Xúi giục người khác trộm cắp tài sản"
+        },
+        {
+          "letter": "B",
+          "text": "Đe dọa giết người"
+        },
+        {
+          "letter": "C",
+          "text": "Không đóng thuế"
+        },
+        {
+          "letter": "D",
+          "text": "Tiêu thụ tài sản do người khác phạm tội mà có"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": "Hành vi trái pháp luật có 2 dạng: Hành động (làm điều luật cấm) và Không hành động (không thực hiện nghĩa vụ mà pháp luật bắt buộc phải làm — như không đóng thuế, trốn nghĩa vụ quân sự)."
+    },
+    {
+      "id": "ch2_q46_n68",
+      "chapter": 2,
+      "chapterTitle": "Chương 2: Một số vấn đề chung về Pháp luật",
+      "num": "68",
+      "question": "Hành vi gây mất trật tự trong lớp học thuộc loại vi phạm pháp luật nào:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Vi phạm hình sự"
+        },
+        {
+          "letter": "B",
+          "text": "Vi phạm hành chính"
+        },
+        {
+          "letter": "C",
+          "text": "Vi phạm kỷ luật"
+        },
+        {
+          "letter": "D",
+          "text": "Vi phạm dân sự"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": "Hành vi gây mất trật tự trong lớp học xâm hại nội quy, quy chế học tập và kỷ luật của cơ sở giáo dục nên thuộc loại Vi phạm kỷ luật."
+    },
+    {
+      "id": "ch4_q47_n80",
+      "chapter": 4,
+      "chapterTitle": "Chương 4: Luật Hành chính",
+      "num": "80",
+      "question": "Hành vi nào sau đây là hành vi vi phạm pháp luật hành chính?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Vượt đèn đỏ gây tai nạn nghiêm trọng"
+        },
+        {
+          "letter": "B",
+          "text": "Lừa đảo chiếm đoạt tài sản"
+        },
+        {
+          "letter": "C",
+          "text": "Đi vào đường cấm, đường ngược chiều"
+        },
+        {
+          "letter": "D",
+          "text": "Sử dụng tài liệu khi làm bài thi"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": "Đi vào đường cấm, đường ngược chiều xâm phạm trật tự quản lý hành chính nhà nước về an toàn giao thông đường bộ nên thuộc loại Vi phạm hành chính (bị xử phạt cảnh cáo/phạt tiền/tước GPLX)."
+    },
+    {
+      "id": "ch7_q48_n81",
+      "chapter": 7,
+      "chapterTitle": "Chương 7: Luật Hình sự",
+      "num": "81",
+      "question": "Hành vi nào sau đây là vi phạm pháp luật hình sự?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Gây mất trật tự nơi công cộng"
+        },
+        {
+          "letter": "B",
+          "text": "Bán hàng lấn chiếm lòng, lề đường"
+        },
+        {
+          "letter": "C",
+          "text": "Chống người thi hành công vụ"
+        },
+        {
+          "letter": "D",
+          "text": "Không đội mũ bảo hiểm khi điều khiển xe gắn máy ở tuyến đường bắt buộc"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": "Chống người thi hành công vụ là hành vi nguy hiểm cho xã hội được quy định thành tội danh cụ thể tại Điều 330 Bộ luật Hình sự 2015 nên là vi phạm pháp luật hình sự."
+    },
+    {
+      "id": "ch6_q49_n82",
+      "chapter": 6,
+      "chapterTitle": "Chương 6: Luật Dân sự - Hôn nhân & Gia đình",
+      "num": "82",
+      "question": "Hành vi nào sau đây là vi phạm pháp luật dân sự?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Xây dựng nhà trái phép"
+        },
+        {
+          "letter": "B",
+          "text": "Cướp giật tài sản"
+        },
+        {
+          "letter": "C",
+          "text": "Lạm dụng tín nhiệm chiếm đoạt tài sản"
+        },
+        {
+          "letter": "D",
+          "text": "Sử dụng tác phẩm âm nhạc không xin phép tác giả"
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "Sử dụng tác phẩm âm nhạc mà không xin phép tác giả là hành vi xâm phạm quyền sở hữu trí tuệ (quyền tác giả — quan hệ nhân thân và tài sản dân sự), phát sinh trách nhiệm dân sự."
+    },
+    {
+      "id": "ch2_q50_n83",
+      "chapter": 2,
+      "chapterTitle": "Chương 2: Một số vấn đề chung về Pháp luật",
+      "num": "83",
+      "question": "Hành vi nào sau đây là vi phạm kỷ luật:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Vi phạm điều lệ Đoàn Thanh niên Cộng sản"
+        },
+        {
+          "letter": "B",
+          "text": "Sử dụng trái phép chất ma túy"
+        },
+        {
+          "letter": "C",
+          "text": "Gây mất trật tự trong phòng thi"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": "Gây mất trật tự trong phòng thi vi phạm trực tiếp nội quy, quy chế thi của nhà trường nên thuộc Vi phạm kỷ luật. (Vi phạm điều lệ Đoàn chỉ là vi phạm quy tắc nội bộ tổ chức chính trị-xã hội; sử dụng ma túy là vi phạm hành chính)."
+    },
+    {
+      "id": "ch2_q51_n84",
+      "chapter": 2,
+      "chapterTitle": "Chương 2: Một số vấn đề chung về Pháp luật",
+      "num": "84",
+      "question": "Học sinh, sinh viên vi phạm vào nội quy, quy chế của trường học có phải vi phạm pháp luật không?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Phải"
+        },
+        {
+          "letter": "B",
+          "text": "Không phải"
+        },
+        {
+          "letter": "C",
+          "text": "Tùy vào từng trường hợp vi phạm cụ thể để xem xét có phải hay không"
+        },
+        {
+          "letter": "D",
+          "text": "Có thể là vi phạm pháp luật, có thể không phải"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "Theo khung lý thuyết 4 loại vi phạm pháp luật trong học phần Pháp luật đại cương, sinh viên vi phạm nội quy, quy chế nhà trường được xếp vào nhóm Vi phạm kỷ luật (một trong 4 loại VPPL) và chịu trách nhiệm kỷ luật.\n💡 Ghi chú trong đề: Là vi phạm kỷ luật."
+    },
+    {
+      "id": "ch2_q52_n87",
+      "chapter": 2,
+      "chapterTitle": "Chương 2: Một số vấn đề chung về Pháp luật",
+      "num": "87",
+      "question": "Hành vi nào dưới đây là hành vi vi phạm pháp luật?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Hành vi trốn thuế"
+        },
+        {
+          "letter": "B",
+          "text": "Hành vi làm thiệt hại đến xã hội của người mắc bệnh tâm thần"
+        },
+        {
+          "letter": "C",
+          "text": "Ý định cướp tài sản của người khác"
+        },
+        {
+          "letter": "D",
+          "text": "Hành vi cư xử không lịch sự"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "Hành vi trốn thuế là hành vi trái quy định pháp luật thuế dưới dạng không hành động, có lỗi và gây thất thu ngân sách nhà nước nên rõ ràng là hành vi vi phạm pháp luật."
+    },
+    {
+      "id": "ch3_q53_n91",
+      "chapter": 3,
+      "chapterTitle": "Chương 3: Luật Hiến pháp",
+      "num": "91",
+      "question": "Hiến pháp có hiệu lực áp dụng hiện nay là:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Hiến pháp 1992"
+        },
+        {
+          "letter": "B",
+          "text": "Hiến pháp 1980"
+        },
+        {
+          "letter": "C",
+          "text": "Hiến pháp 1959"
+        },
+        {
+          "letter": "D",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "Đáp án chuẩn là 'Tất cả đều sai' vì các mốc 1992, 1980, 1959 đều đã hết hiệu lực. Bản Hiến pháp đang có hiệu lực thi hành hiện nay là Hiến pháp năm 2013 (hiệu lực từ 01/01/2014).\n💡 Ghi chú trong đề: Hiện nay là Hiến pháp 2013."
+    },
+    {
+      "id": "ch3_q54_n94",
+      "chapter": 3,
+      "chapterTitle": "Chương 3: Luật Hiến pháp",
+      "num": "94",
+      "question": "Hiến pháp là một đạo luật cơ bản trong hệ thống pháp luật Việt Nam vì:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Do Quốc hội - cơ quan quyền lực nhà nước ban hành"
+        },
+        {
+          "letter": "B",
+          "text": "Quy định về những vấn đề cơ bản nhất, quan trọng nhất của nhà nước"
+        },
+        {
+          "letter": "C",
+          "text": "Có giá trị pháp lý cao nhất"
+        },
+        {
+          "letter": "D",
+          "text": "Tất cả đều đúng"
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "Hiến pháp là đạo luật gốc (luật cơ bản) vì đồng thời thỏa mãn cả 3 yếu tố: do Quốc hội ban hành theo trình tự đặc biệt, quy định những vấn đề nền tảng nhất của chế độ và có giá trị pháp lý cao nhất."
+    },
+    {
+      "id": "ch6_q55_n110",
+      "chapter": 6,
+      "chapterTitle": "Chương 6: Luật Dân sự - Hôn nhân & Gia đình",
+      "num": "110",
+      "question": "Hàng thừa kế thứ nhất theo quy định pháp luật về thừa kế là:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Vợ của người đã chết"
+        },
+        {
+          "letter": "B",
+          "text": "Con nuôi của người đã chết"
+        },
+        {
+          "letter": "C",
+          "text": "Em ruột của người đã chết"
+        },
+        {
+          "letter": "D",
+          "text": "Câu A & B đều đúng"
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "Điều 651 BLDS 2015 quy định hàng thừa kế thứ nhất gồm: vợ, chồng, cha đẻ, mẹ đẻ, cha nuôi, mẹ nuôi, con đẻ, con nuôi của người chết. Em ruột thuộc hàng thừa kế thứ hai → Câu A & B đều đúng."
+    },
+    {
+      "id": "ch7_q56_n116",
+      "chapter": 7,
+      "chapterTitle": "Chương 7: Luật Hình sự",
+      "num": "116",
+      "question": "Hãy cho biết cách áp dụng hình phạt nào dưới đây là đúng khi Tòa án xét xử một người thực hiện một hành vi tội phạm:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Hai hình phạt chính"
+        },
+        {
+          "letter": "B",
+          "text": "Hai hình phạt bổ sung"
+        },
+        {
+          "letter": "C",
+          "text": "Một hình phạt chính và hai hình phạt bổ sung"
+        },
+        {
+          "letter": "D",
+          "text": "Hai hình phạt chính và một hình phạt bổ sung"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": "Nguyên tắc BLHS 2015: Đối với mỗi tội phạm, người phạm tội chỉ bị áp dụng 1 hình phạt chính và có thể bị áp dụng 1 hoặc nhiều (ví dụ 2) hình phạt bổ sung. Không được tuyên 2 hình phạt chính cho 1 tội phạm."
+    },
+    {
+      "id": "ch4_q57_n126",
+      "chapter": 4,
+      "chapterTitle": "Chương 4: Luật Hành chính",
+      "num": "126",
+      "question": "Hình thức xử phạt chính áp dụng trong xử phạt vi phạm hành chính là?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Cảnh cáo và trục xuất ra khỏi lãnh thổ"
+        },
+        {
+          "letter": "B",
+          "text": "Phạt tiền và tịch thu tang vật"
+        },
+        {
+          "letter": "C",
+          "text": "Cảnh cáo và phạt tiền"
+        },
+        {
+          "letter": "D",
+          "text": "Tước quyền sử dụng giấy phép"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": "Theo Luật Xử lý vi phạm hành chính, Cảnh cáo và Phạt tiền luôn chỉ được áp dụng làm hình thức xử phạt chính. Các hình thức khác (tịch thu, tước giấy phép, trục xuất) có thể làm phạt chính hoặc phạt bổ sung tùy trường hợp."
+    },
+    {
+      "id": "ch5_q58_n127",
+      "chapter": 5,
+      "chapterTitle": "Chương 5: Luật Phòng, chống tham nhũng",
+      "num": "127",
+      "question": "Hành vi tham nhũng có thể xảy ra ở đâu?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Trong cơ quan, tổ chức của nhà nước, các tổ chức chính trị - xã hội"
+        },
+        {
+          "letter": "B",
+          "text": "Trong cơ quan, tổ chức, đơn vị khu vực nhà nước và doanh nghiệp, tổ chức khu vực ngoài nhà nước"
+        },
+        {
+          "letter": "C",
+          "text": "Trong cơ quan nhà nước và doanh nghiệp nhà nước, doanh nghiệp ngoài nhà nước"
+        },
+        {
+          "letter": "D",
+          "text": "Trong doanh nghiệp, tổ chức khu vực ngoài nhà nước"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": "Điểm mới lớn của Luật Phòng, chống tham nhũng 2018 là mở rộng phạm vi: tham nhũng có thể xảy ra ở cả khu vực nhà nước (12 hành vi) và doanh nghiệp, tổ chức khu vực ngoài nhà nước (3 hành vi: tham ô, nhận hối lộ, đưa/môi giới hối lộ)."
+    },
+    {
+      "id": "ch5_q59_n129",
+      "chapter": 5,
+      "chapterTitle": "Chương 5: Luật Phòng, chống tham nhũng",
+      "num": "129",
+      "question": "Hành vi nhận tiền, sửa điểm thi là hành vi nào sau đây?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Gian lận trong thi cử"
+        },
+        {
+          "letter": "B",
+          "text": "Nhận hối lộ"
+        },
+        {
+          "letter": "C",
+          "text": "Tiêu cực"
+        },
+        {
+          "letter": "D",
+          "text": "Lợi dụng chức vụ, quyền hạn trong khi thi hành nhiệm vụ, công vụ vì vụ lợi"
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "Người được giao chấm thi/quản lý điểm đã lợi dụng nhiệm vụ, công vụ được giao để nhận tiền sửa điểm trái quy định nhằm thu lợi bất chính — đây là hành vi lợi dụng chức vụ, quyền hạn trong khi thi hành nhiệm vụ, công vụ vì vụ lợi."
+    },
+    {
+      "id": "ch6_q60_n132",
+      "chapter": 6,
+      "chapterTitle": "Chương 6: Luật Dân sự - Hôn nhân & Gia đình",
+      "num": "132",
+      "question": "Hai người đủ độ tuổi kết hôn theo quy định của Luật Hôn nhân và gia đình nhưng không làm đăng ký kết hôn mà lại chung sống với nhau như vợ chồng. Vậy theo quy định của pháp luật thì?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Hủy hôn nhân trái pháp luật"
+        },
+        {
+          "letter": "B",
+          "text": "Không công nhận hôn nhân"
+        },
+        {
+          "letter": "C",
+          "text": "Xử phạt hành chính"
+        },
+        {
+          "letter": "D",
+          "text": "Pháp luật không tác động"
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "Theo Luật Hôn nhân và gia đình 2014, nam nữ đủ điều kiện kết hôn chung sống như vợ chồng mà không đăng ký kết hôn thì không làm phát sinh quyền, nghĩa vụ giữa vợ và chồng (hôn nhân không được pháp luật công nhận; không xử phạt hành chính hay hủy kết hôn trái pháp luật vì chưa từng đăng ký).\n💡 Ghi chú trong đề: Không làm phát sinh quyền, nghĩa vụ vợ chồng theo quy định pháp luật."
+    },
+    {
+      "id": "ch2_q61_n79",
+      "chapter": 2,
+      "chapterTitle": "Chương 2: Một số vấn đề chung về Pháp luật",
+      "num": "79",
+      "question": "Hành vi nào sau đây là hành vi vi phạm pháp luật?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Vi phạm nội quy, quy chế trường học"
+        },
+        {
+          "letter": "B",
+          "text": "Vi phạm điều lệ Đảng"
+        },
+        {
+          "letter": "C",
+          "text": "Vi phạm điều lệ Đoàn Thanh niên Cộng sản"
+        },
+        {
+          "letter": "D",
+          "text": "Vi phạm tín điều tôn giáo"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "Vi phạm điều lệ Đảng, điều lệ Đoàn hay tín điều tôn giáo là vi phạm quy tắc nội bộ của tổ chức xã hội/tôn giáo. Vi phạm nội quy, quy chế trường học trong câu này được xếp vào vi phạm kỷ luật — thuộc hệ thống trách nhiệm pháp lý."
+    },
+    {
+      "id": "ch3_q62_n11",
+      "chapter": 3,
+      "chapterTitle": "Chương 3: Luật Hiến pháp",
+      "num": "11",
+      "question": "Hiến pháp năm 2013 đã được Quốc hội nước CHXHCNVN khóa XIII, kỳ họp thứ 6 thông qua ngày:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "28/11/2012"
+        },
+        {
+          "letter": "B",
+          "text": "28/10/2013"
+        },
+        {
+          "letter": "C",
+          "text": "28/11/2013"
+        },
+        {
+          "letter": "D",
+          "text": "28/12/2012"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": "Mốc lịch sử lập hiến cần nhớ: Hiến pháp năm 2013 được Quốc hội khóa XIII thông qua tại kỳ họp thứ 6 vào ngày 28/11/2013 (chính thức có hiệu lực từ ngày 01/01/2014)."
+    },
+    {
+      "id": "ch3_q63_n12",
+      "chapter": 3,
+      "chapterTitle": "Chương 3: Luật Hiến pháp",
+      "num": "12",
+      "question": "Hiến pháp là ngành luật độc lập trong hệ thống pháp luật Việt Nam vì:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Có đối tượng điều chỉnh riêng"
+        },
+        {
+          "letter": "B",
+          "text": "Có phương pháp điều chỉnh riêng"
+        },
+        {
+          "letter": "C",
+          "text": "Có đối tượng điều chỉnh riêng và phương pháp điều chỉnh riêng"
+        },
+        {
+          "letter": "D",
+          "text": "Hiến pháp chi phối các ngành luật khác"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": "Mọi ngành luật độc lập trong hệ thống pháp luật Việt Nam đều được phân định bởi 2 căn cứ khoa học: có đối tượng điều chỉnh riêng và phương pháp điều chỉnh riêng (Luật Hiến pháp điều chỉnh các QHXH cơ bản nhất về quyền lực nhà nước)."
+    },
+    {
+      "id": "ch8_q64_n27",
+      "chapter": 8,
+      "chapterTitle": "Chương 8: Luật Lao động",
+      "num": "27",
+      "question": "Hình thức của hợp đồng lao động gồm:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Bằng văn bản"
+        },
+        {
+          "letter": "B",
+          "text": "Bằng lời nói"
+        },
+        {
+          "letter": "C",
+          "text": "Bằng thông điệp dữ liệu điện tử"
+        },
+        {
+          "letter": "D",
+          "text": "Tất cả đều đúng"
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "Theo Điều 14 Bộ luật Lao động 2019, hợp đồng lao động có 3 hình thức hợp pháp: bằng văn bản, bằng lời nói (chỉ áp dụng cho HĐ dưới 1 tháng, trừ một số trường hợp đặc biệt) và thông điệp dữ liệu điện tử → Tất cả đều đúng."
+    },
+    {
+      "id": "ch3_q65_n42",
+      "chapter": 3,
+      "chapterTitle": "Chương 3: Luật Hiến pháp",
+      "num": "42",
+      "question": "Hiến pháp được thông qua khi có ít nhất:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "1/3 đại biểu Quốc hội biểu quyết tán thành"
+        },
+        {
+          "letter": "B",
+          "text": "2/3 đại biểu Quốc hội biểu quyết tán thành"
+        },
+        {
+          "letter": "C",
+          "text": "3/4 đại biểu Quốc hội biểu quyết tán thành"
+        },
+        {
+          "letter": "D",
+          "text": "4/5 đại biểu Quốc hội biểu quyết tán thành"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": "Điều 120 Hiến pháp 2013 quy định thủ tục lập hiến đặc biệt: Hiến pháp chỉ được thông qua khi có ít nhất 2/3 tổng số đại biểu Quốc hội biểu quyết tán thành (luật thường chỉ cần quá nửa)."
+    },
+    {
+      "id": "ch3_q66_n13",
+      "chapter": 3,
+      "chapterTitle": "Chương 3: Luật Hiến pháp",
+      "num": "13",
+      "question": "Hiến pháp do chủ thể nào công bố?",
+      "options": [
+        {
+          "letter": "C",
+          "text": "Chủ tịch nước"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "Theo Điều 88 Hiến pháp 2013, Chủ tịch nước là người đứng đầu Nhà nước, thay mặt nước CHXHCN Việt Nam công bố Hiến pháp, luật, pháp lệnh."
+    },
+    {
+      "id": "ch1_q67_n10",
+      "chapter": 1,
+      "chapterTitle": "Chương 1: Một số vấn đề cơ bản về Nhà nước",
+      "num": "10",
+      "question": "Chủ quyền quốc gia là:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Quyền quyết định tối cao trong lĩnh vực đối nội"
+        },
+        {
+          "letter": "B",
+          "text": "Quyền tự quyết trong lĩnh vực đối ngoại"
+        },
+        {
+          "letter": "C",
+          "text": "Cả 2 đều đúng"
+        },
+        {
+          "letter": "D",
+          "text": "Cả 2 đều sai"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": "Chủ quyền quốc gia thể hiện đầy đủ trên 2 phương diện: quyền quyết định tối cao của nhà nước trong lĩnh vực đối nội (trên phạm vi lãnh thổ) và quyền độc lập, tự quyết trong quan hệ đối ngoại → Cả 2 đều đúng."
+    },
+    {
+      "id": "ch1_q68_n2",
+      "chapter": 1,
+      "chapterTitle": "Chương 1: Một số vấn đề cơ bản về Nhà nước",
+      "num": "2",
+      "question": "Chức năng của nhà nước là:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Là mục tiêu mà nhà nước đặt ra trong từng thời kỳ phát triển của nhà nước"
+        },
+        {
+          "letter": "B",
+          "text": "Là những phương diện hoạt động cơ bản nhất của nhà nước nhằm thực hiện nhiệm vụ nhà nước đặt ra"
+        },
+        {
+          "letter": "C",
+          "text": "Là định hướng phát triển của nhà nước"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": "Chức năng của nhà nước là những phương diện (mặt) hoạt động chủ yếu, cơ bản nhất của nhà nước (đối nội và đối ngoại) nhằm thực hiện những nhiệm vụ do nhà nước đặt ra trong từng giai đoạn phát triển."
+    },
+    {
+      "id": "ch1_q69_n12",
+      "chapter": 1,
+      "chapterTitle": "Chương 1: Một số vấn đề cơ bản về Nhà nước",
+      "num": "12",
+      "question": "Chức năng của nhà nước là:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Hoạt động bảo vệ an ninh trật tự xã hội"
+        },
+        {
+          "letter": "B",
+          "text": "Nhiệm vụ cấp bách của nhà nước"
+        },
+        {
+          "letter": "C",
+          "text": "Nhiệm vụ lâu dài của nhà nước"
+        },
+        {
+          "letter": "D",
+          "text": "Là nhiệm vụ của nhà nước được giao"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "(Lưu ý: Trong file nguồn câu này bị thiếu tô đậm đáp án. Đối chiếu với lý thuyết Chương 1, các phương án B, C, D đều đánh tráo 'chức năng' thành 'nhiệm vụ'; chỉ có A nêu đúng tính chất 'hoạt động' — cụ thể là hoạt động bảo vệ an ninh trật tự xã hội thuộc chức năng đối nội. Định nghĩa khái quát chuẩn cần nhớ là: những phương diện hoạt động chủ yếu nhằm thực hiện nhiệm vụ của nhà nước.)"
+    },
+    {
+      "id": "ch1_q70_n14",
+      "chapter": 1,
+      "chapterTitle": "Chương 1: Một số vấn đề cơ bản về Nhà nước",
+      "num": "14",
+      "question": "Cấu trúc của nhà nước Việt Nam là:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Nhà nước liên minh"
+        },
+        {
+          "letter": "B",
+          "text": "Nhà nước liên bang"
+        },
+        {
+          "letter": "C",
+          "text": "Nhà nước đơn nhất"
+        },
+        {
+          "letter": "D",
+          "text": "Cả A, B, C đều đúng"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": "Theo hình thức cấu trúc lãnh thổ, Nhà nước Việt Nam là Nhà nước đơn nhất: có chủ quyền chung thống nhất toàn vẹn lãnh thổ, một Hiến pháp, một hệ thống pháp luật và một hệ thống cơ quan nhà nước từ trung ương đến địa phương (khác với nhà nước liên bang hay liên minh)."
+    },
+    {
+      "id": "ch3_q71_n17",
+      "chapter": 3,
+      "chapterTitle": "Chương 3: Luật Hiến pháp",
+      "num": "17",
+      "question": "Cơ quan nào sau đây có chức năng quản lý hành chính:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Quốc hội"
+        },
+        {
+          "letter": "B",
+          "text": "Chính phủ"
+        },
+        {
+          "letter": "C",
+          "text": "Ủy ban nhân dân các cấp"
+        },
+        {
+          "letter": "D",
+          "text": "B và C"
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "Hệ thống cơ quan hành chính nhà nước gồm Chính phủ (ở trung ương) và Ủy ban nhân dân các cấp (ở địa phương) → Đáp án B và C. Quốc hội là cơ quan quyền lực/lập pháp."
+    },
+    {
+      "id": "ch3_q72_n19",
+      "chapter": 3,
+      "chapterTitle": "Chương 3: Luật Hiến pháp",
+      "num": "19",
+      "question": "Cơ quan quyền lực nhà nước cao nhất của nhà nước Việt Nam là:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Đảng Cộng sản"
+        },
+        {
+          "letter": "B",
+          "text": "Quốc hội"
+        },
+        {
+          "letter": "C",
+          "text": "Chính phủ"
+        },
+        {
+          "letter": "D",
+          "text": "Mặt trận Tổ quốc Việt Nam"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": "Theo Điều 69 Hiến pháp 2013, Quốc hội là cơ quan đại biểu cao nhất của Nhân dân và là cơ quan quyền lực nhà nước cao nhất của nước CHXHCN Việt Nam."
+    },
+    {
+      "id": "ch3_q73_n20",
+      "chapter": 3,
+      "chapterTitle": "Chương 3: Luật Hiến pháp",
+      "num": "20",
+      "question": "Cơ quan hành chính nhà nước cao nhất là:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Tòa án nhân dân tối cao"
+        },
+        {
+          "letter": "B",
+          "text": "Quốc hội"
+        },
+        {
+          "letter": "C",
+          "text": "Chính phủ"
+        },
+        {
+          "letter": "D",
+          "text": "Viện kiểm sát nhân dân tối cao"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": "Theo Điều 94 Hiến pháp 2013, Chính phủ là cơ quan hành chính nhà nước cao nhất của nước CHXHCN Việt Nam, thực hiện quyền hành pháp, đồng thời là cơ quan chấp hành của Quốc hội."
+    },
+    {
+      "id": "ch3_q74_n22",
+      "chapter": 3,
+      "chapterTitle": "Chương 3: Luật Hiến pháp",
+      "num": "22",
+      "question": "Cơ quan thường trực của Quốc hội là:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Chính phủ"
+        },
+        {
+          "letter": "B",
+          "text": "Ủy ban Thường vụ Quốc hội"
+        },
+        {
+          "letter": "C",
+          "text": "Hội đồng nhân dân các cấp"
+        },
+        {
+          "letter": "D",
+          "text": "Ban nhân dân các cấp"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": "Theo Điều 73 Hiến pháp 2013, Ủy ban Thường vụ Quốc hội là cơ quan thường trực của Quốc hội, hoạt động thường xuyên giữa các kỳ họp Quốc hội."
+    },
+    {
+      "id": "ch3_q75_n23",
+      "chapter": 3,
+      "chapterTitle": "Chương 3: Luật Hiến pháp",
+      "num": "23",
+      "question": "Cơ quan quyền lực nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam là:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Quốc hội"
+        },
+        {
+          "letter": "B",
+          "text": "Hội đồng nhân dân"
+        },
+        {
+          "letter": "C",
+          "text": "Chính phủ"
+        },
+        {
+          "letter": "D",
+          "text": "A và B đúng"
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "Hệ thống cơ quan quyền lực nhà nước (cơ quan dân cử do nhân dân bầu ra) gồm Quốc hội ở trung ương và Hội đồng nhân dân các cấp ở địa phương → A và B đúng.\n💡 Ghi chú trong đề: Gồm cơ quan quyền lực ở trung ương là Quốc hội và ở địa phương là Hội đồng nhân dân."
+    },
+    {
+      "id": "ch3_q76_n24",
+      "chapter": 3,
+      "chapterTitle": "Chương 3: Luật Hiến pháp",
+      "num": "24",
+      "question": "Cơ quan quản lý nhà nước địa phương là:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Hội đồng nhân dân các cấp"
+        },
+        {
+          "letter": "B",
+          "text": "Ủy ban nhân dân các cấp"
+        },
+        {
+          "letter": "C",
+          "text": "Tòa án nhân dân tỉnh, thành phố trực thuộc trung ương"
+        },
+        {
+          "letter": "D",
+          "text": "Viện kiểm sát nhân dân cấp tỉnh, thành phố trực thuộc trung ương"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": "Ở địa phương, Hội đồng nhân dân là cơ quan quyền lực nhà nước, còn Ủy ban nhân dân các cấp là cơ quan chấp hành của HĐND và là cơ quan hành chính (quản lý) nhà nước ở địa phương."
+    },
+    {
+      "id": "ch3_q77_n25",
+      "chapter": 3,
+      "chapterTitle": "Chương 3: Luật Hiến pháp",
+      "num": "25",
+      "question": "Cơ quan nào sau đây có thẩm quyền quyết định việc chia, tách đơn vị hành chính cấp tỉnh?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Chính phủ"
+        },
+        {
+          "letter": "B",
+          "text": "Chủ tịch nước"
+        },
+        {
+          "letter": "C",
+          "text": "Bộ Chính trị"
+        },
+        {
+          "letter": "D",
+          "text": "Quốc hội"
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "Theo Điều 70 Hiến pháp 2013, Quốc hội có thẩm quyền thành lập, giải thể, nhập, chia, điều chỉnh địa giới hành chính tỉnh, thành phố trực thuộc trung ương và đơn vị hành chính – kinh tế đặc biệt (dưới cấp tỉnh thuộc UBTVQH)."
+    },
+    {
+      "id": "ch3_q78_n26",
+      "chapter": 3,
+      "chapterTitle": "Chương 3: Luật Hiến pháp",
+      "num": "26",
+      "question": "Cơ quan hành chính nhà nước cấp trung ương là:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Tòa án nhân dân tối cao"
+        },
+        {
+          "letter": "B",
+          "text": "Ủy ban Thường vụ Quốc hội"
+        },
+        {
+          "letter": "C",
+          "text": "Chính phủ, các bộ"
+        },
+        {
+          "letter": "D",
+          "text": "Viện kiểm sát nhân dân tối cao"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": "Bộ máy hành chính nhà nước ở cấp trung ương gồm Chính phủ và các Bộ, cơ quan ngang Bộ (thực hiện quản lý nhà nước thống nhất đối với các ngành, lĩnh vực trên toàn quốc)."
+    },
+    {
+      "id": "ch3_q79_n29",
+      "chapter": 3,
+      "chapterTitle": "Chương 3: Luật Hiến pháp",
+      "num": "29",
+      "question": "Cơ quan lập pháp của nhà nước là:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Tòa án nhân dân tối cao"
+        },
+        {
+          "letter": "B",
+          "text": "Quốc hội"
+        },
+        {
+          "letter": "C",
+          "text": "Chính phủ"
+        },
+        {
+          "letter": "D",
+          "text": "Viện kiểm sát"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": "Điều 69 Hiến pháp 2013 quy định Quốc hội thực hiện quyền lập hiến và quyền lập pháp (Chính phủ thực hiện quyền hành pháp; Tòa án nhân dân thực hiện quyền tư pháp)."
+    },
+    {
+      "id": "ch2_q80_n37",
+      "chapter": 2,
+      "chapterTitle": "Chương 2: Một số vấn đề chung về Pháp luật",
+      "num": "37",
+      "question": "Các yếu tố cấu thành vi phạm pháp luật bao gồm:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Giả định, quy định và chế tài"
+        },
+        {
+          "letter": "B",
+          "text": "Mặt chủ quan, mặt khách quan, chủ thể và khách thể"
+        },
+        {
+          "letter": "C",
+          "text": "Chủ thể, nội dung, khách thể"
+        },
+        {
+          "letter": "D",
+          "text": "Chủ thể, khách thể, nội dung"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": "Một hành vi vi phạm pháp luật luôn cấu thành bởi 4 yếu tố: Mặt chủ quan (lỗi, động cơ, mục đích), Mặt khách quan (hành vi, hậu quả, quan hệ nhân quả), Chủ thể và Khách thể. Tránh nhầm với 3 bộ phận quy phạm PL (Giả định, Quy định, Chế tài)."
+    },
+    {
+      "id": "ch2_q81_n38",
+      "chapter": 2,
+      "chapterTitle": "Chương 2: Một số vấn đề chung về Pháp luật",
+      "num": "38",
+      "question": "Chủ thể quan hệ pháp luật phải có:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Năng lực pháp luật và năng lực công dân"
+        },
+        {
+          "letter": "B",
+          "text": "Năng lực hành vi và năng lực nhận thức"
+        },
+        {
+          "letter": "C",
+          "text": "Năng lực hành vi và năng lực công dân"
+        },
+        {
+          "letter": "D",
+          "text": "Năng lực pháp luật và năng lực hành vi"
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "Điều kiện để cá nhân hoặc tổ chức trở thành chủ thể của quan hệ pháp luật là phải có Năng lực chủ thể, hợp thành bởi 2 yếu tố: Năng lực pháp luật và Năng lực hành vi."
+    },
+    {
+      "id": "ch2_q82_n43",
+      "chapter": 2,
+      "chapterTitle": "Chương 2: Một số vấn đề chung về Pháp luật",
+      "num": "43",
+      "question": "Vi phạm pháp luật có mấy biểu hiện (dấu hiệu) cơ bản:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "2"
+        },
+        {
+          "letter": "B",
+          "text": "3"
+        },
+        {
+          "letter": "C",
+          "text": "4"
+        },
+        {
+          "letter": "D",
+          "text": "5"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": "Vi phạm pháp luật có 4 dấu hiệu cơ bản nhận diện: (1) Hành vi xác định của con người; (2) Trái pháp luật; (3) Có lỗi; (4) Do chủ thể có năng lực trách nhiệm pháp lý thực hiện.\n💡 Ghi chú trong đề: Hành vi xác định của con người; Trái pháp luật; Có lỗi; Do chủ thể có năng lực trách nhiệm pháp lý thực hiện."
+    },
+    {
+      "id": "ch2_q83_n56",
+      "chapter": 2,
+      "chapterTitle": "Chương 2: Một số vấn đề chung về Pháp luật",
+      "num": "56",
+      "question": "Cơ cấu của quy phạm pháp luật bao gồm:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Mặt chủ quan, mặt khách quan, chủ thể, khách thể"
+        },
+        {
+          "letter": "B",
+          "text": "Chủ thể, nội dung, khách thể"
+        },
+        {
+          "letter": "C",
+          "text": "Giả định, quy định và chế tài"
+        },
+        {
+          "letter": "D",
+          "text": "Chủ thể, khách thể và nội dung"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": "Quy phạm pháp luật điển hình gồm 3 bộ phận: Giả định (chủ thể & hoàn cảnh), Quy định (cách thức xử sự: làm/không được làm) và Chế tài (biện pháp xử lý khi vi phạm)."
+    },
+    {
+      "id": "ch2_q84_n70",
+      "chapter": 2,
+      "chapterTitle": "Chương 2: Một số vấn đề chung về Pháp luật",
+      "num": "70",
+      "question": "Có bao nhiêu loại vi phạm pháp luật:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "2"
+        },
+        {
+          "letter": "B",
+          "text": "3"
+        },
+        {
+          "letter": "C",
+          "text": "4"
+        },
+        {
+          "letter": "D",
+          "text": "5"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": "Có 4 loại vi phạm pháp luật tương ứng với 4 loại trách nhiệm pháp lý: vi phạm hình sự, vi phạm hành chính, vi phạm dân sự và vi phạm kỷ luật.\n💡 Ghi chú trong đề: Hình sự, dân sự, hành chính, kỷ luật."
+    },
+    {
+      "id": "ch2_q85_n74",
+      "chapter": 2,
+      "chapterTitle": "Chương 2: Một số vấn đề chung về Pháp luật",
+      "num": "74",
+      "question": "Có bao nhiêu hình thức thực hiện pháp luật:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "2"
+        },
+        {
+          "letter": "B",
+          "text": "3"
+        },
+        {
+          "letter": "C",
+          "text": "4"
+        },
+        {
+          "letter": "D",
+          "text": "5"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": "Có 4 hình thức thực hiện pháp luật: Tuân thủ pháp luật, Thi hành pháp luật, Sử dụng pháp luật và Áp dụng pháp luật.\n💡 Ghi chú trong đề: Tuân thủ pháp luật, thi hành pháp luật, sử dụng pháp luật, áp dụng pháp luật."
+    },
+    {
+      "id": "ch7_q86_n86",
+      "chapter": 7,
+      "chapterTitle": "Chương 7: Luật Hình sự",
+      "num": "86",
+      "question": "Chọn đáp án đúng cho chỗ trống câu: \"Trách nhiệm pháp lý hình sự là trách nhiệm pháp lý nghiêm khắc nhất, do ......... áp dụng cho chủ thể đã thực hiện hành vi phạm tội?\"",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Tòa án"
+        },
+        {
+          "letter": "B",
+          "text": "Viện kiểm sát"
+        },
+        {
+          "letter": "C",
+          "text": "Công an"
+        },
+        {
+          "letter": "D",
+          "text": "Cơ quan nhà nước có thẩm quyền"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "Trong bộ máy nhà nước, chỉ có Tòa án nhân dân mới có thẩm quyền xét xử, tuyên tội danh và áp dụng trách nhiệm pháp lý hình sự (hình phạt) đối với người/pháp nhân thương mại phạm tội."
+    },
+    {
+      "id": "ch7_q87_n88",
+      "chapter": 7,
+      "chapterTitle": "Chương 7: Luật Hình sự",
+      "num": "88",
+      "question": "Chế tài nghiêm khắc nhất trong các loại trách nhiệm pháp lý là:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Chế tài kỷ luật"
+        },
+        {
+          "letter": "B",
+          "text": "Chế tài hành chính"
+        },
+        {
+          "letter": "C",
+          "text": "Chế tài hình sự"
+        },
+        {
+          "letter": "D",
+          "text": "Chế tài dân sự"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": "Trong 4 loại chế tài (hình sự, hành chính, dân sự, kỷ luật), chế tài hình sự là nghiêm khắc nhất vì có thể tước quyền tự do (phạt tù, chung thân) thậm chí tước bỏ tính mạng (tử hình)."
+    },
+    {
+      "id": "ch2_q88_n90",
+      "chapter": 2,
+      "chapterTitle": "Chương 2: Một số vấn đề chung về Pháp luật",
+      "num": "90",
+      "question": "Căn cứ phân định các ngành luật trong hệ thống pháp luật Việt Nam là:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Căn cứ vào chủ thể các quan hệ xã hội"
+        },
+        {
+          "letter": "B",
+          "text": "Đối tượng điều chỉnh và phương pháp điều chỉnh"
+        },
+        {
+          "letter": "C",
+          "text": "Căn cứ lĩnh vực chung hay riêng trong xã hội"
+        },
+        {
+          "letter": "D",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": "Các ngành luật độc lập trong hệ thống pháp luật được phân định dựa trên 2 tiêu chí khoa học: Đối tượng điều chỉnh (loại quan hệ xã hội) và Phương pháp điều chỉnh (cách thức tác động của pháp luật)."
+    },
+    {
+      "id": "ch3_q89_n93",
+      "chapter": 3,
+      "chapterTitle": "Chương 3: Luật Hiến pháp",
+      "num": "93",
+      "question": "Cơ quan nào sau đây có thẩm quyền quyết định đại xá:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Quốc hội"
+        },
+        {
+          "letter": "B",
+          "text": "Chính phủ"
+        },
+        {
+          "letter": "C",
+          "text": "Chủ tịch nước"
+        },
+        {
+          "letter": "D",
+          "text": "Thủ tướng Chính phủ"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "Cần phân biệt rõ: Quốc hội có thẩm quyền quyết định ĐẠI xá (tha tội hàng loạt nhân sự kiện trọng đại của đất nước), còn Chủ tịch nước quyết định ĐẶC xá (tha tù trước thời hạn cho phạm nhân cụ thể)."
+    },
+    {
+      "id": "ch6_q90_n98",
+      "chapter": 6,
+      "chapterTitle": "Chương 6: Luật Dân sự - Hôn nhân & Gia đình",
+      "num": "98",
+      "question": "Các quan hệ nào sau đây là đối tượng điều chỉnh của Luật Dân sự?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Quan hệ tài sản phát sinh trong mua bán giữa cá nhân với cá nhân"
+        },
+        {
+          "letter": "B",
+          "text": "Quan hệ liên quan đến danh dự, nhân phẩm phát sinh giữa các chủ thể với nhau"
+        },
+        {
+          "letter": "C",
+          "text": "Quan hệ giữa tác giả với tác phẩm của họ"
+        },
+        {
+          "letter": "D",
+          "text": "Tất cả đều đúng"
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "Luật Dân sự điều chỉnh các quan hệ tài sản (mua bán, vay mượn, thừa kế...) và các quan hệ nhân thân (danh dự, nhân phẩm, quyền tác giả...) trên cơ sở bình đẳng, tự nguyện → Tất cả đều đúng."
+    },
+    {
+      "id": "ch6_q91_n104",
+      "chapter": 6,
+      "chapterTitle": "Chương 6: Luật Dân sự - Hôn nhân & Gia đình",
+      "num": "104",
+      "question": "Có bao nhiêu hình thức thừa kế theo quy định pháp luật dân sự Việt Nam?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "2"
+        },
+        {
+          "letter": "B",
+          "text": "3"
+        },
+        {
+          "letter": "C",
+          "text": "4"
+        },
+        {
+          "letter": "D",
+          "text": "5"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "Bộ luật Dân sự 2015 quy định 2 hình thức thừa kế: Thừa kế theo di chúc (ưu tiên thực hiện theo ý chí hợp pháp của người chết) và Thừa kế theo pháp luật (chia theo hàng thừa kế khi không có di chúc hoặc di chúc vô hiệu).\n💡 Ghi chú trong đề: Thừa kế theo di chúc và thừa kế theo pháp luật."
+    },
+    {
+      "id": "ch6_q92_n105",
+      "chapter": 6,
+      "chapterTitle": "Chương 6: Luật Dân sự - Hôn nhân & Gia đình",
+      "num": "105",
+      "question": "Các trường hợp chiếm hữu nào sau đây là chiếm hữu bất hợp pháp?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Chiếm hữu của chủ sở hữu vật"
+        },
+        {
+          "letter": "B",
+          "text": "Chiếm hữu vật đánh rơi không khai báo"
+        },
+        {
+          "letter": "C",
+          "text": "Chiếm hữu do chủ sở hữu vật ủy quyền"
+        },
+        {
+          "letter": "D",
+          "text": "Chiếm hữu thông qua việc thuê vật của chủ sở hữu"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": "Chiếm hữu vật do người khác đánh rơi/bỏ quên mà không khai báo, giao nộp theo quy định là chiếm hữu không có căn cứ pháp luật (chiếm hữu bất hợp pháp). Còn thuê tài sản hay chủ sở hữu trực tiếp giữ đều hợp pháp."
+    },
+    {
+      "id": "ch6_q93_n106",
+      "chapter": 6,
+      "chapterTitle": "Chương 6: Luật Dân sự - Hôn nhân & Gia đình",
+      "num": "106",
+      "question": "Các trường hợp quyền định đoạt tài sản của chủ sở hữu bị hạn chế:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Bán vật là di tích lịch sử"
+        },
+        {
+          "letter": "B",
+          "text": "Bán vật đang thế chấp"
+        },
+        {
+          "letter": "C",
+          "text": "Bán cổ vật đang cầm cố"
+        },
+        {
+          "letter": "D",
+          "text": "Tất cả đều đúng"
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "Quyền định đoạt bị pháp luật hạn chế khi tài sản là di tích lịch sử – văn hóa (nhà nước ưu tiên mua/quản lý) hoặc đang dùng để bảo đảm nghĩa vụ dân sự như cầm cố, thế chấp chưa giải chấp → Tất cả đều đúng."
+    },
+    {
+      "id": "ch7_q94_n114",
+      "chapter": 7,
+      "chapterTitle": "Chương 7: Luật Hình sự",
+      "num": "114",
+      "question": "Chủ thể thực hiện vi phạm hình sự có thể là:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Tổ chức pháp nhân"
+        },
+        {
+          "letter": "B",
+          "text": "Cá nhân có năng lực trách nhiệm hình sự"
+        },
+        {
+          "letter": "C",
+          "text": "Tổ chức không là pháp nhân"
+        },
+        {
+          "letter": "D",
+          "text": "Người tâm thần"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": "Trong câu hỏi này, đối chiếu với 4 phương án chỉ có 'Cá nhân có năng lực trách nhiệm hình sự' đạt tuổi và khả năng nhận thức, điều khiển hành vi là đáp án đúng (tổ chức thông thường chưa đủ điều kiện nếu không phải pháp nhân thương mại)."
+    },
+    {
+      "id": "ch7_q95_n122",
+      "chapter": 7,
+      "chapterTitle": "Chương 7: Luật Hình sự",
+      "num": "122",
+      "question": "Chủ thể thực hiện hành vi vi phạm hình sự có thể là:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Cá nhân có năng lực trách nhiệm hình sự"
+        },
+        {
+          "letter": "B",
+          "text": "Tổ chức là pháp nhân thương mại"
+        },
+        {
+          "letter": "C",
+          "text": "Tổ chức"
+        },
+        {
+          "letter": "D",
+          "text": "Câu A & B đúng"
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "Theo BLHS 2015 (sửa đổi, bổ sung 2017), ngoài cá nhân có năng lực TNHS còn bổ sung thêm Pháp nhân thương mại chịu TNHS đối với một số tội danh (buôn lậu, trốn thuế, gây ô nhiễm môi trường...) → Câu A & B đúng.\n💡 Ghi chú trong đề: Theo BLHS 2015 sửa đổi 2017: cá nhân và pháp nhân thương mại."
+    },
+    {
+      "id": "ch5_q96_n128",
+      "chapter": 5,
+      "chapterTitle": "Chương 5: Luật Phòng, chống tham nhũng",
+      "num": "128",
+      "question": "Có bao nhiêu hành vi tham nhũng trong khu vực nhà nước theo quy định của pháp luật hiện hành?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "15 hành vi"
+        },
+        {
+          "letter": "B",
+          "text": "05 hành vi"
+        },
+        {
+          "letter": "C",
+          "text": "07 hành vi"
+        },
+        {
+          "letter": "D",
+          "text": "12 hành vi"
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "Điều 2 Luật Phòng, chống tham nhũng 2018 liệt kê cụ thể 12 hành vi tham nhũng trong khu vực nhà nước (và 3 hành vi trong khu vực ngoài nhà nước gồm tham ô, nhận hối lộ, đưa/môi giới hối lộ)."
+    },
+    {
+      "id": "ch3_q97_n141",
+      "chapter": 3,
+      "chapterTitle": "Chương 3: Luật Hiến pháp",
+      "num": "141",
+      "question": "Cơ quan có chức năng thực hiện quyền công tố và kiểm sát các hoạt động tư pháp là?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Quốc hội"
+        },
+        {
+          "letter": "B",
+          "text": "Tòa án"
+        },
+        {
+          "letter": "C",
+          "text": "Chính phủ"
+        },
+        {
+          "letter": "D",
+          "text": "Viện kiểm sát"
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "Viện kiểm sát nhân dân là cơ quan thực hành quyền công tố (buộc tội trước Tòa) và kiểm sát hoạt động tư pháp theo Điều 107 Hiến pháp 2013."
+    },
+    {
+      "id": "ch6_q98_n143",
+      "chapter": 6,
+      "chapterTitle": "Chương 6: Luật Dân sự - Hôn nhân & Gia đình",
+      "num": "143",
+      "question": "Cá nhân không có năng lực hành vi dân sự khi:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Nghiện rượu"
+        },
+        {
+          "letter": "B",
+          "text": "Bị Tòa án tuyên bố mất năng lực hành vi dân sự"
+        },
+        {
+          "letter": "C",
+          "text": "Bị mất trí"
+        },
+        {
+          "letter": "D",
+          "text": "Đủ 6 tuổi đến dưới 18 tuổi"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": "Theo Điều 22 Bộ luật Dân sự 2015, người thành niên do bệnh tâm thần hoặc bệnh khác không thể nhận thức, làm chủ hành vi thì theo yêu cầu của người liên quan, Tòa án ra quyết định tuyên bố người này mất năng lực hành vi dân sự (và trẻ dưới 6 tuổi chưa có NLHVDS)."
+    },
+    {
+      "id": "ch3_q99_n144",
+      "chapter": 3,
+      "chapterTitle": "Chương 3: Luật Hiến pháp",
+      "num": "144",
+      "question": "Cơ quan hành chính Nhà nước trong bộ máy Nhà nước ta là:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Hội đồng nhân dân"
+        },
+        {
+          "letter": "B",
+          "text": "Viện kiểm sát nhân dân"
+        },
+        {
+          "letter": "C",
+          "text": "Tòa án nhân dân"
+        },
+        {
+          "letter": "D",
+          "text": "Bộ Tư pháp"
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "Bộ Tư pháp là cơ quan của Chính phủ thực hiện chức năng quản lý nhà nước (cơ quan hành chính nhà nước ở trung ương). Tuyệt đối không nhầm chữ 'Tư pháp' sang cơ quan xét xử (Tòa án) hay công tố (Viện kiểm sát)."
+    },
+    {
+      "id": "ch2_q100_n145",
+      "chapter": 2,
+      "chapterTitle": "Chương 2: Một số vấn đề chung về Pháp luật",
+      "num": "145",
+      "question": "Chủ thể có tự do ý chí để lựa chọn cách thức xử sự phù hợp với ý chí của mình là dấu hiệu thuộc về:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Năng lực pháp luật"
+        },
+        {
+          "letter": "B",
+          "text": "Năng lực trách nhiệm pháp lý"
+        },
+        {
+          "letter": "C",
+          "text": "Năng lực chủ thể"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": "(Lưu ý: File gốc câu này bị khuyết phương án D và chưa tô đậm đáp án. Theo lý thuyết pháp lý chuẩn, 'có tự do ý chí để lựa chọn cách thức xử sự' là dấu hiệu đặc trưng của Năng lực hành vi — bộ phận hợp thành nên Năng lực chủ thể [C]. Phân biệt: Năng lực pháp luật [A] chỉ là khả năng được hưởng quyền và nghĩa vụ do luật quy định từ khi sinh ra.)"
+    },
+    {
+      "id": "ch4_q101_n18",
+      "chapter": 4,
+      "chapterTitle": "Chương 4: Luật Hành chính",
+      "num": "18",
+      "question": "Chủ thể của vi phạm hành chính là:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Cá nhân, pháp nhân"
+        },
+        {
+          "letter": "B",
+          "text": "Tổ chức"
+        },
+        {
+          "letter": "C",
+          "text": "Cá nhân, tổ chức"
+        },
+        {
+          "letter": "D",
+          "text": "Tất cả chủ thể trên"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": "Theo Luật Xử lý vi phạm hành chính, chủ thể của vi phạm hành chính bao gồm cả cá nhân (từ đủ 14 tuổi trở lên, có năng lực nhận thức) và tổ chức (cơ quan, doanh nghiệp, đơn vị sự nghiệp...)."
+    },
+    {
+      "id": "ch4_q102_n19",
+      "chapter": 4,
+      "chapterTitle": "Chương 4: Luật Hành chính",
+      "num": "19",
+      "question": "Các yếu tố cấu thành vi phạm hành chính gồm:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Mặt khách quan, chủ thể, khách thể"
+        },
+        {
+          "letter": "B",
+          "text": "Chủ thể, nội dung, khách thể"
+        },
+        {
+          "letter": "C",
+          "text": "Mặt chủ quan, mặt khách quan, chủ thể"
+        },
+        {
+          "letter": "D",
+          "text": "Mặt chủ quan, mặt khách quan, chủ thể, khách thể"
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "Tương tự vi phạm pháp luật nói chung, cấu thành của một vi phạm hành chính gồm 4 yếu tố: Mặt chủ quan (lỗi...), Mặt khách quan (hành vi VPHC...), Chủ thể (cá nhân, tổ chức) và Khách thể (trật tự quản lý hành chính)."
+    },
+    {
+      "id": "ch8_q103_n33",
+      "chapter": 8,
+      "chapterTitle": "Chương 8: Luật Lao động",
+      "num": "33",
+      "question": "Các hình thức trả lương?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Trả lương theo thời gian"
+        },
+        {
+          "letter": "B",
+          "text": "Trả lương theo sản phẩm"
+        },
+        {
+          "letter": "C",
+          "text": "Trả lương theo khoán"
+        },
+        {
+          "letter": "D",
+          "text": "Tất cả đều đúng"
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "Theo Điều 96 Bộ luật Lao động 2019, hai bên thỏa thuận lựa chọn 1 trong 3 hình thức trả lương: theo thời gian, theo sản phẩm hoặc trả lương khoán → Tất cả đều đúng."
+    },
+    {
+      "id": "ch3_q104_n47",
+      "chapter": 3,
+      "chapterTitle": "Chương 3: Luật Hiến pháp",
+      "num": "47",
+      "question": "Chính phủ chịu trách nhiệm trước Quốc hội và báo cáo công tác trước:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Quốc hội"
+        },
+        {
+          "letter": "B",
+          "text": "Chủ tịch nước"
+        },
+        {
+          "letter": "C",
+          "text": "Ủy ban Thường vụ Quốc hội"
+        },
+        {
+          "letter": "D",
+          "text": "Tất cả đáp án trên"
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "Theo Điều 94 Hiến pháp 2013, Chính phủ chịu trách nhiệm trước Quốc hội và báo cáo công tác trước cả 3 chủ thể: Quốc hội, Ủy ban Thường vụ Quốc hội và Chủ tịch nước → Tất cả đáp án trên."
+    },
+    {
+      "id": "ch3_q105_n49",
+      "chapter": 3,
+      "chapterTitle": "Chương 3: Luật Hiến pháp",
+      "num": "49",
+      "question": "Cơ quan xét xử của nước CHXHCNVN là?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Quốc hội"
+        },
+        {
+          "letter": "B",
+          "text": "Viện kiểm sát"
+        },
+        {
+          "letter": "C",
+          "text": "Tòa án nhân dân"
+        },
+        {
+          "letter": "D",
+          "text": "Chính phủ"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": "Theo Điều 102 Hiến pháp 2013, Tòa án nhân dân là cơ quan xét xử của nước CHXHCN Việt Nam, thực hiện quyền tư pháp."
+    },
+    {
+      "id": "ch4_q106_n54",
+      "chapter": 4,
+      "chapterTitle": "Chương 4: Luật Hành chính",
+      "num": "54",
+      "question": "Cá nhân là chủ thể của vi phạm hành chính phải đạt độ tuổi nhất định là?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Từ đủ 16 tuổi trở lên"
+        },
+        {
+          "letter": "B",
+          "text": "Từ đủ 18 tuổi trở lên"
+        },
+        {
+          "letter": "C",
+          "text": "Từ đủ 14 tuổi trở lên"
+        },
+        {
+          "letter": "D",
+          "text": "Từ đủ 20 tuổi trở lên"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": "Theo Điều 5 Luật Xử lý vi phạm hành chính, cá nhân từ đủ 14 tuổi đến dưới 16 tuổi bị xử phạt VPHC do cố ý; từ đủ 16 tuổi trở lên bị xử phạt về mọi vi phạm hành chính → mốc tối thiểu là từ đủ 14 tuổi trở lên.\n💡 Ghi chú trong đề: Từ đủ 14 đến dưới 16 tuổi chịu trách nhiệm do cố ý; từ đủ 16 tuổi chịu trách nhiệm về mọi VPHC."
+    },
+    {
+      "id": "ch4_q107_n55",
+      "chapter": 4,
+      "chapterTitle": "Chương 4: Luật Hành chính",
+      "num": "55",
+      "question": "Các hình thức xử phạt vi phạm hành chính bao gồm:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Cảnh cáo, cải tạo không giam giữ"
+        },
+        {
+          "letter": "B",
+          "text": "Cảnh cáo, tù có thời hạn, tù chung thân"
+        },
+        {
+          "letter": "C",
+          "text": "Cảnh cáo, phạt tiền, tịch thu tang vật, phương tiện vi phạm hành chính, trục xuất..."
+        },
+        {
+          "letter": "D",
+          "text": "Cảnh cáo, phạt tiền, tù có thời hạn"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": "Luật Xử lý vi phạm hành chính quy định 5 hình thức xử phạt: Cảnh cáo; Phạt tiền; Tước quyền sử dụng giấy phép/chứng chỉ hành nghề có thời hạn hoặc đình chỉ hoạt động có thời hạn; Tịch thu tang vật, phương tiện VPHC; Trục xuất."
+    },
+    {
+      "id": "ch1_q108_n3",
+      "chapter": 1,
+      "chapterTitle": "Chương 1: Một số vấn đề cơ bản về Nhà nước",
+      "num": "3",
+      "question": "Nguyên nhân cốt lõi dẫn đến sự ra đời của nhà nước là:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Nguyên nhân kinh tế"
+        },
+        {
+          "letter": "B",
+          "text": "Nguyên nhân xã hội"
+        },
+        {
+          "letter": "C",
+          "text": "Cả A và B đều đúng"
+        },
+        {
+          "letter": "D",
+          "text": "Cả A và B đều sai"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "Theo học thuyết Mác – Lênin, nguồn gốc sâu xa và cốt lõi sinh ra Nhà nước là nguyên nhân kinh tế (lực lượng sản xuất phát triển dẫn đến dư thừa của cải và xuất hiện chế độ tư hữu về tư liệu sản xuất), kéo theo sự phân hóa giai cấp."
+    },
+    {
+      "id": "ch1_q109_n4",
+      "chapter": 1,
+      "chapterTitle": "Chương 1: Một số vấn đề cơ bản về Nhà nước",
+      "num": "4",
+      "question": "Nhà nước do giai cấp thống trị lập nên nhằm đảm bảo quyền và lợi ích của mình là quan điểm của học thuyết:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Gia trưởng"
+        },
+        {
+          "letter": "B",
+          "text": "Thần học"
+        },
+        {
+          "letter": "C",
+          "text": "Mác - Lênin"
+        },
+        {
+          "letter": "D",
+          "text": "Khế ước xã hội"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": "Học thuyết Mác – Lênin chỉ rõ bản chất giai cấp của Nhà nước: Nhà nước không đứng trên giai cấp mà là sản phẩm của mâu thuẫn giai cấp không thể điều hòa, là bộ máy bảo vệ quyền lợi của giai cấp thống trị."
+    },
+    {
+      "id": "ch1_q110_n15",
+      "chapter": 1,
+      "chapterTitle": "Chương 1: Một số vấn đề cơ bản về Nhà nước",
+      "num": "15",
+      "question": "Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam là nhà nước:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Có chủ quyền chung, toàn vẹn lãnh thổ"
+        },
+        {
+          "letter": "B",
+          "text": "Có một hệ thống pháp luật áp dụng trên toàn lãnh thổ"
+        },
+        {
+          "letter": "C",
+          "text": "Có hai hệ thống cơ quan nhà nước"
+        },
+        {
+          "letter": "D",
+          "text": "A và B đúng"
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "Việt Nam là nhà nước đơn nhất nên có chủ quyền chung toàn vẹn lãnh thổ (A) và một hệ thống pháp luật thống nhất áp dụng trên toàn lãnh thổ (B) — không có 2 hệ thống cơ quan như nhà nước liên bang → A và B đúng."
+    },
+    {
+      "id": "ch2_q111_n50",
+      "chapter": 2,
+      "chapterTitle": "Chương 2: Một số vấn đề chung về Pháp luật",
+      "num": "50",
+      "question": "Nội dung của quan hệ pháp luật là:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Quyền và nghĩa vụ của các chủ thể trong quan hệ pháp luật"
+        },
+        {
+          "letter": "B",
+          "text": "Những giá trị mà các chủ thể quan hệ pháp luật muốn đạt được"
+        },
+        {
+          "letter": "C",
+          "text": "Là các bên tham gia vào quan hệ pháp luật"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "Nội dung của quan hệ pháp luật là tổng thể quyền chủ thể và nghĩa vụ pháp lý của các bên tham gia quan hệ pháp luật đó. (Đừng nhầm với Khách thể là giá trị/lợi ích các bên muốn đạt được)."
+    },
+    {
+      "id": "ch2_q112_n62",
+      "chapter": 2,
+      "chapterTitle": "Chương 2: Một số vấn đề chung về Pháp luật",
+      "num": "62",
+      "question": "Nghị định là văn bản quy phạm pháp luật do cơ quan Nhà nước nào có thẩm quyền ban hành:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Chính phủ"
+        },
+        {
+          "letter": "B",
+          "text": "Ủy ban Thường vụ Quốc hội"
+        },
+        {
+          "letter": "C",
+          "text": "Thủ tướng Chính phủ"
+        },
+        {
+          "letter": "D",
+          "text": "Chủ tịch nước"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "Theo Luật Ban hành văn bản quy phạm pháp luật: Quốc hội ban hành Luật; UBTVQH ban hành Pháp lệnh; Chủ tịch nước ban hành Lệnh; Chính phủ ban hành Nghị định; Bộ trưởng ban hành Thông tư."
+    },
+    {
+      "id": "ch2_q113_n78",
+      "chapter": 2,
+      "chapterTitle": "Chương 2: Một số vấn đề chung về Pháp luật",
+      "num": "78",
+      "question": "Năng lực trách nhiệm pháp lý là:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Khả năng của cá nhân thực hiện được những hành vi nhất định"
+        },
+        {
+          "letter": "B",
+          "text": "Khả năng của tổ chức thực hiện được những hành vi nhất định"
+        },
+        {
+          "letter": "C",
+          "text": "Khả năng của cá nhân, tổ chức phải gánh chịu trách nhiệm từ hành vi trái pháp luật và hậu quả từ hành vi đó"
+        },
+        {
+          "letter": "D",
+          "text": "Tất cả đều đúng"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": "Năng lực trách nhiệm pháp lý là khả năng của cá nhân hoặc tổ chức phải tự gánh chịu trách nhiệm và hậu quả pháp lý bất lợi từ hành vi trái pháp luật có lỗi mà mình đã thực hiện."
+    },
+    {
+      "id": "ch3_q114_n96",
+      "chapter": 3,
+      "chapterTitle": "Chương 3: Luật Hiến pháp",
+      "num": "96",
+      "question": "Những quyền và nghĩa vụ của công dân được quy định trong:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Rất nhiều văn bản pháp luật khác nhau"
+        },
+        {
+          "letter": "B",
+          "text": "Luật Dân sự"
+        },
+        {
+          "letter": "C",
+          "text": "Luật Lao động"
+        },
+        {
+          "letter": "D",
+          "text": "Hiến pháp"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "Các quyền và nghĩa vụ cơ bản của công dân được Hiến pháp ghi nhận ở tầm nguyên tắc chung, sau đó được quy định chi tiết và cụ thể hóa trong rất nhiều văn bản pháp luật khác nhau (Dân sự, Hình sự, Lao động, Thuế...)."
+    },
+    {
+      "id": "ch6_q115_n102",
+      "chapter": 6,
+      "chapterTitle": "Chương 6: Luật Dân sự - Hôn nhân & Gia đình",
+      "num": "102",
+      "question": "Nội dung quyền sở hữu bao gồm:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Quyền chiếm hữu"
+        },
+        {
+          "letter": "B",
+          "text": "Quyền sử dụng"
+        },
+        {
+          "letter": "C",
+          "text": "Quyền định đoạt"
+        },
+        {
+          "letter": "D",
+          "text": "Tất cả đều đúng"
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "Điều 158 Bộ luật Dân sự 2015 quy định nội dung quyền sở hữu gồm 3 quyền năng hợp thành: Quyền chiếm hữu, Quyền sử dụng và Quyền định đoạt → Tất cả đều đúng."
+    },
+    {
+      "id": "ch6_q116_n111",
+      "chapter": 6,
+      "chapterTitle": "Chương 6: Luật Dân sự - Hôn nhân & Gia đình",
+      "num": "111",
+      "question": "Người không được thừa kế di sản là:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Người bị bệnh tâm thần"
+        },
+        {
+          "letter": "B",
+          "text": "Người chết cùng thời điểm với người để lại di sản thừa kế"
+        },
+        {
+          "letter": "C",
+          "text": "Người chưa thành niên"
+        },
+        {
+          "letter": "D",
+          "text": "Tất cả đều đúng"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": "Theo Điều 613 và Điều 619 BLDS 2015, người thừa kế là cá nhân phải còn sống vào thời điểm mở thừa kế; người chết cùng thời điểm (hoặc chết trước) không được trực tiếp hưởng thừa kế di sản của người để lại di sản."
+    },
+    {
+      "id": "ch8_q117_n135",
+      "chapter": 8,
+      "chapterTitle": "Chương 8: Luật Lao động",
+      "num": "135",
+      "question": "Nguyên tắc giao kết hợp đồng lao động là?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Tự nguyện"
+        },
+        {
+          "letter": "B",
+          "text": "Bình đẳng"
+        },
+        {
+          "letter": "C",
+          "text": "Thỏa thuận"
+        },
+        {
+          "letter": "D",
+          "text": "Tất cả đều đúng"
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "Theo Điều 15 Bộ luật Lao động 2019, giao kết hợp đồng lao động dựa trên các nguyên tắc: Tự nguyện, bình đẳng, thiện chí, hợp tác, trung thực và thỏa thuận không trái pháp luật → Tất cả đều đúng."
+    },
+    {
+      "id": "ch6_q118_n142",
+      "chapter": 6,
+      "chapterTitle": "Chương 6: Luật Dân sự - Hôn nhân & Gia đình",
+      "num": "142",
+      "question": "Năng lực hành vi dân sự của cá nhân bị hạn chế khi:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Không có khả năng nhận thức"
+        },
+        {
+          "letter": "B",
+          "text": "Đủ 6 tuổi đến chưa đủ 18 tuổi"
+        },
+        {
+          "letter": "C",
+          "text": "Bị nghiện ma túy"
+        },
+        {
+          "letter": "D",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": "Theo đáp án trong ngân hàng ôn: Người từ đủ 6 tuổi đến chưa đủ 18 tuổi chỉ có năng lực hành vi dân sự một phần (chưa đầy đủ), bị hạn chế khi xác lập giao dịch ngoài nhu cầu sinh hoạt hằng ngày. (Bổ sung theo BLDS 2015: người nghiện ma túy/chất kích thích dẫn đến phá tán tài sản phải có Quyết định tuyên bố của Tòa án mới bị coi là hạn chế NLHVDS).\n💡 Ghi chú trong đề: Ghi chú: Theo Bộ luật Dân sự, người nghiện ma túy, chất kích thích khác phá tán tài sản thì bị Tòa án tuyên bố hạn chế NLHV; người từ đủ 6 đến chưa đủ 18 tuổi có năng lực hành vi một phần."
+    },
+    {
+      "id": "ch6_q119_n146",
+      "chapter": 6,
+      "chapterTitle": "Chương 6: Luật Dân sự - Hôn nhân & Gia đình",
+      "num": "146",
+      "question": "Người thừa kế tài sản theo di chúc là:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Người đủ 18 tuổi vào thời điểm mở thừa kế"
+        },
+        {
+          "letter": "B",
+          "text": "Người còn sống vào thời điểm mở thừa kế"
+        },
+        {
+          "letter": "C",
+          "text": "Người không có tài sản"
+        },
+        {
+          "letter": "D",
+          "text": "Là công dân Việt Nam"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": "Theo Điều 613 BLDS 2015, người được hưởng thừa kế theo di chúc (kể cả cá nhân ngoài gia đình được chỉ định) bắt buộc phải là người còn sống vào thời điểm mở thừa kế (hoặc sinh ra và còn sống sau đó nếu đã thành thai trước khi người để lại di sản chết)."
+    },
+    {
+      "id": "ch1_q120_n5",
+      "chapter": 1,
+      "chapterTitle": "Chương 1: Một số vấn đề cơ bản về Nhà nước",
+      "num": "5",
+      "question": "Nhà nước xuất hiện khi có những điều kiện gì?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Khi có loài người là khi có nhà nước"
+        },
+        {
+          "letter": "B",
+          "text": "Chỉ khi có sự xuất hiện của chế độ tư hữu và sự phân hoá xã hội thành giai cấp"
+        },
+        {
+          "letter": "C",
+          "text": "Khi có sự xuất hiện của đồng tiền"
+        },
+        {
+          "letter": "D",
+          "text": "Khi có sự xuất hiện của quân đội"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": "Theo học thuyết Mác – Lênin, Nhà nước chỉ xuất hiện khi hội đủ 2 tiền đề: xuất hiện chế độ tư hữu (nguyên nhân kinh tế) và sự phân hóa xã hội thành các giai cấp đối kháng (nguyên nhân xã hội)."
+    },
+    {
+      "id": "ch6_q121_n26",
+      "chapter": 6,
+      "chapterTitle": "Chương 6: Luật Dân sự - Hôn nhân & Gia đình",
+      "num": "26",
+      "question": "Nhà nước có thừa nhận hôn nhân giữa những người cùng giới tính không?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Có"
+        },
+        {
+          "letter": "B",
+          "text": "Không"
+        },
+        {
+          "letter": "C",
+          "text": "Thừa nhận nhưng có điều kiện"
+        },
+        {
+          "letter": "D",
+          "text": "Tất cả phương án đều sai"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": "Khoản 2 Điều 8 Luật Hôn nhân và gia đình 2014 quy định: 'Nhà nước không thừa nhận hôn nhân giữa những người cùng giới tính' (tức không cấm chung sống nhưng không cho phép đăng ký kết hôn hợp pháp)."
+    },
+    {
+      "id": "ch8_q122_n28",
+      "chapter": 8,
+      "chapterTitle": "Chương 8: Luật Lao động",
+      "num": "28",
+      "question": "Người lao động có quyền nào dưới đây?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Từ chối làm việc nếu có nguy cơ rõ ràng đe dọa trực tiếp đến tính mạng, sức khoẻ trong quá trình thực hiện công việc"
+        },
+        {
+          "letter": "B",
+          "text": "Đơn phương chấm dứt hợp đồng"
+        },
+        {
+          "letter": "C",
+          "text": "Đình công"
+        },
+        {
+          "letter": "D",
+          "text": "Tất cả đều đúng"
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "Điều 5 Bộ luật Lao động 2019 ghi nhận đầy đủ các quyền của người lao động: từ chối làm việc khi có nguy cơ rõ ràng đe dọa tính mạng/sức khỏe, đơn phương chấm dứt hợp đồng theo luật định và đình công → Tất cả đều đúng."
+    },
+    {
+      "id": "ch8_q123_n29",
+      "chapter": 8,
+      "chapterTitle": "Chương 8: Luật Lao động",
+      "num": "29",
+      "question": "Người lao động kết hôn thì được nghỉ hưởng nguyên lương mấy ngày?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "2 ngày"
+        },
+        {
+          "letter": "B",
+          "text": "3 ngày"
+        },
+        {
+          "letter": "C",
+          "text": "4 ngày"
+        },
+        {
+          "letter": "D",
+          "text": "5 ngày"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": "Điều 115 Bộ luật Lao động 2019 (nghỉ việc riêng hưởng nguyên lương): Bản thân người lao động kết hôn nghỉ 3 ngày; con đẻ/con nuôi kết hôn nghỉ 1 ngày; cha mẹ, vợ/chồng, con chết nghỉ 3 ngày."
+    },
+    {
+      "id": "ch8_q124_n32",
+      "chapter": 8,
+      "chapterTitle": "Chương 8: Luật Lao động",
+      "num": "32",
+      "question": "Người lao động làm thêm giờ vào ngày nghỉ lễ, tết được trả thêm lương ít nhất là:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Ít nhất bằng 150% tiền lương theo công việc"
+        },
+        {
+          "letter": "B",
+          "text": "Ít nhất bằng 200% tiền lương theo công việc"
+        },
+        {
+          "letter": "C",
+          "text": "Ít nhất bằng 250% tiền lương theo công việc"
+        },
+        {
+          "letter": "D",
+          "text": "Ít nhất bằng 300% tiền lương theo công việc"
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "Theo Điều 98 BLLĐ 2019, làm thêm giờ ban ngày được trả lương ít nhất bằng: Ngày thường 150%; Ngày nghỉ hằng tuần 200%; Ngày nghỉ lễ, tết, ngày nghỉ có hưởng lương ít nhất 300% (chưa kể tiền lương ngày lễ đó đối với người hưởng lương ngày).\n💡 Ghi chú trong đề: chưa kể tiền lương ngày lễ, tết, ngày nghỉ có hưởng lương."
+    },
+    {
+      "id": "ch2_q125_n41",
+      "chapter": 2,
+      "chapterTitle": "Chương 2: Một số vấn đề chung về Pháp luật",
+      "num": "41",
+      "question": "Những yêu cầu cơ bản của pháp chế XHCN là?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Triệt để tôn trọng hiệu lực pháp lý cao nhất của Hiến pháp"
+        },
+        {
+          "letter": "B",
+          "text": "Pháp luật phải được nhận thức thống nhất và thực hiện thống nhất trong các cấp, các ngành, và trên phạm vi cả nước"
+        },
+        {
+          "letter": "C",
+          "text": "Cơ quan nhà nước, tổ chức kinh tế, tổ chức xã hội và mọi công dân đều tôn trọng và thực hiện pháp luật một cách tích cực, chủ động và có hiệu quả"
+        },
+        {
+          "letter": "D",
+          "text": "Tất cả đều đúng"
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "Pháp chế XHCN gồm các yêu cầu cơ bản đồng thời: tôn trọng tính tối cao của Hiến pháp và luật; nhận thức và áp dụng pháp luật thống nhất trên cả nước; mọi cơ quan, tổ chức, công dân đều nghiêm chỉnh chấp hành → Tất cả đều đúng."
+    },
+    {
+      "id": "ch2_q126_n15",
+      "chapter": 2,
+      "chapterTitle": "Chương 2: Một số vấn đề chung về Pháp luật",
+      "num": "15",
+      "question": "Những quan hệ nảy sinh trong đời sống xã hội, được các quy phạm pháp luật điều chỉnh trong đó các chủ thể có những quyền và nghĩa vụ pháp lý nhất định, các quan hệ này là?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Quan hệ pháp luật"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "Đây là khái niệm chuẩn xác về Quan hệ pháp luật — quan hệ xã hội được quy phạm pháp luật điều chỉnh, trong đó các bên mang quyền chủ thể và nghĩa vụ pháp lý được Nhà nước bảo đảm thực hiện."
+    },
+    {
+      "id": "ch1_q127_n1",
+      "chapter": 1,
+      "chapterTitle": "Chương 1: Một số vấn đề cơ bản về Nhà nước",
+      "num": "1",
+      "question": "Bản chất giai cấp của nhà nước được hiểu như thế nào?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Nhà nước là bộ máy chuyên chính của giai cấp nắm quyền thống trị về kinh tế, chính trị, nhằm bảo vệ lợi ích của giai cấp này"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "Bản chất giai cấp nghĩa là Nhà nước trước hết là bộ máy chuyên chính (quyền lực đặc biệt) nằm trong tay giai cấp thống trị về kinh tế và chính trị, dùng để trấn áp sự phản kháng và bảo vệ lợi ích của giai cấp cầm quyền."
+    },
+    {
+      "id": "ch2_q128_n3",
+      "chapter": 2,
+      "chapterTitle": "Chương 2: Một số vấn đề chung về Pháp luật",
+      "num": "3",
+      "question": "Bản chất của pháp luật luôn luôn mang tính:",
+      "options": [
+        {
+          "letter": "D",
+          "text": "Tính giai cấp và tính xã hội"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "Giống như Nhà nước, bản chất của pháp luật luôn là sự thống nhất giữa hai thuộc tính: Tính giai cấp (ý chí của giai cấp thống trị) và Tính xã hội (thước đo hành vi phục vụ nhu cầu trật tự chung của xã hội)."
+    },
+    {
+      "id": "ch2_q129_n4",
+      "chapter": 2,
+      "chapterTitle": "Chương 2: Một số vấn đề chung về Pháp luật",
+      "num": "4",
+      "question": "Bộ phận đảm bảo cho quy phạm pháp luật được thực hiện nghiêm chỉnh:",
+      "options": [
+        {
+          "letter": "C",
+          "text": "Chế tài"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "Trong 3 bộ phận của quy phạm pháp luật (Giả định – Quy định – Chế tài), Chế tài quy định các biện pháp cưỡng chế bất lợi khi chủ thể vi phạm phần Quy định, từ đó bảo đảm tính răn đe và hiệu lực thực tế."
+    },
+    {
+      "id": "ch1_q130_n5",
+      "chapter": 1,
+      "chapterTitle": "Chương 1: Một số vấn đề cơ bản về Nhà nước",
+      "num": "5",
+      "question": "Bản chất nhà nước là:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Tính giai cấp"
+        },
+        {
+          "letter": "B",
+          "text": "Tính giai cấp và tính xã hội"
+        },
+        {
+          "letter": "C",
+          "text": "Tính xã hội"
+        },
+        {
+          "letter": "D",
+          "text": "Không có thuộc tính nào"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": "Bản chất của nhà nước luôn gồm cả hai mặt thống nhất: Tính giai cấp (công cụ của giai cấp thống trị) và Tính xã hội (giải quyết các vấn đề chung của cộng đồng như thủy lợi, an ninh, y tế, giao thông...)."
+    },
+    {
+      "id": "ch1_q131_n11",
+      "chapter": 1,
+      "chapterTitle": "Chương 1: Một số vấn đề cơ bản về Nhà nước",
+      "num": "11",
+      "question": "Bản chất của nhà nước Việt Nam là:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Nhà nước của tất cả các dân tộc trong quốc gia Việt Nam"
+        },
+        {
+          "letter": "B",
+          "text": "Nhà nước mà trong đó quyền lực nhà nước thuộc về nhân dân"
+        },
+        {
+          "letter": "C",
+          "text": "Nhà nước thể hiện bản chất dân chủ trong các lĩnh vực kinh tế, chính trị, vai trò và ý thức xã hội"
+        },
+        {
+          "letter": "D",
+          "text": "Cả ba đều đúng"
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "Nhà nước CHXHCN Việt Nam là nhà nước thống nhất của các dân tộc cùng sinh sống trên lãnh thổ Việt Nam, tất cả quyền lực thuộc về Nhân dân và thể hiện bản chất dân chủ toàn diện → Cả ba đều đúng."
+    },
+    {
+      "id": "ch1_q132_n1",
+      "chapter": 1,
+      "chapterTitle": "Chương 1: Một số vấn đề cơ bản về Nhà nước",
+      "num": "1",
+      "question": "Bản chất của nhà nước Việt Nam là:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Nhà nước CHXHCN Việt Nam là nhà nước pháp quyền XHCN"
+        },
+        {
+          "letter": "B",
+          "text": "Nhà nước của dân, do dân, vì dân"
+        },
+        {
+          "letter": "C",
+          "text": "Nhà nước có tính xã hội rộng lớn"
+        },
+        {
+          "letter": "D",
+          "text": "Tất cả đều đúng"
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "Điều 2 Hiến pháp 2013 khẳng định: Nhà nước CHXHCN Việt Nam là Nhà nước pháp quyền xã hội chủ nghĩa của Nhân dân, do Nhân dân, vì Nhân dân và có tính xã hội rộng lớn → Tất cả đều đúng."
+    },
+    {
+      "id": "ch1_q133_n6",
+      "chapter": 1,
+      "chapterTitle": "Chương 1: Một số vấn đề cơ bản về Nhà nước",
+      "num": "6",
+      "question": "Bản chất giai cấp của nhà nước được hiểu như thế nào?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Nhà nước là bộ máy chuyên chính của giai cấp nắm quyền thống trị về kinh tế, chính trị nhằm bảo vệ lợi ích của giai cấp này"
+        },
+        {
+          "letter": "B",
+          "text": "Nhà nước là tổ chức quyền lực công cộng nhằm duy trì, bảo vệ trật tự chung của cả cộng đồng"
+        },
+        {
+          "letter": "C",
+          "text": "Chỉ có nhà nước bóc lột mới có bản chất giai cấp"
+        },
+        {
+          "letter": "D",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "Nhà nước trong xã hội có giai cấp trước hết là bộ máy quyền lực đặc biệt do giai cấp thống trị về kinh tế – chính trị tổ chức ra nhằm bảo vệ lợi ích và địa vị thống trị của giai cấp mình."
+    },
+    {
+      "id": "ch2_q134_n8",
+      "chapter": 2,
+      "chapterTitle": "Chương 2: Một số vấn đề chung về Pháp luật",
+      "num": "8",
+      "question": "Bản chất của pháp luật luôn luôn mang tính?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Tính giai cấp"
+        },
+        {
+          "letter": "B",
+          "text": "Tính xã hội"
+        },
+        {
+          "letter": "C",
+          "text": "Tính chính trị"
+        },
+        {
+          "letter": "D",
+          "text": "Tính giai cấp và xã hội"
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "Pháp luật bao giờ cũng mang bản chất kép gồm Tính giai cấp (thể hiện ý chí giai cấp cầm quyền) và Tính xã hội (đáp ứng nhu cầu điều chỉnh và ổn định chung của xã hội)."
+    },
+    {
+      "id": "ch7_q135_n38",
+      "chapter": 7,
+      "chapterTitle": "Chương 7: Luật Hình sự",
+      "num": "38",
+      "question": "Biện pháp xử lý nào sau đây không phải là hình phạt?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Cảnh cáo"
+        },
+        {
+          "letter": "B",
+          "text": "Phạt tiền"
+        },
+        {
+          "letter": "C",
+          "text": "Buộc thôi việc"
+        },
+        {
+          "letter": "D",
+          "text": "Cấm hành nghề hoặc làm công việc nhất định"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": "Cảnh cáo, phạt tiền, cấm hành nghề hoặc làm công việc nhất định đều nằm trong hệ thống hình phạt của Bộ luật Hình sự. 'Buộc thôi việc' là hình thức xử lý kỷ luật (công chức/viên chức/người lao động), không phải hình phạt hình sự.\n💡 Ghi chú trong đề: Là hình thức kỷ luật."
+    },
+    {
+      "id": "ch2_q136_n48",
+      "chapter": 2,
+      "chapterTitle": "Chương 2: Một số vấn đề chung về Pháp luật",
+      "num": "48",
+      "question": "Bộ phận của quy phạm pháp luật nêu lên cách thức xử sự cho chủ thể là:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Giả định"
+        },
+        {
+          "letter": "B",
+          "text": "Quy định"
+        },
+        {
+          "letter": "C",
+          "text": "Chế tài"
+        },
+        {
+          "letter": "D",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": "Phân biệt 3 bộ phận: Giả định (nêu điều kiện, hoàn cảnh, chủ thể); Quy định (nêu cách thức xử sự được làm, phải làm hoặc không được làm); Chế tài (nêu hậu quả pháp lý bất lợi nếu vi phạm)."
+    },
+    {
+      "id": "ch6_q137_n107",
+      "chapter": 6,
+      "chapterTitle": "Chương 6: Luật Dân sự - Hôn nhân & Gia đình",
+      "num": "107",
+      "question": "Bồi thường thiệt hại là chế tài:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Hình sự"
+        },
+        {
+          "letter": "B",
+          "text": "Hành chính"
+        },
+        {
+          "letter": "C",
+          "text": "Kỷ luật"
+        },
+        {
+          "letter": "D",
+          "text": "Dân sự"
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "Bồi thường thiệt hại (trách nhiệm khắc phục, bù đắp tổn thất tài sản hoặc tinh thần giữa các bên) là loại chế tài đặc trưng của ngành Luật Dân sự (chế tài dân sự)."
+    },
+    {
+      "id": "ch2_q138_n30",
+      "chapter": 2,
+      "chapterTitle": "Chương 2: Một số vấn đề chung về Pháp luật",
+      "num": "30",
+      "question": "Pháp luật và đạo đức là hai hiện tượng:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Đều mang tính quy phạm"
+        },
+        {
+          "letter": "B",
+          "text": "Đều mang tính bắt buộc chung"
+        },
+        {
+          "letter": "C",
+          "text": "Đều là quy phạm tồn tại ở dạng thành văn"
+        },
+        {
+          "letter": "D",
+          "text": "Đều do nhà nước đặt ra hoặc thừa nhận"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "Pháp luật và đạo đức đều là quy phạm xã hội nên cùng mang tính quy phạm (đặt ra khuôn mẫu xử sự cho con người). Điểm khác biệt là pháp luật có tính cưỡng chế nhà nước và xác định chặt chẽ bằng văn bản."
+    },
+    {
+      "id": "ch2_q139_n31",
+      "chapter": 2,
+      "chapterTitle": "Chương 2: Một số vấn đề chung về Pháp luật",
+      "num": "31",
+      "question": "Pháp luật là loại văn bản do:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Quốc Hội ban hành"
+        },
+        {
+          "letter": "B",
+          "text": "Cơ quan nhà nước có thẩm quyền ban hành theo trình tự, thủ tục nhất định"
+        },
+        {
+          "letter": "C",
+          "text": "Ủy ban Thường vụ Quốc hội ban hành"
+        },
+        {
+          "letter": "D",
+          "text": "Chính phủ ban hành"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": "Pháp luật chỉ do các cơ quan nhà nước có thẩm quyền ban hành (hoặc thừa nhận) theo đúng trình tự, thủ tục và hình thức luật định, bảo đảm tính thống nhất trong hệ thống pháp luật."
+    },
+    {
+      "id": "ch2_q140_n32",
+      "chapter": 2,
+      "chapterTitle": "Chương 2: Một số vấn đề chung về Pháp luật",
+      "num": "32",
+      "question": "Pháp luật và nhà nước là hai hiện tượng xuất hiện trong xã hội cùng lúc là quan điểm của:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Thuyết tư sản"
+        },
+        {
+          "letter": "B",
+          "text": "Thuyết thần học"
+        },
+        {
+          "letter": "C",
+          "text": "Học thuyết Mác - Lênin"
+        },
+        {
+          "letter": "D",
+          "text": "A và B đúng"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": "Học thuyết Mác – Lênin chứng minh Nhà nước và Pháp luật có chung nguồn gốc kinh tế – xã hội (tư hữu và phân hóa giai cấp), vì vậy chúng ra đời đồng thời và gắn bó hữu cơ với nhau."
+    },
+    {
+      "id": "ch2_q141_n33",
+      "chapter": 2,
+      "chapterTitle": "Chương 2: Một số vấn đề chung về Pháp luật",
+      "num": "33",
+      "question": "Pháp luật tác động vào kinh tế theo chiều hướng:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Tác động tích cực"
+        },
+        {
+          "letter": "B",
+          "text": "Tác động tiêu cực"
+        },
+        {
+          "letter": "C",
+          "text": "Tích cực hoặc tiêu cực"
+        },
+        {
+          "letter": "D",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": "Do có tính độc lập tương đối, pháp luật tác động trở lại kinh tế theo cả 2 chiều hướng: tích cực (nếu phản ánh đúng quy luật kinh tế, thúc đẩy sản xuất) hoặc tiêu cực (nếu lạc hậu, kìm hãm phát triển)."
+    },
+    {
+      "id": "ch7_q142_n112",
+      "chapter": 7,
+      "chapterTitle": "Chương 7: Luật Hình sự",
+      "num": "112",
+      "question": "Phương pháp điều chỉnh của Luật Hình sự là:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Phương pháp mệnh lệnh"
+        },
+        {
+          "letter": "B",
+          "text": "Phương pháp quyền uy"
+        },
+        {
+          "letter": "C",
+          "text": "Phương pháp bắt buộc"
+        },
+        {
+          "letter": "D",
+          "text": "Phương pháp tự thỏa thuận"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": "Do điều chỉnh quan hệ giữa Nhà nước và người phạm tội trên thế phục tùng tuyệt đối nên Luật Hình sự sử dụng phương pháp quyền uy – bắt buộc (theo đáp án gốc là Phương pháp bắt buộc).\n💡 Ghi chú trong đề: Mệnh lệnh - quyền uy mang tính bắt buộc."
+    },
+    {
+      "id": "ch4_q143_n125",
+      "chapter": 4,
+      "chapterTitle": "Chương 4: Luật Hành chính",
+      "num": "125",
+      "question": "Phương pháp điều chỉnh của Luật Hành chính là:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Phương pháp quyền uy, thể hiện quyền lực nhà nước"
+        },
+        {
+          "letter": "B",
+          "text": "Phương pháp thỏa thuận bình đẳng"
+        },
+        {
+          "letter": "C",
+          "text": "Phương pháp quyền uy và phương pháp thỏa thuận bình đẳng"
+        },
+        {
+          "letter": "D",
+          "text": "Phương pháp mệnh lệnh đơn phương"
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "Trong hoạt động chấp hành – điều hành, cơ quan hành chính nhân danh quyền lực công ra quyết định bắt buộc đối tượng quản lý thi hành — gọi là Phương pháp mệnh lệnh đơn phương."
+    },
+    {
+      "id": "ch8_q144_n134",
+      "chapter": 8,
+      "chapterTitle": "Chương 8: Luật Lao động",
+      "num": "134",
+      "question": "Phương pháp điều chỉnh của ngành Luật Lao động là?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Quyền uy, mệnh lệnh"
+        },
+        {
+          "letter": "B",
+          "text": "Quyền uy, thỏa thuận"
+        },
+        {
+          "letter": "C",
+          "text": "Thỏa thuận kết hợp mệnh lệnh"
+        },
+        {
+          "letter": "D",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": "Luật Lao động kết hợp hài hòa giữa Phương pháp thỏa thuận (khi ký kết hợp đồng, thỏa ước) với Phương pháp mệnh lệnh (quản lý, điều hành, kỷ luật lao động của người sử dụng lao động) và có sự tham gia của Công đoàn."
+    },
+    {
+      "id": "ch1_q145_n3",
+      "chapter": 1,
+      "chapterTitle": "Chương 1: Một số vấn đề cơ bản về Nhà nước",
+      "num": "3",
+      "question": "Phân công lao động lần thứ nhất ở giai đoạn cuối của xã hội cộng sản nguyên thuỷ là:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Thủ công tách khỏi nông nghiệp"
+        },
+        {
+          "letter": "B",
+          "text": "Chăn nuôi tách khỏi trồng trọt trở thành ngành kinh tế độc lập"
+        },
+        {
+          "letter": "C",
+          "text": "Thủ công tách khỏi nông nghiệp và trồng trọt"
+        },
+        {
+          "letter": "D",
+          "text": "Thương mại tách khỏi thủ công, chăn nuôi và trồng trọt"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": "Nhớ 3 lần phân công lao động xã hội lớn: Lần 1: Chăn nuôi tách khỏi trồng trọt; Lần 2: Thủ công nghiệp tách khỏi nông nghiệp; Lần 3: Thương nghiệp ra đời, xuất hiện tầng lớp thương nhân."
+    },
+    {
+      "id": "ch1_q146_n7",
+      "chapter": 1,
+      "chapterTitle": "Chương 1: Một số vấn đề cơ bản về Nhà nước",
+      "num": "7",
+      "question": "Xã hội loài người đã trải qua bao nhiêu kiểu nhà nước:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "2 kiểu"
+        },
+        {
+          "letter": "B",
+          "text": "3 kiểu"
+        },
+        {
+          "letter": "C",
+          "text": "4 kiểu"
+        },
+        {
+          "letter": "D",
+          "text": "5 kiểu"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": "Tương ứng với 4 hình thái KT-XH có giai cấp, lịch sử trải qua 4 kiểu nhà nước: Chủ nô, Phong kiến, Tư sản và Xã hội chủ nghĩa (Cộng sản nguyên thủy không có nhà nước).\n💡 Ghi chú trong đề: Chủ nô, phong kiến, tư sản, XHCN."
+    },
+    {
+      "id": "ch1_q147_n8",
+      "chapter": 1,
+      "chapterTitle": "Chương 1: Một số vấn đề cơ bản về Nhà nước",
+      "num": "8",
+      "question": "Quyền lực nhà nước tập trung, thống nhất trong các cơ quan quyền lực do dân bầu ra là hình thức chính thể:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Cộng hòa Dân chủ nhân dân"
+        },
+        {
+          "letter": "B",
+          "text": "Cộng hòa Dân chủ tư sản"
+        },
+        {
+          "letter": "C",
+          "text": "Quân chủ lập hiến"
+        },
+        {
+          "letter": "D",
+          "text": "Quân chủ chuyên chế"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "Chính thể Cộng hòa Dân chủ nhân dân tổ chức quyền lực nhà nước thống nhất tập trung vào các cơ quan đại diện do nhân dân bầu ra (Quốc hội, Hội đồng nhân dân)."
+    },
+    {
+      "id": "ch3_q148_n16",
+      "chapter": 3,
+      "chapterTitle": "Chương 3: Luật Hiến pháp",
+      "num": "16",
+      "question": "Quốc hội nước Cộng hòa xã hội chủ nghĩa Việt Nam có nhiệm kỳ mấy năm:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "2"
+        },
+        {
+          "letter": "B",
+          "text": "3"
+        },
+        {
+          "letter": "C",
+          "text": "4"
+        },
+        {
+          "letter": "D",
+          "text": "5"
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "Theo Hiến pháp 2013, nhiệm kỳ của mỗi khóa Quốc hội (và Hội đồng nhân dân các cấp) là 5 năm."
+    },
+    {
+      "id": "ch2_q149_n47",
+      "chapter": 2,
+      "chapterTitle": "Chương 2: Một số vấn đề chung về Pháp luật",
+      "num": "47",
+      "question": "Quy phạm pháp luật là những quy tắc xử sự mang tính bắt buộc chung thể hiện ý chí của:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Nhà Nước"
+        },
+        {
+          "letter": "B",
+          "text": "Tổ chức xã hội"
+        },
+        {
+          "letter": "C",
+          "text": "Tổ chức chính trị - xã hội"
+        },
+        {
+          "letter": "D",
+          "text": "Tổ chức kinh tế"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "Quy phạm pháp luật do Nhà nước đặt ra hoặc thừa nhận nên mang tính bắt buộc chung và thể hiện ý chí của Nhà nước (thông qua giai cấp cầm quyền)."
+    },
+    {
+      "id": "ch2_q150_n52",
+      "chapter": 2,
+      "chapterTitle": "Chương 2: Một số vấn đề chung về Pháp luật",
+      "num": "52",
+      "question": "Quan hệ xã hội nào sau đây không phải là quan hệ pháp luật:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Quan hệ vợ chồng"
+        },
+        {
+          "letter": "B",
+          "text": "Quan hệ mua bán"
+        },
+        {
+          "letter": "C",
+          "text": "Quan hệ mẹ con"
+        },
+        {
+          "letter": "D",
+          "text": "Quan hệ tình yêu nam nữ"
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "Quan hệ tình yêu nam nữ do tình cảm và chuẩn mực đạo đức điều chỉnh chứ không được quy phạm pháp luật điều chỉnh. Chỉ khi đăng ký kết hôn mới phát sinh quan hệ pháp luật hôn nhân."
+    },
+    {
+      "id": "ch2_q151_n55",
+      "chapter": 2,
+      "chapterTitle": "Chương 2: Một số vấn đề chung về Pháp luật",
+      "num": "55",
+      "question": "Quy phạm pháp luật được thể hiện bằng hình thức:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Lời nói"
+        },
+        {
+          "letter": "B",
+          "text": "Văn bản"
+        },
+        {
+          "letter": "C",
+          "text": "Hành vi cụ thể"
+        },
+        {
+          "letter": "D",
+          "text": "B và C đều đúng"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": "Ở nước ta, hệ thống văn bản quy phạm pháp luật là nguồn chủ yếu nên quy phạm pháp luật được thể hiện rõ ràng, chính xác bằng hình thức Văn bản."
+    },
+    {
+      "id": "ch2_q152_n64",
+      "chapter": 2,
+      "chapterTitle": "Chương 2: Một số vấn đề chung về Pháp luật",
+      "num": "64",
+      "question": "Quan hệ mua bán hàng hóa là quan hệ pháp luật khi chủ thể tham gia gồm:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Các cá nhân có năng lực chủ thể"
+        },
+        {
+          "letter": "B",
+          "text": "Công ty với Công ty"
+        },
+        {
+          "letter": "C",
+          "text": "Công ty với cá nhân có năng lực chủ thể"
+        },
+        {
+          "letter": "D",
+          "text": "Cả A, B, C đều đúng"
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "Chủ thể tham gia quan hệ mua bán hàng hóa (quan hệ pháp luật dân sự/thương mại) có thể là giữa cá nhân có năng lực chủ thể với cá nhân, giữa công ty với công ty, hoặc giữa công ty với cá nhân → Cả A, B, C đều đúng."
+    },
+    {
+      "id": "ch6_q153_n101",
+      "chapter": 6,
+      "chapterTitle": "Chương 6: Luật Dân sự - Hôn nhân & Gia đình",
+      "num": "101",
+      "question": "Quyền bình đẳng, quyền tự do tín ngưỡng là:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Quyền chính trị"
+        },
+        {
+          "letter": "B",
+          "text": "Quyền tài sản"
+        },
+        {
+          "letter": "C",
+          "text": "Quyền nhân thân"
+        },
+        {
+          "letter": "D",
+          "text": "Quyền đối thân"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": "Quyền bình đẳng và quyền tự do tín ngưỡng – tôn giáo gắn liền với nhân thân mỗi cá nhân, không trị giá được bằng tiền và không thể chuyển giao cho người khác nên thuộc nhóm Quyền nhân thân."
+    },
+    {
+      "id": "ch2_q154_n149",
+      "chapter": 2,
+      "chapterTitle": "Chương 2: Một số vấn đề chung về Pháp luật",
+      "num": "149",
+      "question": "Yếu tố nào sau đây không thuộc mặt chủ quan của vi phạm pháp luật:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Mục đích"
+        },
+        {
+          "letter": "B",
+          "text": "Động cơ"
+        },
+        {
+          "letter": "C",
+          "text": "Lỗi"
+        },
+        {
+          "letter": "D",
+          "text": "Hành vi trái luật"
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "Mặt chủ quan phản ánh diễn biến tâm lý bên trong gồm 3 yếu tố: Lỗi, Động cơ và Mục đích. Hành vi trái luật là biểu hiện ra bên ngoài nên thuộc Mặt khách quan."
+    },
+    {
+      "id": "ch2_q155_n9",
+      "chapter": 2,
+      "chapterTitle": "Chương 2: Một số vấn đề chung về Pháp luật",
+      "num": "9",
+      "question": "Quan hệ nào sau đây không phải là quan hệ của pháp luật với các hiện tượng xã hội khác:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Quan hệ giữa pháp luật với kinh tế"
+        },
+        {
+          "letter": "B",
+          "text": "Quan hệ giữa pháp luật với chính trị"
+        },
+        {
+          "letter": "C",
+          "text": "Quan hệ giữa pháp luật với nhà nước"
+        },
+        {
+          "letter": "D",
+          "text": "Quan hệ giữa pháp luật với mọi công dân"
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "Khoa học pháp lý nghiên cứu mối quan hệ giữa pháp luật với các hiện tượng xã hội như chính trị, kinh tế, đạo đức, nhà nước... Còn quan hệ với mọi công dân là quan hệ điều chỉnh đối tượng thi hành pháp luật."
+    },
+    {
+      "id": "ch6_q156_n25",
+      "chapter": 6,
+      "chapterTitle": "Chương 6: Luật Dân sự - Hôn nhân & Gia đình",
+      "num": "25",
+      "question": "Quyền nhân thân bao gồm các quyền nào sau đây?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Quyền có họ tên"
+        },
+        {
+          "letter": "B",
+          "text": "Quyền hiến, nhận mô, bộ phận cơ thể người và hiến, lấy xác"
+        },
+        {
+          "letter": "C",
+          "text": "Quyền xác định lại giới tính"
+        },
+        {
+          "letter": "D",
+          "text": "Tất cả đều đúng"
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "Theo Bộ luật Dân sự 2015 (Điều 26–39), quyền nhân thân bao gồm cả quyền có họ tên, quyền hiến/nhận mô – bộ phận cơ thể người và hiến/lấy xác, quyền xác định lại giới tính → Tất cả đều đúng."
+    },
+    {
+      "id": "ch3_q157_n48",
+      "chapter": 3,
+      "chapterTitle": "Chương 3: Luật Hiến pháp",
+      "num": "48",
+      "question": "Quyền con người nào lần đầu tiên được ghi nhận trong Hiến pháp năm 2013?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Quyền bình đẳng trước pháp luật"
+        },
+        {
+          "letter": "B",
+          "text": "Quyền sống"
+        },
+        {
+          "letter": "C",
+          "text": "Quyền tự do kinh doanh"
+        },
+        {
+          "letter": "D",
+          "text": "Quyền bất khả xâm phạm về thân thể"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": "Điều 19 Hiến pháp 2013 lần đầu tiên ghi nhận trực tiếp thành một điều luật riêng biệt: 'Mọi người có quyền sống. Tính mạng con người được pháp luật bảo hộ. Không ai bị tước đoạt tính mạng trái luật.'"
+    },
+    {
+      "id": "ch6_q158_n59",
+      "chapter": 6,
+      "chapterTitle": "Chương 6: Luật Dân sự - Hôn nhân & Gia đình",
+      "num": "59",
+      "question": "Quan hệ nào sau đây không phải đối tượng điều chỉnh của Luật Dân sự?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Quan hệ giữa ông A với nhà nước về việc đóng thuế TNCN"
+        },
+        {
+          "letter": "B",
+          "text": "Quan hệ giữa anh B và chị C về hợp đồng tặng cho tài sản"
+        },
+        {
+          "letter": "C",
+          "text": "Bà Y phải bồi thường thiệt hại cho bà X do có lỗi khi tham gia giao thông"
+        },
+        {
+          "letter": "D",
+          "text": "Y làm hư hỏng xe của bà X"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "Quan hệ giữa công dân với Nhà nước về việc nộp thuế thu nhập cá nhân sử dụng phương pháp mệnh lệnh – phục tùng nên thuộc đối tượng điều chỉnh của Luật Tài chính / Luật Hành chính, không phải quan hệ dân sự bình đẳng.\n💡 Ghi chú trong đề: Quan hệ hành chính / tài chính công."
+    },
+    {
+      "id": "ch6_q159_n36",
+      "chapter": 6,
+      "chapterTitle": "Chương 6: Luật Dân sự - Hôn nhân & Gia đình",
+      "num": "36",
+      "question": "Quan hệ nào sau đây không phải đối tượng điều chỉnh của Luật Dân sự?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Quan hệ giữa ông A với Nhà nước về việc đóng thuế thu nhập cá nhân"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "Quan hệ đóng thuế thu nhập cá nhân cho Nhà nước mang tính quyền lực công và nghĩa vụ tài chính bắt buộc (thuộc Luật Tài chính – Thuế / Hành chính), không phải quan hệ tài sản hàng hóa bình đẳng của Luật Dân sự."
+    },
+    {
+      "id": "ch6_q160_n37",
+      "chapter": 6,
+      "chapterTitle": "Chương 6: Luật Dân sự - Hôn nhân & Gia đình",
+      "num": "37",
+      "question": "Quyền nhân thân bao gồm các quyền nào sau đây:",
+      "options": [
+        {
+          "letter": "D",
+          "text": "Tất cả đều đúng"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "Theo Bộ luật Dân sự 2015 (Điều 25–39), quyền nhân thân gắn liền với mỗi cá nhân gồm đầy đủ các quyền như: quyền có họ, tên; quyền đối với hình ảnh; quyền bảo vệ danh dự, nhân phẩm, uy tín; quyền sống; quyền hiến, nhận mô – bộ phận cơ thể người và hiến, lấy xác; quyền xác định lại giới tính; quyền tự do tín ngưỡng, kết hôn, ly hôn..."
+    },
+    {
+      "id": "ch1_q161_n18",
+      "chapter": 1,
+      "chapterTitle": "Chương 1: Một số vấn đề cơ bản về Nhà nước",
+      "num": "18",
+      "question": "Ở nước ta, tổ chức có quyền phân chia lãnh thổ thành các đơn vị hành chính là:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Hội Liên hiệp Phụ nữ Việt Nam"
+        },
+        {
+          "letter": "B",
+          "text": "Mặt trận Tổ quốc Việt Nam"
+        },
+        {
+          "letter": "C",
+          "text": "Đảng Cộng sản Việt Nam"
+        },
+        {
+          "letter": "D",
+          "text": "Nhà nước"
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "Phân chia lãnh thổ thành các đơn vị hành chính (tỉnh, thành phố, xã, phường...) để quản lý dân cư theo địa bàn là một trong 5 dấu hiệu đặc trưng chỉ có ở Nhà nước."
+    },
+    {
+      "id": "ch6_q162_n22",
+      "chapter": 6,
+      "chapterTitle": "Chương 6: Luật Dân sự - Hôn nhân & Gia đình",
+      "num": "22",
+      "question": "Ông ngoại của người để lại di sản thuộc hàng thừa kế thứ mấy?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Hàng thừa kế thứ nhất"
+        },
+        {
+          "letter": "B",
+          "text": "Hàng thừa kế thứ hai"
+        },
+        {
+          "letter": "C",
+          "text": "Hàng thừa kế thứ ba"
+        },
+        {
+          "letter": "D",
+          "text": "Không thuộc hàng thừa kế nào"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": "Theo Điều 651 BLDS 2015: Hàng 1 gồm vợ/chồng, cha/mẹ (đẻ, nuôi), con (đẻ, nuôi). Hàng 2 gồm ông nội, bà nội, ông ngoại, bà ngoại, anh/chị/em ruột, cháu ruột của người chết nếu người chết là ông bà. Vậy ông ngoại thuộc Hàng thừa kế thứ hai.\n💡 Ghi chú trong đề: Hàng thứ hai gồm: ông bà nội, ông bà ngoại, anh chị em ruột, cháu ruột."
+    },
+    {
+      "id": "ch1_q163_n9",
+      "chapter": 1,
+      "chapterTitle": "Chương 1: Một số vấn đề cơ bản về Nhà nước",
+      "num": "9",
+      "question": "Kiểu nhà nước mà trong đó giai cấp thống trị chiếm đa số trong xã hội:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Chủ nô"
+        },
+        {
+          "letter": "B",
+          "text": "Phong kiến"
+        },
+        {
+          "letter": "C",
+          "text": "Tư sản"
+        },
+        {
+          "letter": "D",
+          "text": "Xã hội chủ nghĩa"
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "Ba kiểu nhà nước bóc lột (chủ nô, phong kiến, tư sản) là công cụ của thiểu số thống trị đa số. Duy nhất kiểu Nhà nước Xã hội chủ nghĩa có lực lượng cầm quyền là giai cấp công nhân và nhân dân lao động — chiếm đại đa số trong xã hội."
+    },
+    {
+      "id": "ch4_q164_n56",
+      "chapter": 4,
+      "chapterTitle": "Chương 4: Luật Hành chính",
+      "num": "56",
+      "question": "Dấu hiệu bắt buộc phải xác định trong mặt khách quan của vi phạm hành chính là?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Lỗi"
+        },
+        {
+          "letter": "B",
+          "text": "Hành vi vi phạm hành chính"
+        },
+        {
+          "letter": "C",
+          "text": "Hậu quả"
+        },
+        {
+          "letter": "D",
+          "text": "Mối quan hệ nhân quả giữa hành vi và hậu quả"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": "Trong mặt khách quan của vi phạm hành chính, Hành vi vi phạm hành chính là dấu hiệu bắt buộc luôn phải có để truy cứu trách nhiệm (nhiều VPHC chưa cần gây hậu quả thiệt hại vật chất thực tế vẫn bị xử phạt)."
+    },
+    {
+      "id": "ch5_q165_n57",
+      "chapter": 5,
+      "chapterTitle": "Chương 5: Luật Phòng, chống tham nhũng",
+      "num": "57",
+      "question": "Dấu hiệu của tham nhũng là?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Chủ thể tham nhũng là người có chức vụ và quyền hạn"
+        },
+        {
+          "letter": "B",
+          "text": "Chủ thể tham nhũng lợi dụng chức vụ và quyền hạn được giao"
+        },
+        {
+          "letter": "C",
+          "text": "Mục đích của tham nhũng là vụ lợi"
+        },
+        {
+          "letter": "D",
+          "text": "Tất cả đều đúng"
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "Tham nhũng luôn hội đủ cả 3 dấu hiệu: Chủ thể có chức vụ, quyền hạn; Lợi dụng chức vụ, quyền hạn được giao; Mục đích vụ lợi → Tất cả đều đúng."
+    },
+    {
+      "id": "ch4_q166_n53",
+      "chapter": 4,
+      "chapterTitle": "Chương 4: Luật Hành chính",
+      "num": "53",
+      "question": "Dấu hiệu bắt buộc phải xác định trong mặt chủ quan của vi phạm hành chính là?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Hậu quả"
+        },
+        {
+          "letter": "B",
+          "text": "Động cơ"
+        },
+        {
+          "letter": "C",
+          "text": "Lỗi"
+        },
+        {
+          "letter": "D",
+          "text": "Mục đích"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": "Lỗi (cố ý hoặc vô ý) là dấu hiệu bắt buộc phải xác định trong mặt chủ quan của mọi vi phạm hành chính (nếu hành vi xảy ra do sự kiện bất ngờ, bất khả kháng không có lỗi thì không bị xử phạt)."
+    },
+    {
+      "id": "ch3_q167_n8",
+      "chapter": 3,
+      "chapterTitle": "Chương 3: Luật Hiến pháp",
+      "num": "8",
+      "question": "Đối tượng điều chỉnh của Luật Hiến pháp là gì?",
+      "options": [
+        {
+          "letter": "C",
+          "text": "Các quan hệ xã hội cơ bản nhất, quan trọng nhất liên quan đến việc tổ chức quyền lực nhà nước."
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "Luật Hiến pháp là ngành luật chủ đạo điều chỉnh những quan hệ xã hội cơ bản và quan trọng nhất gắn với chế độ chính trị, kinh tế, quyền con người và việc tổ chức quyền lực nhà nước."
+    },
+    {
+      "id": "ch6_q168_n9",
+      "chapter": 6,
+      "chapterTitle": "Chương 6: Luật Dân sự - Hôn nhân & Gia đình",
+      "num": "9",
+      "question": "Đặc điểm của quan hệ tài sản do Luật Dân sự điều chỉnh:",
+      "options": [
+        {
+          "letter": "B",
+          "text": "Mang tính chất hàng hóa tiền tệ"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "Quan hệ tài sản trong Luật Dân sự mang tính chất hàng hóa – tiền tệ (gắn với lưu thông tài sản và đền bù tương đương giữa các bên bình đẳng)."
+    },
+    {
+      "id": "ch2_q169_n54",
+      "chapter": 2,
+      "chapterTitle": "Chương 2: Một số vấn đề chung về Pháp luật",
+      "num": "54",
+      "question": "Đâu là dấu hiệu của lỗi cố ý gián tiếp:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Người vi phạm pháp luật thực hiện hành vi nguy hiểm và nhận thức được tính nguy hiểm của hành vi"
+        },
+        {
+          "letter": "B",
+          "text": "Người vi phạm pháp luật thấy trước được hậu quả của hành vi do mình thực hiện"
+        },
+        {
+          "letter": "C",
+          "text": "Người vi phạm pháp luật không mong muốn hậu quả xảy ra nhưng lại để mặc cho hậu quả đó xảy ra"
+        },
+        {
+          "letter": "D",
+          "text": "Tất cả các đáp án trên"
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "Lỗi cố ý gián tiếp hội đủ các dấu hiệu: nhận thức rõ tính nguy hiểm của hành vi, thấy trước hậu quả có thể xảy ra, tuy KHÔNG mong muốn hậu quả nhưng có ý thức để mặc cho hậu quả xảy ra → Tất cả các đáp án trên."
+    },
+    {
+      "id": "ch2_q170_n65",
+      "chapter": 2,
+      "chapterTitle": "Chương 2: Một số vấn đề chung về Pháp luật",
+      "num": "65",
+      "question": "Đứa trẻ mới được sinh ra được Nhà nước công nhận là chủ thể có:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Năng lực chủ thể"
+        },
+        {
+          "letter": "B",
+          "text": "Năng lực hành vi"
+        },
+        {
+          "letter": "C",
+          "text": "Năng lực pháp luật"
+        },
+        {
+          "letter": "D",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": "Năng lực pháp luật của cá nhân có ngay từ khi người đó sinh ra và chấm dứt khi chết. Do đó đứa trẻ vừa sinh ra đã được công nhận có Năng lực pháp luật (chưa có năng lực hành vi)."
+    },
+    {
+      "id": "ch2_q171_n76",
+      "chapter": 2,
+      "chapterTitle": "Chương 2: Một số vấn đề chung về Pháp luật",
+      "num": "76",
+      "question": "Điền vào chỗ trống: \"Một hành vi vi phạm pháp luật thì bao giờ cũng xâm phạm tới.......\"",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Quan hệ ngoại giao"
+        },
+        {
+          "letter": "B",
+          "text": "Quan hệ giả định"
+        },
+        {
+          "letter": "C",
+          "text": "Quan hệ xã hội được pháp luật bảo vệ"
+        },
+        {
+          "letter": "D",
+          "text": "Mọi quan hệ trong đời sống xã hội"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": "Khách thể của mọi hành vi vi phạm pháp luật chính là các Quan hệ xã hội được pháp luật bảo vệ (trật tự an toàn, tài sản, danh dự, sức khỏe, kỷ luật...)."
+    },
+    {
+      "id": "ch3_q172_n97",
+      "chapter": 3,
+      "chapterTitle": "Chương 3: Luật Hiến pháp",
+      "num": "97",
+      "question": "Theo Hiến pháp nước ta, công dân từ đủ 21 tuổi trở lên có quyền ứng cử vào cơ quan nào sau đây?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Chính phủ"
+        },
+        {
+          "letter": "B",
+          "text": "Quốc hội và Hội đồng nhân dân"
+        },
+        {
+          "letter": "C",
+          "text": "Uỷ ban nhân dân các cấp"
+        },
+        {
+          "letter": "D",
+          "text": "Uỷ ban nhân dân các tỉnh và tương đương"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": "Điều 27 Hiến pháp 2013 quy định: Công dân đủ 18 tuổi trở lên có quyền biểu quyết/bầu cử và từ đủ 21 tuổi trở lên có quyền ứng cử vào Quốc hội và Hội đồng nhân dân các cấp."
+    },
+    {
+      "id": "ch6_q173_n109",
+      "chapter": 6,
+      "chapterTitle": "Chương 6: Luật Dân sự - Hôn nhân & Gia đình",
+      "num": "109",
+      "question": "Đối tượng thuộc hàng thừa kế thứ nhất theo quy định pháp luật về thừa kế là:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Con nuôi của người chết"
+        },
+        {
+          "letter": "B",
+          "text": "Con dâu của người chết"
+        },
+        {
+          "letter": "C",
+          "text": "Em ruột của người chết"
+        },
+        {
+          "letter": "D",
+          "text": "Tất cả đều sai"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "Điều 651 BLDS 2015 xếp con nuôi (và cha nuôi, mẹ nuôi) vào Hàng thừa kế thứ nhất, bình đẳng hoàn toàn với con đẻ, cha mẹ đẻ và vợ/chồng."
+    },
+    {
+      "id": "ch7_q174_n124",
+      "chapter": 7,
+      "chapterTitle": "Chương 7: Luật Hình sự",
+      "num": "124",
+      "question": "Độ tuổi chịu trách nhiệm hình sự theo quy định của Bộ luật Hình sự hiện hành là từ đủ:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "12 tuổi trở lên"
+        },
+        {
+          "letter": "B",
+          "text": "14 tuổi trở lên"
+        },
+        {
+          "letter": "C",
+          "text": "16 tuổi trở lên"
+        },
+        {
+          "letter": "D",
+          "text": "18 tuổi trở lên"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": "Theo Điều 12 BLHS 2015, độ tuổi bắt đầu có thể phải chịu trách nhiệm hình sự là từ đủ 14 tuổi trở lên (từ đủ 14 đến dưới 16 tuổi chịu TNHS với một số tội rất nghiêm trọng và đặc biệt nghiêm trọng do cố ý; từ đủ 16 tuổi chịu TNHS về mọi tội phạm).\n💡 Ghi chú trong đề: Từ đủ 14 tuổi chịu trách nhiệm về tội rất nghiêm trọng, đặc biệt nghiêm trọng do cố ý; từ đủ 16 tuổi chịu trách nhiệm về mọi tội phạm."
+    },
+    {
+      "id": "ch6_q175_n131",
+      "chapter": 6,
+      "chapterTitle": "Chương 6: Luật Dân sự - Hôn nhân & Gia đình",
+      "num": "131",
+      "question": "Độ tuổi kết hôn theo quy định của Luật Hôn nhân và gia đình hiện nay:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Nữ từ 18 tuổi trở lên; nam từ 20 tuổi trở lên"
+        },
+        {
+          "letter": "B",
+          "text": "Công dân từ đủ 18 tuổi trở lên"
+        },
+        {
+          "letter": "C",
+          "text": "Nam, nữ từ đủ 20 tuổi trở lên"
+        },
+        {
+          "letter": "D",
+          "text": "Nam từ đủ 20 tuổi; nữ từ đủ 18 tuổi"
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "Khoản 1 Điều 8 Luật Hôn nhân và gia đình 2014 quy định tuổi kết hôn chuẩn là: Nam từ đủ 20 tuổi trở lên, nữ từ đủ 18 tuổi trở lên."
+    },
+    {
+      "id": "ch1_q176_n147",
+      "chapter": 1,
+      "chapterTitle": "Chương 1: Một số vấn đề cơ bản về Nhà nước",
+      "num": "147",
+      "question": "Đâu không phải là đặc trưng cơ bản của nhà nước?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Nhà nước có chủ quyền quốc gia"
+        },
+        {
+          "letter": "B",
+          "text": "Nhà nước đại diện cho quyền lợi của tất cả mọi người dân"
+        },
+        {
+          "letter": "C",
+          "text": "Nhà nước quy định thuế và thu thuế dưới hình thức bắt buộc"
+        },
+        {
+          "letter": "D",
+          "text": "Nhà nước ban hành pháp luật và quản lý xã hội bằng pháp luật"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": "5 dấu hiệu đặc trưng của nhà nước gồm: quyền lực công cộng đặc biệt; quản lý dân cư theo lãnh thổ; chủ quyền quốc gia; ban hành pháp luật; đặt ra và thu thuế. Trong các nhà nước bóc lột, nhà nước không đại diện cho quyền lợi của tất cả mọi người dân."
+    },
+    {
+      "id": "ch2_q177_n148",
+      "chapter": 2,
+      "chapterTitle": "Chương 2: Một số vấn đề chung về Pháp luật",
+      "num": "148",
+      "question": "Điều kiện để cá nhân, tổ chức trở thành chủ thể của quan hệ pháp luật, cá nhân, tổ chức đó phải có:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Năng lực pháp luật"
+        },
+        {
+          "letter": "B",
+          "text": "Năng lực hành vi"
+        },
+        {
+          "letter": "C",
+          "text": "Năng lực trách nhiệm pháp lý"
+        },
+        {
+          "letter": "D",
+          "text": "Năng lực chủ thể pháp luật"
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "Để tham gia quan hệ pháp luật với tư cách chủ thể có quyền và nghĩa vụ, cá nhân hoặc tổ chức phải có Năng lực chủ thể pháp luật (bao gồm cả năng lực pháp luật và năng lực hành vi)."
+    },
+    {
+      "id": "ch2_q178_n42",
+      "chapter": 2,
+      "chapterTitle": "Chương 2: Một số vấn đề chung về Pháp luật",
+      "num": "42",
+      "question": "Điền vào chỗ trống: \"Vi phạm pháp luật là hành vi trái pháp luật, có lỗi do...... xâm hại đến các quan hệ xã hội được pháp luật bảo vệ.\"",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Chủ thể có năng lực pháp luật thực hiện"
+        },
+        {
+          "letter": "B",
+          "text": "Chủ thể có năng lực hành vi thực hiện"
+        },
+        {
+          "letter": "C",
+          "text": "Chủ thể đủ 18 tuổi thực hiện"
+        },
+        {
+          "letter": "D",
+          "text": "Chủ thể có năng lực trách nhiệm pháp lý thực hiện"
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "Vi phạm pháp luật hội đủ 4 yếu tố: hành vi trái pháp luật + có lỗi + do chủ thể có năng lực trách nhiệm pháp lý thực hiện + xâm hại các quan hệ xã hội được pháp luật bảo vệ."
+    },
+    {
+      "id": "ch2_q179_n45",
+      "chapter": 2,
+      "chapterTitle": "Chương 2: Một số vấn đề chung về Pháp luật",
+      "num": "45",
+      "question": "Đâu là dấu hiệu của lỗi vô ý do cẩu thả:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Người vi phạm pháp luật nhận thức được tính nguy hiểm của hành vi"
+        },
+        {
+          "letter": "B",
+          "text": "Người vi phạm pháp luật mong muốn cho hậu quả xảy ra"
+        },
+        {
+          "letter": "C",
+          "text": "Người vi phạm pháp luật nhận thức được hậu quả của hành vi"
+        },
+        {
+          "letter": "D",
+          "text": "Người vi phạm pháp luật không nhận thấy trước được hậu quả do hành vi của mình gây ra mà theo quy định của pháp luật là phải nhận thức trước được (phải thấy trước và có thể thấy trước được)"
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "Lỗi vô ý do cẩu thả là trường hợp người vi phạm KHÔNG nhận thấy trước hậu quả nguy hiểm cho xã hội do hành vi của mình gây ra, mặc dù theo quy định và hoàn cảnh cụ thể là phải thấy trước và có thể thấy trước được."
+    },
+    {
+      "id": "ch2_q180_n46",
+      "chapter": 2,
+      "chapterTitle": "Chương 2: Một số vấn đề chung về Pháp luật",
+      "num": "46",
+      "question": "Điều ước quốc tế là hình thức pháp luật của Việt Nam khi:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Việt Nam không công nhận"
+        },
+        {
+          "letter": "B",
+          "text": "Việt Nam tham gia ký kết"
+        },
+        {
+          "letter": "C",
+          "text": "Điều ước có nhiều quốc gia cùng ký kết"
+        },
+        {
+          "letter": "D",
+          "text": "Điều ước được nhiều quốc gia trên thế giới công nhận"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": "Điều ước quốc tế (hiệp ước, công ước...) chỉ trở thành hình thức (nguồn) pháp luật được áp dụng tại Việt Nam khi Nhà nước Việt Nam tham gia ký kết (hoặc gia nhập và phê chuẩn theo luật định)."
+    },
+    {
+      "id": "ch3_q181_n13",
+      "chapter": 3,
+      "chapterTitle": "Chương 3: Luật Hiến pháp",
+      "num": "13",
+      "question": "Đối tượng điều chỉnh của ngành Luật Hiến pháp là:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Tất cả các quan hệ xã hội"
+        },
+        {
+          "letter": "B",
+          "text": "Các quan hệ xã hội liên quan đến nhà nước"
+        },
+        {
+          "letter": "C",
+          "text": "Các quan hệ xã hội cơ bản và quan trọng nhất gắn với việc xác định chế độ chính trị, chính sách kinh tế, văn hoá, xã hội... quyền con người, quyền và nghĩa vụ cơ bản của công dân, tổ chức và hoạt động của bộ máy nhà nước"
+        },
+        {
+          "letter": "D",
+          "text": "Các quan hệ xã hội mà ít nhất một bên chủ thể là cơ quan nhà nước"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": "Ngành Luật Hiến pháp điều chỉnh các quan hệ xã hội cơ bản và quan trọng nhất gắn với chế độ chính trị, chính sách kinh tế – văn hóa – xã hội, quyền con người, quyền và nghĩa vụ cơ bản của công dân, và tổ chức hoạt động của bộ máy nhà nước."
+    },
+    {
+      "id": "ch4_q182_n16",
+      "chapter": 4,
+      "chapterTitle": "Chương 4: Luật Hành chính",
+      "num": "16",
+      "question": "Đối tượng điều chỉnh của ngành Luật Hành chính là:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Quan hệ nhân thân"
+        },
+        {
+          "letter": "B",
+          "text": "Quan hệ quản lý hành chính nhà nước"
+        },
+        {
+          "letter": "C",
+          "text": "Quan hệ tài sản"
+        },
+        {
+          "letter": "D",
+          "text": "Tất cả đáp án trên"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": "Ngành Luật Hành chính điều chỉnh các quan hệ xã hội phát sinh trong quá trình tổ chức và thực hiện hoạt động quản lý hành chính nhà nước (chấp hành – điều hành)."
+    },
+    {
+      "id": "ch6_q183_n23",
+      "chapter": 6,
+      "chapterTitle": "Chương 6: Luật Dân sự - Hôn nhân & Gia đình",
+      "num": "23",
+      "question": "Đặc điểm của quan hệ tài sản do Luật Dân sự điều chỉnh:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Mang tính ý chí, phản ánh ý thức của chủ thể tham gia, luôn thể hiện được động cơ, mục đích của các chủ thể tham gia"
+        },
+        {
+          "letter": "B",
+          "text": "Mang tính chất hàng hoá tiền tệ"
+        },
+        {
+          "letter": "C",
+          "text": "Thể hiện rõ tính chất đền bù tương đương trong trao đổi"
+        },
+        {
+          "letter": "D",
+          "text": "Tất cả đều đúng"
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "Quan hệ tài sản dân sự hội đủ 3 đặc điểm lớn: mang tính ý chí của chủ thể tham gia; mang tính chất hàng hóa – tiền tệ; và thể hiện nguyên tắc đền bù tương đương trong trao đổi → Tất cả đều đúng."
+    },
+    {
+      "id": "ch8_q184_n138",
+      "chapter": 8,
+      "chapterTitle": "Chương 8: Luật Lao động",
+      "num": "138",
+      "question": "Luật Lao động hiện hành quy định có mấy loại hợp đồng lao động?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "2"
+        },
+        {
+          "letter": "B",
+          "text": "3"
+        },
+        {
+          "letter": "C",
+          "text": "4"
+        },
+        {
+          "letter": "D",
+          "text": "5"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "Bộ luật Lao động 2019 (Điều 20) quy định chỉ còn 2 loại hợp đồng lao động: Hợp đồng lao động không xác định thời hạn và Hợp đồng lao động xác định thời hạn (tối đa không quá 36 tháng; đã bỏ loại hợp đồng mùa vụ).\n💡 Ghi chú trong đề: HĐLĐ không xác định thời hạn và HĐLĐ xác định thời hạn theo BLLĐ 2019."
+    },
+    {
+      "id": "ch8_q185_n139",
+      "chapter": 8,
+      "chapterTitle": "Chương 8: Luật Lao động",
+      "num": "139",
+      "question": "Luật Lao động hiện hành quy định có mấy hình thức hợp đồng lao động?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "2"
+        },
+        {
+          "letter": "B",
+          "text": "3"
+        },
+        {
+          "letter": "C",
+          "text": "4"
+        },
+        {
+          "letter": "D",
+          "text": "5"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": "Điều 14 BLLĐ 2019 quy định 3 hình thức hợp đồng lao động: Bằng văn bản, bằng lời nói (hợp đồng dưới 1 tháng) và bằng thông điệp dữ liệu điện tử (có giá trị như văn bản).\n💡 Ghi chú trong đề: Văn bản, lời nói, thông điệp dữ liệu điện tử."
+    },
+    {
+      "id": "ch8_q186_n137",
+      "chapter": 8,
+      "chapterTitle": "Chương 8: Luật Lao động",
+      "num": "137",
+      "question": "Luật Lao động quy định về thời giờ làm việc ban đêm của người lao động là?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Từ 19 giờ ngày hôm trước đến 6 giờ sáng ngày hôm sau"
+        },
+        {
+          "letter": "B",
+          "text": "Từ 20 giờ tối hôm trước đến 6 giờ sáng ngày hôm sau"
+        },
+        {
+          "letter": "C",
+          "text": "Từ 21 giờ tối hôm trước đến 6 giờ sáng ngày hôm sau"
+        },
+        {
+          "letter": "D",
+          "text": "Từ 22 giờ tối hôm trước đến 6 giờ sáng ngày hôm sau"
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "Theo Điều 106 Bộ luật Lao động 2019, giờ làm việc ban đêm được tính thống nhất từ 22 giờ tối hôm trước đến 06 giờ sáng ngày hôm sau."
+    },
+    {
+      "id": "ch7_q187_n119",
+      "chapter": 7,
+      "chapterTitle": "Chương 7: Luật Hình sự",
+      "num": "119",
+      "question": "Luật Hình sự năm 2015 quy định có mấy loại tội phạm:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "2"
+        },
+        {
+          "letter": "B",
+          "text": "3"
+        },
+        {
+          "letter": "C",
+          "text": "4"
+        },
+        {
+          "letter": "D",
+          "text": "5"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": "Điều 9 Bộ luật Hình sự 2015 chia tội phạm làm 4 loại: tội phạm ít nghiêm trọng, tội phạm nghiêm trọng, tội phạm rất nghiêm trọng và tội phạm đặc biệt nghiêm trọng.\n💡 Ghi chú trong đề: Tội phạm ít nghiêm trọng, nghiêm trọng, rất nghiêm trọng, đặc biệt nghiêm trọng."
+    },
+    {
+      "id": "ch6_q188_n99",
+      "chapter": 6,
+      "chapterTitle": "Chương 6: Luật Dân sự - Hôn nhân & Gia đình",
+      "num": "99",
+      "question": "Luật Dân sự điều chỉnh những quan hệ nào?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Quan hệ nhân thân và quan hệ kinh tế"
+        },
+        {
+          "letter": "B",
+          "text": "Quan hệ nhân thân và quan hệ tài sản"
+        },
+        {
+          "letter": "C",
+          "text": "Quan hệ tài sản và quan hệ gia đình"
+        },
+        {
+          "letter": "D",
+          "text": "Tất cả các quan hệ có liên quan đến tài sản"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": "Điều 1 BLDS 2015 quy định phạm vi điều chỉnh của Luật Dân sự gồm 2 nhóm quan hệ lớn: Quan hệ nhân thân và Quan hệ tài sản hình thành trên cơ sở bình đẳng, tự do ý chí, độc lập về tài sản."
+    },
+    {
+      "id": "ch2_q189_n67",
+      "chapter": 2,
+      "chapterTitle": "Chương 2: Một số vấn đề chung về Pháp luật",
+      "num": "67",
+      "question": "Lỗi cố ý gián tiếp không có dấu hiệu nào sau đây:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Người vi phạm pháp luật thực hiện hành vi nguy hiểm hoặc nhận thức được tính nguy hiểm của hành vi"
+        },
+        {
+          "letter": "B",
+          "text": "Người vi phạm pháp luật nhận thấy trước được hậu quả của hành vi do mình thực hiện"
+        },
+        {
+          "letter": "C",
+          "text": "Người vi phạm pháp luật mong muốn hậu quả xảy ra"
+        },
+        {
+          "letter": "D",
+          "text": "Tất cả các đáp án trên"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": "Dấu hiệu 'mong muốn hậu quả xảy ra' thuộc về lỗi cố ý TRỰC tiếp. Trong lỗi cố ý gián tiếp, người vi phạm không mong muốn hậu quả xảy ra nhưng có ý thức để mặc cho nó xảy ra.\n💡 Ghi chú trong đề: Dấu hiệu mong muốn hậu quả xảy ra thuộc về lỗi cố ý trực tiếp."
+    },
+    {
+      "id": "ch7_q190_n39",
+      "chapter": 7,
+      "chapterTitle": "Chương 7: Luật Hình sự",
+      "num": "39",
+      "question": "Luật Hình sự quy định về vấn đề nào sau đây?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Quy định về tội phạm"
+        },
+        {
+          "letter": "B",
+          "text": "Quy định về hình phạt"
+        },
+        {
+          "letter": "C",
+          "text": "Quy định về xử phạt hành chính"
+        },
+        {
+          "letter": "D",
+          "text": "Quy định về tội phạm, hình phạt và những vấn đề liên quan khác"
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "Bộ luật Hình sự quy định về tội phạm (cấu thành tội phạm, các tội cụ thể), hình phạt (chính và bổ sung) và các vấn đề liên quan đến trách nhiệm hình sự — không quy định xử phạt hành chính."
+    },
+    {
+      "id": "ch3_q191_n40",
+      "chapter": 3,
+      "chapterTitle": "Chương 3: Luật Hiến pháp",
+      "num": "40",
+      "question": "Việt Nam có bao nhiêu bản Hiến pháp?",
+      "options": [
+        {
+          "letter": "B",
+          "text": "5 bản"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "Từ năm 1945 đến nay, Nhà nước Việt Nam đã ban hành tất cả 5 bản Hiến pháp: 1946, 1959, 1980, 1992 và 2013.\n💡 Ghi chú trong đề: Hiến pháp các năm 1946, 1959, 1980, 1992, 2013."
+    },
+    {
+      "id": "ch2_q192_n49",
+      "chapter": 2,
+      "chapterTitle": "Chương 2: Một số vấn đề chung về Pháp luật",
+      "num": "49",
+      "question": "Văn bản nào là văn bản quy phạm pháp luật:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Công văn"
+        },
+        {
+          "letter": "B",
+          "text": "Tờ trình"
+        },
+        {
+          "letter": "C",
+          "text": "Lệnh"
+        },
+        {
+          "letter": "D",
+          "text": "Thông báo"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": "Công văn, tờ trình, thông báo chỉ là văn bản hành chính thông thường. Lệnh (Lệnh của Chủ tịch nước) nằm trong hệ thống Văn bản quy phạm pháp luật."
+    },
+    {
+      "id": "ch2_q193_n53",
+      "chapter": 2,
+      "chapterTitle": "Chương 2: Một số vấn đề chung về Pháp luật",
+      "num": "53",
+      "question": "Văn bản nào dưới đây do Ủy ban Thường vụ Quốc hội ban hành:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Pháp lệnh"
+        },
+        {
+          "letter": "B",
+          "text": "Nghị định"
+        },
+        {
+          "letter": "C",
+          "text": "Lệnh"
+        },
+        {
+          "letter": "D",
+          "text": "Quyết định"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "Ủy ban Thường vụ Quốc hội có thẩm quyền ban hành Pháp lệnh (và Nghị quyết). Trong khi Luật do Quốc hội ban hành, Lệnh do Chủ tịch nước ban hành và Nghị định do Chính phủ ban hành."
+    },
+    {
+      "id": "ch3_q194_n60",
+      "chapter": 3,
+      "chapterTitle": "Chương 3: Luật Hiến pháp",
+      "num": "60",
+      "question": "Văn bản có hiệu lực pháp lý cao nhất trong hệ thống pháp luật nước ta:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Pháp lệnh của Ủy ban Thường vụ Quốc hội"
+        },
+        {
+          "letter": "B",
+          "text": "Nghị quyết của Quốc hội"
+        },
+        {
+          "letter": "C",
+          "text": "Lệnh của Chủ tịch nước"
+        },
+        {
+          "letter": "D",
+          "text": "Hiến pháp"
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "Hiến pháp là đạo luật cơ bản, có hiệu lực pháp lý cao nhất trong hệ thống pháp luật Việt Nam; mọi văn bản pháp luật khác không được trái với Hiến pháp."
+    },
+    {
+      "id": "ch2_q195_n77",
+      "chapter": 2,
+      "chapterTitle": "Chương 2: Một số vấn đề chung về Pháp luật",
+      "num": "77",
+      "question": "Vi phạm pháp luật là:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Hành vi trái pháp luật, do con người thực hiện"
+        },
+        {
+          "letter": "B",
+          "text": "Chủ thể thực hiện hành vi đó phải có lỗi"
+        },
+        {
+          "letter": "C",
+          "text": "Chủ thể thực hiện hành vi đó phải có năng lực trách nhiệm pháp lý"
+        },
+        {
+          "letter": "D",
+          "text": "Tất cả đều đúng"
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "Vi phạm pháp luật phải hội đủ cả 3 dấu hiệu/điều kiện: là hành vi trái pháp luật do con người thực hiện + chủ thể có lỗi + chủ thể có năng lực trách nhiệm pháp lý → Tất cả đều đúng."
+    },
+    {
+      "id": "ch6_q196_n60",
+      "chapter": 6,
+      "chapterTitle": "Chương 6: Luật Dân sự - Hôn nhân & Gia đình",
+      "num": "60",
+      "question": "Vợ chồng có quyền như thế nào trong việc chiếm hữu, sử dụng và định đoạt tài sản chung?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Chồng có quyền cao hơn vợ"
+        },
+        {
+          "letter": "B",
+          "text": "Vợ có quyền cao hơn chồng"
+        },
+        {
+          "letter": "C",
+          "text": "Hai vợ chồng có quyền ngang nhau"
+        },
+        {
+          "letter": "D",
+          "text": "Do vợ chồng tự thoả thuận"
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "Theo Điều 35 Luật Hôn nhân và gia đình 2014, vợ chồng bình đẳng và việc chiếm hữu, sử dụng, định đoạt tài sản chung do vợ chồng tự thỏa thuận (với bất động sản, động sản có đăng ký quyền sở hữu... phải có thỏa thuận bằng văn bản).\n💡 Ghi chú trong đề: Vợ chồng bình đẳng và cùng thỏa thuận định đoạt tài sản chung."
+    },
+    {
+      "id": "ch3_q197_n15",
+      "chapter": 3,
+      "chapterTitle": "Chương 3: Luật Hiến pháp",
+      "num": "15",
+      "question": "Việc bầu cử đại biểu Quốc hội và bầu cử đại biểu HĐND được tiến hành theo nguyên tắc:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Phổ thông, bình đẳng, công khai và bỏ phiếu kín"
+        },
+        {
+          "letter": "B",
+          "text": "Phổ thông, bình đẳng, trực tiếp và bỏ phiếu kín"
+        },
+        {
+          "letter": "C",
+          "text": "Bình đẳng, trực tiếp và bỏ phiếu kín"
+        },
+        {
+          "letter": "D",
+          "text": "Dân chủ, phổ thông, bình đẳng, trực tiếp và bỏ phiếu kín"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": "Điều 7 Hiến pháp 2013 ghi nhận 4 nguyên tắc bầu cử: Phổ thông, bình đẳng, trực tiếp và bỏ phiếu kín (cẩn thận không chọn phương án nhầm sang 'công khai' hoặc thêm thừa từ 'dân chủ')."
+    },
+    {
+      "id": "ch6_q198_n24",
+      "chapter": 6,
+      "chapterTitle": "Chương 6: Luật Dân sự - Hôn nhân & Gia đình",
+      "num": "24",
+      "question": "Việc chủ sở hữu tài sản thực hiện bán tài sản cho người khác là thực hiện:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Quyền chiếm hữu"
+        },
+        {
+          "letter": "B",
+          "text": "Quyền sử dụng"
+        },
+        {
+          "letter": "C",
+          "text": "Quyền định đoạt"
+        },
+        {
+          "letter": "D",
+          "text": "Quyền sở hữu"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": "Bán, tặng cho, trao đổi, chuyển nhượng hoặc tiêu hủy/từ bỏ tài sản là hành vi chuyển giao quyền sở hữu hoặc định đoạt số phận tài sản — thuộc Quyền định đoạt."
+    },
+    {
+      "id": "ch6_q199_n108",
+      "chapter": 6,
+      "chapterTitle": "Chương 6: Luật Dân sự - Hôn nhân & Gia đình",
+      "num": "108",
+      "question": "Một người lập nhiều di chúc hợp pháp với các hình thức khác nhau, di chúc nào có giá trị áp dụng trong trường hợp người lập di chúc chết ngày 01/01/2005:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Di chúc bằng lời nói lập ngày 20/12/2004"
+        },
+        {
+          "letter": "B",
+          "text": "Di chúc bằng văn bản có người làm chứng lập ngày 20/10/2004"
+        },
+        {
+          "letter": "C",
+          "text": "Di chúc bằng văn bản có công chứng nhà nước lập ngày 20/08/2004"
+        },
+        {
+          "letter": "D",
+          "text": "Di chúc bằng văn bản viết tay lập ngày 20/05/2004"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "Theo khoản 5 Điều 643 BLDS 2015, khi người chết để lại nhiều bản di chúc hợp pháp cho cùng tài sản thì chỉ bản di chúc hợp pháp được lập SAU CÙNG (gần ngày chết 01/01/2005 nhất là ngày 20/12/2004, bất kể hình thức viết hay miệng miễn hợp pháp) có hiệu lực.\n💡 Ghi chú trong đề: Di chúc được lập hợp pháp sau cùng có hiệu lực thay thế."
+    },
+    {
+      "id": "ch7_q200_n113",
+      "chapter": 7,
+      "chapterTitle": "Chương 7: Luật Hình sự",
+      "num": "113",
+      "question": "Mục đích của hình phạt trong Bộ luật Hình sự Việt Nam hiện nay là:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Trừng trị người phạm tội và đấu tranh phòng chống tội phạm"
+        },
+        {
+          "letter": "B",
+          "text": "Trừng trị người phạm tội và bắt người phạm tội bồi thường thiệt hại đã gây ra"
+        },
+        {
+          "letter": "C",
+          "text": "Trừng trị người phạm tội"
+        },
+        {
+          "letter": "D",
+          "text": "Giáo dục phòng ngừa chung"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "Điều 31 BLHS 2015 quy định mục đích hình phạt là không chỉ trừng trị người/pháp nhân thương mại phạm tội mà còn giáo dục họ ý thức tuân theo pháp luật và đấu tranh phòng ngừa, chống tội phạm chung trong xã hội."
+    },
+    {
+      "id": "ch6_q201_n133",
+      "chapter": 6,
+      "chapterTitle": "Chương 6: Luật Dân sự - Hôn nhân & Gia đình",
+      "num": "133",
+      "question": "Kết hôn là?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Hành vi pháp luật"
+        },
+        {
+          "letter": "B",
+          "text": "Sự biến pháp luật"
+        },
+        {
+          "letter": "C",
+          "text": "Sự kiện thông thường"
+        },
+        {
+          "letter": "D",
+          "text": "Câu A & B đúng"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "Kết hôn là sự kiện pháp lý phát sinh từ ý chí tự nguyện của hai bên nam nữ khi thực hiện thủ tục đăng ký tại cơ quan nhà nước có thẩm quyền nên là Hành vi pháp luật (hành vi pháp lý hợp pháp), không phải sự biến tự nhiên."
+    },
+    {
+      "id": "ch2_q202_n73",
+      "chapter": 2,
+      "chapterTitle": "Chương 2: Một số vấn đề chung về Pháp luật",
+      "num": "73",
+      "question": "Khi nghiên cứu về vi phạm pháp luật và trách nhiệm pháp lý thì khẳng định nào sau đây là đúng:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Mọi hành vi vi phạm pháp luật đều bị áp dụng trách nhiệm pháp lý hành chính"
+        },
+        {
+          "letter": "B",
+          "text": "Mọi hành vi vi phạm pháp luật đều bị áp dụng trách nhiệm pháp lý hình sự"
+        },
+        {
+          "letter": "C",
+          "text": "Mọi hành vi vi phạm pháp luật đều bị áp dụng trách nhiệm kỷ luật"
+        },
+        {
+          "letter": "D",
+          "text": "Mọi hành vi vi phạm pháp luật đều có thể bị áp dụng trách nhiệm pháp lý"
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "Mọi hành vi vi phạm pháp luật đều phát sinh cơ sở để bị áp dụng trách nhiệm pháp lý tương ứng (tuy nhiên vẫn có thể được miễn trách nhiệm theo quy định cụ thể của luật, nên khẳng định 'có thể bị áp dụng trách nhiệm pháp lý' là chính xác nhất)."
+    },
+    {
+      "id": "ch2_q203_n72",
+      "chapter": 2,
+      "chapterTitle": "Chương 2: Một số vấn đề chung về Pháp luật",
+      "num": "72",
+      "question": "Khi nghiên cứu về vi phạm pháp luật thì khẳng định nào sau đây là sai:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Một hành vi vừa có thể là vi phạm pháp luật hình sự vừa là vi phạm pháp luật hành chính"
+        },
+        {
+          "letter": "B",
+          "text": "Một hành vi vừa có thể là vi phạm pháp luật hành chính vừa là vi phạm pháp luật dân sự"
+        },
+        {
+          "letter": "C",
+          "text": "Một hành vi có thể là vi phạm pháp luật dân sự vừa là vi phạm kỷ luật"
+        },
+        {
+          "letter": "D",
+          "text": "Một hành vi có thể đồng thời vi phạm hình sự vừa là vi phạm dân sự"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "Theo nguyên tắc không xử lý hai lần đối với một lỗi công: một hành vi nếu đã cấu thành tội phạm hình sự thì bị xử lý hình sự, KHÔNG thể đồng thời vừa là vi phạm hình sự vừa bị xử phạt hành chính.\n💡 Ghi chú trong đề: Một hành vi đã cấu thành tội phạm hình sự thì không bị xử phạt hành chính."
+    },
+    {
+      "id": "ch2_q204_n69",
+      "chapter": 2,
+      "chapterTitle": "Chương 2: Một số vấn đề chung về Pháp luật",
+      "num": "69",
+      "question": "Khi nghiên cứu về vi phạm pháp luật thì khẳng định nào sau đây là đúng:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Mọi hành vi trái pháp luật đều xâm hại tới các quan hệ xã hội được pháp luật hình sự bảo vệ"
+        },
+        {
+          "letter": "B",
+          "text": "Mọi hành vi trái pháp luật đều xâm hại tới các quan hệ xã hội đều là vi phạm pháp luật"
+        },
+        {
+          "letter": "C",
+          "text": "Mọi hành vi vi phạm pháp luật đều trái pháp luật"
+        },
+        {
+          "letter": "D",
+          "text": "Mọi hành vi trái pháp luật đều là hành vi vi phạm pháp luật"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": "Tính trái pháp luật là điều kiện cần bắt buộc nên mọi hành vi vi phạm pháp luật đều trái pháp luật (ngược lại không phải hành vi trái luật nào cũng là VPPL nếu chủ thể mất năng lực nhận thức hoặc không có lỗi)."
+    },
+    {
+      "id": "ch2_q205_n66",
+      "chapter": 2,
+      "chapterTitle": "Chương 2: Một số vấn đề chung về Pháp luật",
+      "num": "66",
+      "question": "Khi nào pháp nhân có năng lực chủ thể:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Khi nhà nước cho phép hoặc công nhận sự thành lập của pháp nhân"
+        },
+        {
+          "letter": "B",
+          "text": "Khi tổ chức có đủ thành viên"
+        },
+        {
+          "letter": "C",
+          "text": "Khi các thành viên thỏa thuận thành lập pháp nhân"
+        },
+        {
+          "letter": "D",
+          "text": "Khi một tổ chức có đủ vốn"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "Khác với cá nhân, năng lực chủ thể (năng lực pháp luật + năng lực hành vi) của pháp nhân chỉ phát sinh kể từ thời điểm Nhà nước cho phép hoặc công nhận sự thành lập hợp pháp của pháp nhân đó."
+    },
+    {
+      "id": "ch2_q206_n51",
+      "chapter": 2,
+      "chapterTitle": "Chương 2: Một số vấn đề chung về Pháp luật",
+      "num": "51",
+      "question": "Khách thể của quan hệ pháp luật là:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Quyền và nghĩa vụ của các chủ thể trong quan hệ pháp luật"
+        },
+        {
+          "letter": "B",
+          "text": "Những giá trị mà các chủ thể tham gia quan hệ pháp luật muốn đạt được"
+        },
+        {
+          "letter": "C",
+          "text": "Là các bên tham gia vào quan hệ pháp luật"
+        },
+        {
+          "letter": "D",
+          "text": "Là đối tượng mà các chủ thể quan tâm khi tham gia vào quan hệ pháp luật"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": "Khách thể của quan hệ pháp luật là những giá trị, lợi ích vật chất hoặc tinh thần mà các chủ thể tham gia quan hệ mong muốn đạt được (làm động lực thiết lập quan hệ đó)."
+    },
+    {
+      "id": "ch1_q207_n4",
+      "chapter": 1,
+      "chapterTitle": "Chương 1: Một số vấn đề cơ bản về Nhà nước",
+      "num": "4",
+      "question": "Khái niệm nhà nước được hiểu như thế nào?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Nhà nước là một tổ chức xã hội"
+        },
+        {
+          "letter": "B",
+          "text": "Nhà nước là một tổ chức chính trị"
+        },
+        {
+          "letter": "C",
+          "text": "Nhà nước là một tổ chức quyền lực đặc biệt, có bộ máy chuyên làm nhiệm vụ cưỡng chế và thực hiện chức năng quản lý xã hội"
+        },
+        {
+          "letter": "D",
+          "text": "Nhà nước là một tổ chức chính trị - xã hội"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": "Định nghĩa chuẩn: Nhà nước là một tổ chức quyền lực đặc biệt (tách khỏi xã hội), có bộ máy chuyên làm nhiệm vụ cưỡng chế (quân đội, cảnh sát, tòa án, nhà tù) và thực hiện chức năng quản lý xã hội."
+    },
+    {
+      "id": "ch2_q208_n34",
+      "chapter": 2,
+      "chapterTitle": "Chương 2: Một số vấn đề chung về Pháp luật",
+      "num": "34",
+      "question": "Sắp xếp theo thứ tự từ lớn đến nhỏ các bộ phận cấu thành của hệ thống pháp luật:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Quy phạm pháp luật, hệ thống pháp luật, ngành luật, chế định pháp luật"
+        },
+        {
+          "letter": "B",
+          "text": "Hệ thống pháp luật, ngành luật, chế định pháp luật, quy phạm pháp luật"
+        },
+        {
+          "letter": "C",
+          "text": "Ngành luật, vi phạm pháp luật, hệ thống pháp luật, chế định pháp luật"
+        },
+        {
+          "letter": "D",
+          "text": "Chế định pháp luật, quy phạm pháp luật, hệ thống pháp luật, ngành luật"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": "Ghi nhớ chuỗi phân cấp từ bao quát nhất xuống đơn vị nhỏ nhất: Hệ thống pháp luật → Ngành luật → Chế định pháp luật → Quy phạm pháp luật."
+    },
+    {
+      "id": "ch2_q209_n61",
+      "chapter": 2,
+      "chapterTitle": "Chương 2: Một số vấn đề chung về Pháp luật",
+      "num": "61",
+      "question": "Sắp xếp các văn bản pháp luật theo thứ tự bậc trong hệ thống văn bản pháp luật nước ta từ cao xuống thấp:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Pháp lệnh - luật - nghị định - chỉ thị"
+        },
+        {
+          "letter": "B",
+          "text": "Luật - Pháp lệnh - Nghị định - Chỉ thị"
+        },
+        {
+          "letter": "C",
+          "text": "Pháp lệnh - Nghị định - Luật - Chỉ thị"
+        },
+        {
+          "letter": "D",
+          "text": "Nghị định - Luật - Pháp lệnh - Chỉ thị"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": "Thứ bậc hiệu lực từ cao xuống thấp: Hiến pháp → Luật (Quốc hội) → Pháp lệnh (UBTVQH) → Nghị định (Chính phủ) → Quyết định / Chỉ thị / Thông tư."
+    },
+    {
+      "id": "ch2_q210_n63",
+      "chapter": 2,
+      "chapterTitle": "Chương 2: Một số vấn đề chung về Pháp luật",
+      "num": "63",
+      "question": "Sử dụng pháp luật là một hình thức thực hiện pháp luật, trong đó:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Các chủ thể pháp luật thực hiện quyền chủ thể của mình do pháp luật quy định"
+        },
+        {
+          "letter": "B",
+          "text": "Các chủ thể pháp luật thực hiện nghĩa vụ pháp lý của mình bằng hành động tích cực"
+        },
+        {
+          "letter": "C",
+          "text": "Các chủ thể pháp luật tiến hành những hoạt động mà pháp luật không cấm"
+        },
+        {
+          "letter": "D",
+          "text": "Các chủ thể pháp luật kiềm chế không tiến hành những hoạt động mà pháp luật ngăn cấm"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "Sử dụng pháp luật là việc chủ thể thực hiện (hoặc lựa chọn không thực hiện) quyền chủ thể mà pháp luật cho phép (như quyền khiếu nại, tố cáo, quyền tự do kinh doanh, lập di chúc)."
+    },
+    {
+      "id": "ch8_q211_n31",
+      "chapter": 8,
+      "chapterTitle": "Chương 8: Luật Lao động",
+      "num": "31",
+      "question": "Số năm tăng thêm theo thâm niên làm việc trong ngày nghỉ hàng năm của người lao động là:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Cứ 5 năm làm việc thì tăng thêm 1 ngày nghỉ hàng năm"
+        },
+        {
+          "letter": "B",
+          "text": "6 năm tăng thêm 1 ngày nghỉ hàng năm"
+        },
+        {
+          "letter": "C",
+          "text": "7 năm tăng thêm 1 ngày nghỉ hàng năm"
+        },
+        {
+          "letter": "D",
+          "text": "8 năm tăng thêm 1 ngày nghỉ hàng năm"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "Theo Điều 114 Bộ luật Lao động 2019, cứ đủ 05 năm làm việc cho một người sử dụng lao động thì số ngày nghỉ hằng năm của người lao động được tăng thêm tương ứng 01 ngày."
+    },
+    {
+      "id": "ch2_q212_n71",
+      "chapter": 2,
+      "chapterTitle": "Chương 2: Một số vấn đề chung về Pháp luật",
+      "num": "71",
+      "question": "Anh Nguyễn Văn A có hành vi cướp xe máy chị Lê Thị B, vậy khách thể của hành vi vi phạm pháp luật trên là:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Chiếc xe máy"
+        },
+        {
+          "letter": "B",
+          "text": "Quyền sử dụng xe máy của B"
+        },
+        {
+          "letter": "C",
+          "text": "Quyền định đoạt xe gắn máy của B"
+        },
+        {
+          "letter": "D",
+          "text": "Quyền sở hữu tài sản của B"
+        }
+      ],
+      "correctIndex": 3,
+      "explanation": "Khách thể của vi phạm pháp luật là quan hệ xã hội được pháp luật bảo vệ bị hành vi đó xâm hại — ở đây là Quyền sở hữu tài sản hợp pháp của chị B (còn chiếc xe máy chỉ là đối tượng tác động vật chất)."
+    },
+    {
+      "id": "ch2_q213_n85",
+      "chapter": 2,
+      "chapterTitle": "Chương 2: Một số vấn đề chung về Pháp luật",
+      "num": "85",
+      "question": "Áp dụng pháp luật là một hình thức thực hiện pháp luật, trong đó:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Luôn luôn có sự tham gia của các cơ quan nhà nước có thẩm quyền"
+        },
+        {
+          "letter": "B",
+          "text": "Nhà nước tổ chức cho các chủ thể pháp luật thực hiện những quy định của pháp luật"
+        },
+        {
+          "letter": "C",
+          "text": "Nhà nước bắt buộc các chủ thể pháp luật phải thực hiện những quy định của pháp luật"
+        },
+        {
+          "letter": "D",
+          "text": "Các chủ thể pháp luật tự mình thực hiện những quy định của pháp luật"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "Khác với 3 hình thức chủ thể tự thực hiện (tuân thủ, thi hành, sử dụng), Áp dụng pháp luật mang tính quyền lực nhà nước nên luôn luôn có sự tham gia giải quyết của các cơ quan, người có thẩm quyền."
+    },
+    {
+      "id": "ch6_q214_n58",
+      "chapter": 6,
+      "chapterTitle": "Chương 6: Luật Dân sự - Hôn nhân & Gia đình",
+      "num": "58",
+      "question": "Anh A mượn một xe máy thuộc sở hữu của anh B. Hỏi anh A có những quyền gì với tài sản đó?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Quyền chiếm hữu và quyền sử dụng"
+        },
+        {
+          "letter": "B",
+          "text": "Quyền sử dụng, quyền định đoạt"
+        },
+        {
+          "letter": "C",
+          "text": "Quyền định đoạt, quyền chiếm dụng"
+        },
+        {
+          "letter": "D",
+          "text": "Quyền chiếm dụng, quyền sử dụng"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "Người mượn tài sản (anh A) có quyền nắm giữ trực tiếp (Quyền chiếm hữu) và khai thác công dụng xe để đi lại (Quyền sử dụng), nhưng tuyệt đối không có Quyền định đoạt (không được bán, tặng hay cầm cố xe của anh B)."
+    },
+    {
+      "id": "ch2_q215_n51",
+      "chapter": 2,
+      "chapterTitle": "Chương 2: Một số vấn đề chung về Pháp luật",
+      "num": "51",
+      "question": "Giả định của quy phạm pháp luật là:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Là phần dự liệu điều kiện, hoàn cảnh có thể xảy ra trong đời sống và xác định loại cá nhân, tổ chức cụ thể."
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": "Giả định là bộ phận nêu lên điều kiện, hoàn cảnh thực tế có thể xảy ra trong đời sống và xác định rõ cá nhân, tổ chức (ai) rơi vào hoàn cảnh đó sẽ chịu sự tác động của quy phạm pháp luật."
+    }
+  ]
+}
