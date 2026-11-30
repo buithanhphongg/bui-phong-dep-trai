@@ -27,6 +27,14 @@ export interface QuestionBank {
   questions: QuizQuestion[];
 }
 
+export interface SubjectItem {
+  id: string;
+  shortName: string;
+  name: string;
+  icon: string;
+  bank: QuestionBank;
+}
+
 export interface AnswerRecord {
   selectedIndex: number;
   isCorrect: boolean;

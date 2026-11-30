@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useMemo, useCallback } from 'react';
-import rawBank from './data/questions.json';
-import { QuestionBank, QuizQuestion, AnswerRecord } from './types';
+import { SUBJECTS } from './data/subjects';
+import { QuizQuestion, AnswerRecord } from './types';
 import {
   BookOpen,
   CheckCircle2,
@@ -19,72 +19,227 @@ import {
   Lightbulb,
   Zap,
   LayoutGrid,
-  X
+  X,
+  Layers
 } from 'lucide-react';
 
-const bank = rawBank as QuestionBank;
+const PORTAL_STORAGE_KEY = 'azota_bui_phong_portal_v1';
+const LEGACY_PLDC_KEY = 'azota_pldc_study_v1';
+const LEGACY_CNXHKH_V2_KEY = 'azota_cnxhkh_study_v2';
+const LEGACY_CNXHKH_V1_KEY = 'azota_cnxhkh_study_v1';
 
-const STORAGE_KEY = 'azota_pldc_study_v1';
-
-interface SavedState {
+interface SubjectProgress {
   answers: Record<string, AnswerRecord>;
   wrongIds: string[];
-  darkMode: boolean;
-  autoNextOnCorrect: boolean;
 }
 
-function loadSavedState(): SavedState {
+interface SavedPortalState {
+  activeSubjectId: string;
+  darkMode: boolean;
+  autoNextOnCorrect: boolean;
+  subjects: Record<string, SubjectProgress>;
+}
+
+function safeParse(key: string): Record<string, unknown> | null {
   try {
-    const raw = localStorage.getItem(STORAGE_KEY);
-    if (raw) {
-      const parsed = JSON.parse(raw);
-      return {
-        answers: parsed.answers || {},
-        wrongIds: Array.isArray(parsed.wrongIds) ? parsed.wrongIds : [],
-        darkMode: Boolean(parsed.darkMode),
-        autoNextOnCorrect: Boolean(parsed.autoNextOnCorrect)
-      };
+    const raw = localStorage.getItem(key);
+    return raw ? JSON.parse(raw) : null;
+  } catch {
+    return null;
+  }
+}
+
+function getSubjectFromUrl(): string | null {
+  try {
+    const params = new URLSearchParams(window.location.search);
+    const mon = params.get('mon');
+    if (mon && SUBJECTS.some((s) => s.id === mon)) {
+      return mon;
     }
   } catch {
-    // ignore storage errors
+    // ignore URL errors
   }
-  return { answers: {}, wrongIds: [], darkMode: false, autoNextOnCorrect: false };
+  return null;
+}
+
+function loadSavedPortalState(): SavedPortalState {
+  const urlSubject = getSubjectFromUrl();
+  const portal = safeParse(PORTAL_STORAGE_KEY);
+
+  if (portal) {
+    const rawSubjects = (portal.subjects || {}) as Record<string, Partial<SubjectProgress>>;
+    const normalized: Record<string, SubjectProgress> = {};
+    for (const subj of SUBJECTS) {
+      const entry = rawSubjects[subj.id];
+      normalized[subj.id] = {
+        answers: (entry?.answers as Record<string, AnswerRecord>) || {},
+        wrongIds: Array.isArray(entry?.wrongIds) ? (entry.wrongIds as string[]) : []
+      };
+    }
+    const savedActive =
+      typeof portal.activeSubjectId === 'string' &&
+      SUBJECTS.some((s) => s.id === portal.activeSubjectId)
+        ? portal.activeSubjectId
+        : SUBJECTS[0].id;
+
+    return {
+      activeSubjectId: urlSubject || savedActive,
+      darkMode: Boolean(portal.darkMode),
+      autoNextOnCorrect: Boolean(portal.autoNextOnCorrect),
+      subjects: normalized
+    };
+  }
+
+  // First launch on unified portal: migrate any existing progress from previous CNXHKH / PLDC stores
+  const pldcLegacy = safeParse(LEGACY_PLDC_KEY);
+  const cnxhkhLegacy = safeParse(LEGACY_CNXHKH_V2_KEY) || safeParse(LEGACY_CNXHKH_V1_KEY);
+
+  const normalized: Record<string, SubjectProgress> = {};
+  for (const subj of SUBJECTS) {
+    if (subj.id === 'pldc' && pldcLegacy) {
+      normalized.pldc = {
+        answers: (pldcLegacy.answers as Record<string, AnswerRecord>) || {},
+        wrongIds: Array.isArray(pldcLegacy.wrongIds) ? (pldcLegacy.wrongIds as string[]) : []
+      };
+    } else if (subj.id === 'cnxhkh' && cnxhkhLegacy) {
+      normalized.cnxhkh = {
+        answers: (cnxhkhLegacy.answers as Record<string, AnswerRecord>) || {},
+        wrongIds: Array.isArray(cnxhkhLegacy.wrongIds) ? (cnxhkhLegacy.wrongIds as string[]) : []
+      };
+    } else {
+      normalized[subj.id] = { answers: {}, wrongIds: [] };
+    }
+  }
+
+  return {
+    activeSubjectId: urlSubject || SUBJECTS[0].id,
+    darkMode: Boolean(pldcLegacy?.darkMode ?? cnxhkhLegacy?.darkMode ?? false),
+    autoNextOnCorrect: Boolean(pldcLegacy?.autoNextOnCorrect ?? cnxhkhLegacy?.autoNextOnCorrect ?? false),
+    subjects: normalized
+  };
 }
 
 export const App: React.FC = () => {
-  const initial = useMemo(() => loadSavedState(), []);
+  const initial = useMemo(() => loadSavedPortalState(), []);
 
-  // -1 = Wrong questions, 0 = All chapters, 1..8 = Specific chapter
+  const [activeSubjectId, setActiveSubjectId] = useState<string>(initial.activeSubjectId);
+  // -1 = Wrong questions, 0 = All chapters, 1..N = Specific chapter
   const [selectedScope, setSelectedScope] = useState<number>(1);
   const [studyMode, setStudyMode] = useState<'quiz' | 'review'>('quiz');
   const [shuffled, setShuffled] = useState<boolean>(false);
   const [shuffleSeed, setShuffleSeed] = useState<number>(1);
   const [currentIdx, setCurrentIdx] = useState<number>(0);
 
-  const [answers, setAnswers] = useState<Record<string, AnswerRecord>>(initial.answers);
-  const [wrongIds, setWrongIds] = useState<string[]>(initial.wrongIds);
+  const [subjectsState, setSubjectsState] = useState<Record<string, SubjectProgress>>(initial.subjects);
   const [darkMode, setDarkMode] = useState<boolean>(initial.darkMode);
   const [autoNextOnCorrect, setAutoNextOnCorrect] = useState<boolean>(initial.autoNextOnCorrect);
   const [searchQuery, setSearchQuery] = useState<string>('');
   const [showMobilePalette, setShowMobilePalette] = useState<boolean>(false);
   const [wrongSessionIds, setWrongSessionIds] = useState<string[] | null>(null);
 
+  const activeSubject = useMemo(
+    () => SUBJECTS.find((s) => s.id === activeSubjectId) || SUBJECTS[0],
+    [activeSubjectId]
+  );
+  const bank = activeSubject.bank;
+
+  const activeProgress = subjectsState[activeSubject.id] || { answers: {}, wrongIds: [] };
+  const answers = activeProgress.answers;
+  const wrongIds = activeProgress.wrongIds;
+
+  // Helpers to update active subject progress cleanly
+  const updateActiveAnswers = useCallback(
+    (updater: (prev: Record<string, AnswerRecord>) => Record<string, AnswerRecord>) => {
+      setSubjectsState((prev) => {
+        const cur = prev[activeSubject.id] || { answers: {}, wrongIds: [] };
+        return {
+          ...prev,
+          [activeSubject.id]: {
+            ...cur,
+            answers: updater(cur.answers)
+          }
+        };
+      });
+    },
+    [activeSubject.id]
+  );
+
+  const updateActiveWrongIds = useCallback(
+    (updater: (prev: string[]) => string[]) => {
+      setSubjectsState((prev) => {
+        const cur = prev[activeSubject.id] || { answers: {}, wrongIds: [] };
+        return {
+          ...prev,
+          [activeSubject.id]: {
+            ...cur,
+            wrongIds: updater(cur.wrongIds)
+          }
+        };
+      });
+    },
+    [activeSubject.id]
+  );
+
   // Sync theme
   useEffect(() => {
     document.documentElement.setAttribute('data-theme', darkMode ? 'dark' : 'light');
   }, [darkMode]);
 
-  // Persist state
+  // Persist portal state
   useEffect(() => {
     try {
       localStorage.setItem(
-        STORAGE_KEY,
-        JSON.stringify({ answers, wrongIds, darkMode, autoNextOnCorrect })
+        PORTAL_STORAGE_KEY,
+        JSON.stringify({
+          activeSubjectId,
+          darkMode,
+          autoNextOnCorrect,
+          subjects: subjectsState
+        })
       );
     } catch {
       // ignore storage errors
     }
-  }, [answers, wrongIds, darkMode, autoNextOnCorrect]);
+  }, [activeSubjectId, darkMode, autoNextOnCorrect, subjectsState]);
+
+  // Totals across all subjects for portal header
+  const totalAllQuestions = useMemo(
+    () => SUBJECTS.reduce((sum, s) => sum + s.bank.total, 0),
+    []
+  );
+  const totalAllMastered = useMemo(
+    () =>
+      SUBJECTS.reduce((sum, s) => {
+        const prog = subjectsState[s.id];
+        if (!prog) return sum;
+        return sum + Object.values(prog.answers).filter((a) => a.isCorrect).length;
+      }, 0),
+    [subjectsState]
+  );
+
+  // Progress for active subject
+  const subjectMastered = useMemo(
+    () => Object.values(answers).filter((a) => a.isCorrect).length,
+    [answers]
+  );
+
+  // Switch subject cleanly
+  const handleSelectSubject = (subjectId: string) => {
+    if (subjectId === activeSubjectId) return;
+    setActiveSubjectId(subjectId);
+    setSelectedScope(1);
+    setCurrentIdx(0);
+    setSearchQuery('');
+    setWrongSessionIds(null);
+    setShowMobilePalette(false);
+    try {
+      const url = new URL(window.location.href);
+      url.searchParams.set('mon', subjectId);
+      window.history.replaceState({}, '', url.toString());
+    } catch {
+      // ignore URL errors
+    }
+  };
 
   // Build active question list
   const activeQuestions = useMemo<QuizQuestion[]>(() => {
@@ -123,7 +278,7 @@ export const App: React.FC = () => {
     }
 
     return list;
-  }, [selectedScope, wrongIds, wrongSessionIds, shuffled, shuffleSeed, studyMode, searchQuery]);
+  }, [bank.questions, selectedScope, wrongIds, wrongSessionIds, shuffled, shuffleSeed, studyMode, searchQuery]);
 
   // Keep currentIdx within bounds
   useEffect(() => {
@@ -154,11 +309,6 @@ export const App: React.FC = () => {
     };
   }, [activeQuestions, answers]);
 
-  // Overall progress across all 215 questions
-  const totalMastered = useMemo(() => {
-    return Object.values(answers).filter((a) => a.isCorrect).length;
-  }, [answers]);
-
   const goNext = useCallback(() => {
     setCurrentIdx((prev) => (prev + 1 < activeQuestions.length ? prev + 1 : prev));
   }, [activeQuestions.length]);
@@ -170,36 +320,42 @@ export const App: React.FC = () => {
   const handleSelectOption = useCallback(
     (optionIndex: number) => {
       if (!currentQuestion) return;
-      if (answers[currentQuestion.id]) return; // already answered in this pass
+      if (answers[currentQuestion.id]) return;
 
       const isCorrect = optionIndex === currentQuestion.correctIndex;
-      setAnswers((prev) => ({
+      updateActiveAnswers((prev) => ({
         ...prev,
         [currentQuestion.id]: { selectedIndex: optionIndex, isCorrect }
       }));
 
       if (isCorrect) {
-        // Remove from wrongIds if mastered now
-        setWrongIds((prev) => prev.filter((id) => id !== currentQuestion.id));
+        updateActiveWrongIds((prev) => prev.filter((id) => id !== currentQuestion.id));
         if (autoNextOnCorrect && currentIdx + 1 < activeQuestions.length) {
           setTimeout(() => {
             setCurrentIdx((idx) => (idx + 1 < activeQuestions.length ? idx + 1 : idx));
           }, 850);
         }
       } else {
-        // Add to wrongIds for focused review
-        setWrongIds((prev) =>
+        updateActiveWrongIds((prev) =>
           prev.includes(currentQuestion.id) ? prev : [...prev, currentQuestion.id]
         );
       }
     },
-    [currentQuestion, answers, autoNextOnCorrect, currentIdx, activeQuestions.length]
+    [
+      currentQuestion,
+      answers,
+      autoNextOnCorrect,
+      currentIdx,
+      activeQuestions.length,
+      updateActiveAnswers,
+      updateActiveWrongIds
+    ]
   );
 
-  // Retry current single question (clear its answer so user can test recall immediately)
+  // Retry current single question
   const handleRetrySingle = () => {
     if (!currentQuestion) return;
-    setAnswers((prev) => {
+    updateActiveAnswers((prev) => {
       const copy = { ...prev };
       delete copy[currentQuestion.id];
       return copy;
@@ -208,7 +364,7 @@ export const App: React.FC = () => {
 
   // Reset answers for current scope
   const handleResetScope = () => {
-    setAnswers((prev) => {
+    updateActiveAnswers((prev) => {
       const copy = { ...prev };
       for (const q of activeQuestions) {
         delete copy[q.id];
@@ -230,12 +386,12 @@ export const App: React.FC = () => {
     setSearchQuery('');
   };
 
-  // Retry ONLY the wrong questions (clear answers only for wrongIds and enter quiz mode)
+  // Retry ONLY the wrong questions of active subject
   const handleRetryWrongOnly = () => {
     const targetIds = wrongIds.length > 0 ? [...wrongIds] : [];
     if (targetIds.length === 0) return;
     setWrongSessionIds(targetIds);
-    setAnswers((prev) => {
+    updateActiveAnswers((prev) => {
       const copy = { ...prev };
       for (const id of targetIds) {
         delete copy[id];
@@ -280,7 +436,6 @@ export const App: React.FC = () => {
         '5': 4
       };
       if (key in idxMap) {
-        // Handle single-option questions whose letter might be C or D (e.g. "C. Chủ tịch nước")
         const targetPos = idxMap[key];
         if (targetPos < currentQuestion.options.length) {
           handleSelectOption(targetPos);
@@ -299,7 +454,7 @@ export const App: React.FC = () => {
     return () => window.removeEventListener('keydown', onKeyDown);
   }, [studyMode, currentQuestion, goNext, goPrev, handleSelectOption]);
 
-  const progressPct = Math.round((totalMastered / bank.total) * 100);
+  const progressPct = Math.round((subjectMastered / bank.total) * 100);
 
   return (
     <div>
@@ -307,7 +462,9 @@ export const App: React.FC = () => {
       <header className="top-header">
         <div className="header-inner">
           <div className="brand-box">
-            <div className="brand-logo" style={{ fontSize: '13px', letterSpacing: '-0.5px' }}>BP</div>
+            <div className="brand-logo" style={{ fontSize: '13px', letterSpacing: '-0.5px' }}>
+              BP
+            </div>
             <div>
               <div style={{ display: 'flex', alignItems: 'center', gap: '8px', flexWrap: 'wrap' }}>
                 <h1 style={{ fontSize: '17px', fontWeight: 800, color: 'var(--text-primary)' }}>
@@ -324,11 +481,11 @@ export const App: React.FC = () => {
                     border: '1px solid var(--primary-border)'
                   }}
                 >
-                  Pháp luật đại cương · {bank.total} câu · {bank.chapters.length} chương
+                  {SUBJECTS.length} môn · {totalAllQuestions} câu
                 </span>
               </div>
               <p style={{ fontSize: '12px', color: 'var(--text-muted)' }}>
-                Đã thuộc {totalMastered}/{bank.total} câu ({progressPct}%) · Giữ nguyên đáp án chuẩn kèm giải thích chi tiết
+                Đang ôn: <strong>{activeSubject.name}</strong> ({subjectMastered}/{bank.total} câu · {progressPct}%) · Tổng thuộc {totalAllMastered}/{totalAllQuestions} câu
               </p>
             </div>
           </div>
@@ -390,6 +547,66 @@ export const App: React.FC = () => {
 
       {/* Main 3-Column Azota Workspace */}
       <div className="workspace-layout">
+        {/* Full-Width Multi-Subject Switcher Strip */}
+        <div className="subject-switcher-bar" role="navigation" aria-label="Chọn môn học">
+          <div
+            style={{
+              display: 'flex',
+              alignItems: 'center',
+              gap: '6px',
+              fontSize: '12px',
+              fontWeight: 800,
+              color: 'var(--text-muted)',
+              textTransform: 'uppercase',
+              letterSpacing: '0.4px',
+              flexShrink: 0
+            }}
+          >
+            <Layers size={15} color="var(--primary)" />
+            Môn học:
+          </div>
+
+          <div className="subject-pills-scroll">
+            {SUBJECTS.map((subj) => {
+              const prog = subjectsState[subj.id];
+              const doneCount = prog
+                ? Object.values(prog.answers).filter((a) => a.isCorrect).length
+                : 0;
+              const wrongCount = prog ? prog.wrongIds.length : 0;
+              const isActive = subj.id === activeSubject.id;
+
+              return (
+                <button
+                  key={subj.id}
+                  onClick={() => handleSelectSubject(subj.id)}
+                  className={`subject-pill ${isActive ? 'active' : ''}`}
+                >
+                  <span>{subj.icon}</span>
+                  <span>{subj.name}</span>
+                  <span className="subject-pill-count">
+                    {doneCount}/{subj.bank.total}
+                  </span>
+                  {wrongCount > 0 && (
+                    <span
+                      style={{
+                        fontSize: '11px',
+                        fontWeight: 800,
+                        background: 'var(--danger)',
+                        color: '#ffffff',
+                        padding: '1px 6px',
+                        borderRadius: '10px'
+                      }}
+                      title={`${wrongCount} câu đang sai ở môn ${subj.shortName}`}
+                    >
+                      {wrongCount} sai
+                    </span>
+                  )}
+                </button>
+              );
+            })}
+          </div>
+        </div>
+
         {/* Mobile Compact Chapter Selector (Visible <= 820px) */}
         <div className="mobile-chapter-bar">
           <div style={{ display: 'flex', gap: '8px', alignItems: 'center' }}>
@@ -409,7 +626,9 @@ export const App: React.FC = () => {
                 fontFamily: 'inherit'
               }}
             >
-              <option value={0}>📚 Tất cả {bank.chapters.length} chương ({bank.total} câu)</option>
+              <option value={0}>
+                📚 Tất cả {bank.chapters.length} chương ({bank.total} câu)
+              </option>
               <option value={-1}>🔥 Câu hay sai ({wrongIds.length} câu)</option>
               {bank.chapters.map((ch) => (
                 <option key={ch.id} value={ch.id}>
@@ -449,7 +668,7 @@ export const App: React.FC = () => {
             }}
           >
             <BookOpen size={15} />
-            Chọn nội dung ôn tập
+            Nội dung {activeSubject.shortName}
           </div>
 
           <div style={{ display: 'flex', flexDirection: 'column', gap: '4px' }}>
@@ -616,7 +835,7 @@ export const App: React.FC = () => {
                   </h2>
                   <p style={{ fontSize: '14px', color: 'var(--text-secondary)', marginBottom: '20px' }}>
                     {selectedScope === -1
-                      ? 'Mỗi khi bạn chọn nhầm câu nào ở các chương, câu đó sẽ tự động xuất hiện tại đây để bạn ôn lại.'
+                      ? `Mỗi khi bạn chọn nhầm câu nào ở môn ${activeSubject.name}, câu đó sẽ tự động xuất hiện tại đây để bạn ôn lại.`
                       : 'Hãy chọn một chương ở danh sách bên cạnh để bắt đầu.'}
                   </p>
                   {selectedScope === -1 && (
@@ -783,8 +1002,14 @@ export const App: React.FC = () => {
                           whiteSpace: 'pre-line'
                         }}
                       >
-                        <strong style={{ color: 'var(--text-primary)' }}>Giải thích: </strong>
-                        {currentQuestion.explanation}
+                        {currentQuestion.explanation.startsWith('🔑') ? (
+                          currentQuestion.explanation
+                        ) : (
+                          <>
+                            <strong style={{ color: 'var(--text-primary)' }}>Giải thích: </strong>
+                            {currentQuestion.explanation}
+                          </>
+                        )}
                       </div>
 
                       <div
@@ -883,7 +1108,7 @@ export const App: React.FC = () => {
                     👀 Chế độ Đọc Lướt Đáp Án Để Thuộc ({activeQuestions.length} câu)
                   </h2>
                   <p style={{ fontSize: '13px', color: 'var(--text-secondary)' }}>
-                    Hiển thị sẵn đáp án chuẩn được tô xanh kèm giải thích lý thuyết để học thuộc nhanh
+                    Môn <strong>{activeSubject.name}</strong> · Hiển thị sẵn đáp án chuẩn được tô xanh để đọc thuộc nhanh
                   </p>
                 </div>
 
@@ -963,22 +1188,24 @@ export const App: React.FC = () => {
                           Đáp án đúng: {correctOpt.letter}. {correctOpt.text}
                         </span>
                       </div>
-                      <div
-                        style={{
-                          marginTop: '10px',
-                          background: 'var(--bg-card)',
-                          border: '1px solid var(--border)',
-                          borderRadius: '10px',
-                          padding: '10px 14px',
-                          fontSize: '13.5px',
-                          lineHeight: 1.6,
-                          color: 'var(--text-secondary)',
-                          whiteSpace: 'pre-line'
-                        }}
-                      >
-                        <strong style={{ color: 'var(--text-primary)' }}>💡 Giải thích: </strong>
-                        {q.explanation}
-                      </div>
+                      {!q.explanation.startsWith('🔑') && (
+                        <div
+                          style={{
+                            marginTop: '10px',
+                            background: 'var(--bg-card)',
+                            border: '1px solid var(--border)',
+                            borderRadius: '10px',
+                            padding: '10px 14px',
+                            fontSize: '13.5px',
+                            lineHeight: 1.6,
+                            color: 'var(--text-secondary)',
+                            whiteSpace: 'pre-line'
+                          }}
+                        >
+                          <strong style={{ color: 'var(--text-primary)' }}>💡 Giải thích: </strong>
+                          {q.explanation}
+                        </div>
+                      )}
                     </div>
                   );
                 })}
@@ -991,7 +1218,7 @@ export const App: React.FC = () => {
         {studyMode === 'quiz' && (
           <aside className="card desktop-palette" style={{ padding: '18px', position: 'sticky', top: '82px' }}>
             <div style={{ fontSize: '14px', fontWeight: 800, marginBottom: '12px', color: 'var(--text-primary)' }}>
-              📋 Bảng Câu Hỏi (Kiểu Azota)
+              📋 Bảng Câu Hỏi ({activeSubject.shortName})
             </div>
 
             {/* Stats Summary Pills */}
@@ -1077,7 +1304,9 @@ export const App: React.FC = () => {
         <div className="mobile-drawer-overlay" onClick={() => setShowMobilePalette(false)}>
           <div className="mobile-drawer-card" onClick={(e) => e.stopPropagation()}>
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '12px' }}>
-              <span style={{ fontSize: '15px', fontWeight: 800 }}>📋 Bảng Câu Hỏi ({activeQuestions.length} câu)</span>
+              <span style={{ fontSize: '15px', fontWeight: 800 }}>
+                📋 Bảng Câu Hỏi {activeSubject.shortName} ({activeQuestions.length} câu)
+              </span>
               <button
                 onClick={() => setShowMobilePalette(false)}
                 className="btn btn-outline"
