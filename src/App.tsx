@@ -1,6 +1,7 @@
 import React, { useState, useEffect, useMemo, useCallback } from 'react';
 import { SUBJECTS } from './data/subjects';
 import { QuizQuestion, AnswerRecord } from './types';
+import { TA3Study } from './features/ta3/TA3Study';
 import {
   BookOpen,
   CheckCircle2,
@@ -179,6 +180,11 @@ export const App: React.FC = () => {
     },
     [activeSubject.id]
   );
+
+  const handleTA3Answer = (id: string, isCorrect: boolean) => {
+    updateActiveAnswers((previous) => ({ ...previous, [id]: { selectedIndex: -1, isCorrect } }));
+    updateActiveWrongIds((previous) => isCorrect ? previous.filter((item) => item !== id) : previous.includes(id) ? previous : [...previous, id]);
+  };
 
   // Sync theme
   useEffect(() => {
@@ -406,7 +412,7 @@ export const App: React.FC = () => {
 
   // Keyboard shortcuts (A/B/C/D or 1/2/3/4, ArrowLeft/ArrowRight, Enter)
   useEffect(() => {
-    if (studyMode !== 'quiz' || !currentQuestion) return;
+    if (activeSubjectId === 'ta3' || studyMode !== 'quiz' || !currentQuestion) return;
 
     const onKeyDown = (e: KeyboardEvent) => {
       if (e.target instanceof HTMLInputElement || e.target instanceof HTMLTextAreaElement) return;
@@ -452,7 +458,7 @@ export const App: React.FC = () => {
 
     window.addEventListener('keydown', onKeyDown);
     return () => window.removeEventListener('keydown', onKeyDown);
-  }, [studyMode, currentQuestion, goNext, goPrev, handleSelectOption]);
+  }, [activeSubjectId, studyMode, currentQuestion, goNext, goPrev, handleSelectOption]);
 
   const progressPct = Math.round((subjectMastered / bank.total) * 100);
 
@@ -492,7 +498,7 @@ export const App: React.FC = () => {
 
           {/* Global Controls */}
           <div style={{ display: 'flex', alignItems: 'center', gap: '8px', flexWrap: 'wrap' }}>
-            <div
+            {activeSubjectId !== 'ta3' && <div
               style={{
                 display: 'inline-flex',
                 background: 'var(--bg-subtle)',
@@ -531,7 +537,7 @@ export const App: React.FC = () => {
                 <Eye size={16} />
                 Xem Đáp Án Để Thuộc
               </button>
-            </div>
+            </div>}
 
             <button
               onClick={() => setDarkMode(!darkMode)}
@@ -582,7 +588,8 @@ export const App: React.FC = () => {
                   className={`subject-pill ${isActive ? 'active' : ''}`}
                 >
                   <span>{subj.icon}</span>
-                  <span>{subj.name}</span>
+                  <span className="subject-name">{subj.name}</span>
+                  <span className="subject-mobile-name">{subj.shortName}</span>
                   <span className="subject-pill-count">
                     {doneCount}/{subj.bank.total}
                   </span>
@@ -607,6 +614,7 @@ export const App: React.FC = () => {
           </div>
         </div>
 
+        {activeSubjectId === 'ta3' ? <TA3Study answers={answers} onAnswer={handleTA3Answer} /> : <>
         {/* Mobile Compact Chapter Selector (Visible <= 820px) */}
         <div className="mobile-chapter-bar">
           <div style={{ display: 'flex', gap: '8px', alignItems: 'center' }}>
@@ -1297,10 +1305,11 @@ export const App: React.FC = () => {
             )}
           </aside>
         )}
+        </>}
       </div>
 
       {/* Mobile Question Palette Drawer */}
-      {showMobilePalette && studyMode === 'quiz' && (
+      {activeSubjectId !== 'ta3' && showMobilePalette && studyMode === 'quiz' && (
         <div className="mobile-drawer-overlay" onClick={() => setShowMobilePalette(false)}>
           <div className="mobile-drawer-card" onClick={(e) => e.stopPropagation()}>
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '12px' }}>

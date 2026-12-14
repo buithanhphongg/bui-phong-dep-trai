@@ -1,5 +1,6 @@
 import pldcRaw from './pldc.json';
 import cnxhkhRaw from './cnxhkh.json';
+import { ta3Bank } from './ta3';
 import { QuestionBank, SubjectItem } from '../types';
 
 export const SUBJECTS: SubjectItem[] = [
@@ -16,5 +17,12 @@ export const SUBJECTS: SubjectItem[] = [
     name: 'Chủ nghĩa xã hội khoa học',
     icon: '📕',
     bank: cnxhkhRaw as QuestionBank
+  },
+  {
+    id: 'ta3',
+    shortName: 'TA3',
+    name: 'TA3 · Tiếng Anh 3',
+    icon: '🇬🇧',
+    bank: ta3Bank
   }
 ];

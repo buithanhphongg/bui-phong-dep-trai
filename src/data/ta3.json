@@ -1,0 +1,4267 @@
+{
+  "cards": [
+    {
+      "id": "memory-1-1",
+      "kind": "memory",
+      "group": "memory-1",
+      "label": "Bài 1 · Câu 1",
+      "prompt": "Viết đáp án tiếng Anh: Chiếc ti vi.",
+      "answer": "The television",
+      "status": "notes",
+      "accepted": [
+        "The television",
+        "television",
+        "tv",
+        "the tv"
+      ],
+      "explanation": "Gợi nhớ: Chiếc ti vi.",
+      "grammarTitle": "The + danh từ",
+      "grammarNote": "The television = chiếc ti vi đã được nhắc đến/xác định. The đứng trước danh từ."
+    },
+    {
+      "id": "memory-1-2",
+      "kind": "memory",
+      "group": "memory-1",
+      "label": "Bài 1 · Câu 2",
+      "prompt": "Viết đáp án tiếng Anh: Bên cạnh điện thoại.",
+      "answer": "By the telephone",
+      "status": "notes",
+      "accepted": [
+        "By the telephone",
+        "next to the telephone",
+        "by the phone"
+      ],
+      "explanation": "Gợi nhớ: Bên cạnh điện thoại.",
+      "grammarTitle": "By + nơi chốn",
+      "grammarNote": "by the telephone = bên cạnh điện thoại. Có thể dùng next to với nghĩa tương tự."
+    },
+    {
+      "id": "memory-1-3",
+      "kind": "memory",
+      "group": "memory-1",
+      "label": "Bài 1 · Câu 3",
+      "prompt": "Viết đáp án tiếng Anh: Anh ấy sẽ chơi bóng đá.",
+      "answer": "He will play football",
+      "status": "notes",
+      "accepted": [
+        "He will play football",
+        "he’ll play football",
+        "he will play soccer"
+      ],
+      "explanation": "Gợi nhớ: Anh ấy sẽ chơi bóng đá.",
+      "grammarTitle": "Will + V",
+      "grammarNote": "He will play football = Anh ấy sẽ chơi bóng đá. Sau will dùng play, không dùng plays/to play."
+    },
+    {
+      "id": "memory-1-4",
+      "kind": "memory",
+      "group": "memory-1",
+      "label": "Bài 1 · Câu 4",
+      "prompt": "Viết đáp án tiếng Anh: Những con khỉ.",
+      "answer": "Monkeys",
+      "status": "notes",
+      "accepted": [
+        "Monkeys",
+        "monkey"
+      ],
+      "explanation": "Gợi nhớ: Những con khỉ.",
+      "grammarTitle": "Danh từ số nhiều",
+      "grammarNote": "a monkey → monkeys. Từ monkey có nguyên âm đứng trước y nên chỉ thêm -s."
+    },
+    {
+      "id": "memory-1-5",
+      "kind": "memory",
+      "group": "memory-1",
+      "label": "Bài 1 · Câu 5",
+      "prompt": "Viết đáp án tiếng Anh: Một chiếc áo len.",
+      "answer": "A sweater",
+      "status": "notes",
+      "accepted": [
+        "A sweater",
+        "sweater",
+        "a jumper",
+        "jumper"
+      ],
+      "explanation": "Gợi nhớ: Một chiếc áo len.",
+      "grammarTitle": "A + danh từ số ít",
+      "grammarNote": "a sweater = một chiếc áo len. A đi với danh từ đếm được số ít, mở đầu bằng âm phụ âm."
+    },
+    {
+      "id": "memory-2-1",
+      "kind": "memory",
+      "group": "memory-2",
+      "label": "Bài 2 · Câu 1",
+      "prompt": "Viết đáp án tiếng Anh: Thứ Hai.",
+      "answer": "Monday",
+      "status": "notes",
+      "accepted": [
+        "Monday"
+      ],
+      "explanation": "Gợi nhớ: Thứ Hai.",
+      "grammarTitle": "Ngày trong tuần",
+      "grammarNote": "on Monday = vào thứ Hai. Dùng on với ngày; at với giờ."
+    },
+    {
+      "id": "memory-2-2",
+      "kind": "memory",
+      "group": "memory-2",
+      "label": "Bài 2 · Câu 2",
+      "prompt": "Viết đáp án tiếng Anh: Thịt gà và sa lát.",
+      "answer": "Chicken and salad",
+      "status": "notes",
+      "accepted": [
+        "Chicken and salad",
+        "salad and chicken"
+      ],
+      "explanation": "Gợi nhớ: Thịt gà và sa lát.",
+      "grammarTitle": "And nối hai món",
+      "grammarNote": "chicken and salad = thịt gà và sa lát. And nối hai từ/cụm cùng loại."
+    },
+    {
+      "id": "memory-2-3",
+      "kind": "memory",
+      "group": "memory-2",
+      "label": "Bài 2 · Câu 3",
+      "prompt": "Viết đáp án tiếng Anh: Chuyến tàu lúc 12 giờ 45.",
+      "answer": "12:45 train",
+      "status": "notes",
+      "accepted": [
+        "12:45 train",
+        "12:45",
+        "the 12:45 train"
+      ],
+      "explanation": "Gợi nhớ: Chuyến tàu lúc 12 giờ 45.",
+      "grammarTitle": "Giờ tàu",
+      "grammarNote": "the 12:45 train = chuyến tàu lúc 12:45. I’ll take the 12:45 train = Tôi sẽ đi chuyến tàu 12:45."
+    },
+    {
+      "id": "memory-2-4",
+      "kind": "memory",
+      "group": "memory-2",
+      "label": "Bài 2 · Câu 4",
+      "prompt": "Viết đáp án tiếng Anh: 160 bảng Anh.",
+      "answer": "160 pounds",
+      "status": "notes",
+      "accepted": [
+        "160 pounds",
+        "£160",
+        "160",
+        "one hundred and sixty pounds"
+      ],
+      "explanation": "Gợi nhớ: 160 bảng Anh.",
+      "grammarTitle": "Số tiền",
+      "grammarNote": "£160 = one hundred and sixty pounds. It costs 160 pounds = Nó có giá 160 bảng."
+    },
+    {
+      "id": "memory-2-5",
+      "kind": "memory",
+      "group": "memory-2",
+      "label": "Bài 2 · Câu 5",
+      "prompt": "Viết đáp án tiếng Anh: Cuộc đua xe đạp.",
+      "answer": "Bicycle race",
+      "status": "notes",
+      "accepted": [
+        "Bicycle race",
+        "a bicycle race",
+        "bike race",
+        "a bike race"
+      ],
+      "explanation": "Gợi nhớ: Cuộc đua xe đạp.",
+      "grammarTitle": "Danh từ ghép",
+      "grammarNote": "bicycle race = cuộc đua xe đạp: bicycle bổ nghĩa cho race. Từ chính đứng sau."
+    },
+    {
+      "id": "memory-3-1",
+      "kind": "memory",
+      "group": "memory-3",
+      "label": "Bài 3 · Câu 1",
+      "prompt": "Viết đáp án tiếng Anh: Bằng xe buýt.",
+      "answer": "By bus",
+      "status": "notes",
+      "accepted": [
+        "By bus",
+        "bus"
+      ],
+      "explanation": "Gợi nhớ: Bằng xe buýt.",
+      "grammarTitle": "By + phương tiện",
+      "grammarNote": "by bus = bằng xe buýt. Không thêm a/the giữa by và bus trong cách nói phương tiện chung."
+    },
+    {
+      "id": "memory-3-2",
+      "kind": "memory",
+      "group": "memory-3",
+      "label": "Bài 3 · Câu 2",
+      "prompt": "Viết đáp án tiếng Anh: Trời nhiều mây.",
+      "answer": "Cloudy",
+      "status": "notes",
+      "accepted": [
+        "Cloudy"
+      ],
+      "explanation": "Gợi nhớ: Trời nhiều mây.",
+      "grammarTitle": "It is + thời tiết",
+      "grammarNote": "It is cloudy = Trời nhiều mây. Cloudy là tính từ, cần be khi làm vị ngữ."
+    },
+    {
+      "id": "memory-3-3",
+      "kind": "memory",
+      "group": "memory-3",
+      "label": "Bài 3 · Câu 3",
+      "prompt": "Viết đáp án tiếng Anh: Ở thư viện.",
+      "answer": "At the library",
+      "status": "notes",
+      "accepted": [
+        "At the library",
+        "the library",
+        "library"
+      ],
+      "explanation": "Gợi nhớ: Ở thư viện.",
+      "grammarTitle": "At + địa điểm",
+      "grammarNote": "at the library = ở thư viện. At chỉ địa điểm của một hoạt động."
+    },
+    {
+      "id": "memory-3-4",
+      "kind": "memory",
+      "group": "memory-3",
+      "label": "Bài 3 · Câu 4",
+      "prompt": "Viết đáp án tiếng Anh: Trên lối mòn xuyên qua rừng.",
+      "answer": "On a path through the woods",
+      "status": "notes",
+      "accepted": [
+        "On a path through the woods",
+        "a path through the woods",
+        "path through the woods"
+      ],
+      "explanation": "Gợi nhớ: Trên lối mòn xuyên qua rừng.",
+      "grammarTitle": "Through + nơi chốn",
+      "grammarNote": "through the woods = xuyên qua khu rừng. A path through the woods = lối mòn xuyên rừng."
+    },
+    {
+      "id": "memory-3-5",
+      "kind": "memory",
+      "group": "memory-3",
+      "label": "Bài 3 · Câu 5",
+      "prompt": "Viết đáp án tiếng Anh: Kính râm.",
+      "answer": "Sunglasses",
+      "status": "notes",
+      "accepted": [
+        "Sunglasses",
+        "sun glasses"
+      ],
+      "explanation": "Gợi nhớ: Kính râm.",
+      "grammarTitle": "Danh từ có dạng số nhiều",
+      "grammarNote": "sunglasses thường ở dạng số nhiều: a pair of sunglasses = một chiếc/cặp kính râm."
+    },
+    {
+      "id": "memory-4-1",
+      "kind": "memory",
+      "group": "memory-4",
+      "label": "Bài 4 · Câu 1",
+      "prompt": "Viết đáp án tiếng Anh: Học khóa French for Tourists trước, rồi….",
+      "answer": "Do 'French for Tourists' then",
+      "status": "notes",
+      "accepted": [
+        "Do 'French for Tourists' then",
+        "French for Tourists",
+        "Do French for Tourists"
+      ],
+      "explanation": "Gợi nhớ: Học khóa French for Tourists trước, rồi….",
+      "grammarTitle": "Do / take a course",
+      "grammarNote": "do/take a course = học một khóa. French for Tourists là tên khóa học trong ghi chú; phần then còn rút gọn."
+    },
+    {
+      "id": "memory-4-2",
+      "kind": "memory",
+      "group": "memory-4",
+      "label": "Bài 4 · Câu 2",
+      "prompt": "Viết đáp án tiếng Anh: 6 giờ 30.",
+      "answer": "6:30",
+      "status": "notes",
+      "accepted": [
+        "6:30",
+        "six thirty",
+        "half past six"
+      ],
+      "explanation": "Gợi nhớ: 6 giờ 30.",
+      "grammarTitle": "Half past + giờ",
+      "grammarNote": "half past six = 6:30. At half past six = lúc 6 giờ 30."
+    },
+    {
+      "id": "memory-4-3",
+      "kind": "memory",
+      "group": "memory-4",
+      "label": "Bài 4 · Câu 3",
+      "prompt": "Viết đáp án tiếng Anh: Mười bốn.",
+      "answer": "14",
+      "status": "notes",
+      "accepted": [
+        "14",
+        "fourteen"
+      ],
+      "explanation": "Gợi nhớ: Mười bốn.",
+      "grammarTitle": "Fourteen và forty",
+      "grammarNote": "fourteen = 14, forty = 40. Chú ý đuôi -teen để nhớ số mười mấy."
+    },
+    {
+      "id": "memory-4-4",
+      "kind": "memory",
+      "group": "memory-4",
+      "label": "Bài 4 · Câu 4",
+      "prompt": "Viết đáp án tiếng Anh: Một cuốn từ điển.",
+      "answer": "A dictionary",
+      "status": "notes",
+      "accepted": [
+        "A dictionary",
+        "dictionary"
+      ],
+      "explanation": "Gợi nhớ: Một cuốn từ điển.",
+      "grammarTitle": "A + danh từ số ít",
+      "grammarNote": "a dictionary = một cuốn từ điển; two dictionaries = hai cuốn từ điển."
+    },
+    {
+      "id": "memory-4-5",
+      "kind": "memory",
+      "group": "memory-4",
+      "label": "Bài 4 · Câu 5",
+      "prompt": "Viết đáp án tiếng Anh: Một trăm bốn mươi lăm.",
+      "answer": "145",
+      "status": "notes",
+      "accepted": [
+        "145",
+        "one hundred and forty five",
+        "one hundred forty five"
+      ],
+      "explanation": "Gợi nhớ: Một trăm bốn mươi lăm.",
+      "grammarTitle": "Số hàng trăm",
+      "grammarNote": "145 = one hundred and forty-five (cũng có cách đọc bỏ and). Hundred không thêm -s sau một số cụ thể."
+    },
+    {
+      "id": "memory-7-1",
+      "kind": "memory",
+      "group": "memory-7",
+      "label": "Bài 7 · Câu 1",
+      "prompt": "Viết đáp án tiếng Anh: Đàn ghi ta.",
+      "answer": "Guitar",
+      "status": "notes",
+      "accepted": [
+        "Guitar",
+        "a guitar",
+        "the guitar"
+      ],
+      "explanation": "Gợi nhớ: Đàn ghi ta.",
+      "grammarTitle": "Play the + nhạc cụ",
+      "grammarNote": "play the guitar = chơi đàn ghi ta. Với nhạc cụ thường dùng the."
+    },
+    {
+      "id": "memory-7-2",
+      "kind": "memory",
+      "group": "memory-7",
+      "label": "Bài 7 · Câu 2",
+      "prompt": "Viết đáp án tiếng Anh: Bánh mì và mứt.",
+      "answer": "Bread and jam",
+      "status": "notes",
+      "accepted": [
+        "Bread and jam",
+        "jam and bread"
+      ],
+      "explanation": "Gợi nhớ: Bánh mì và mứt.",
+      "grammarTitle": "Thức ăn không đếm được",
+      "grammarNote": "bread và jam thường không đếm được. Some bread and jam = một ít bánh mì và mứt."
+    },
+    {
+      "id": "memory-7-3",
+      "kind": "memory",
+      "group": "memory-7",
+      "label": "Bài 7 · Câu 3",
+      "prompt": "Viết đáp án tiếng Anh: Mười tám euro.",
+      "answer": "Eighteen euros",
+      "status": "notes",
+      "accepted": [
+        "Eighteen euros",
+        "18 euros",
+        "€18",
+        "18"
+      ],
+      "explanation": "Gợi nhớ: Mười tám euro.",
+      "grammarTitle": "Số + đơn vị tiền",
+      "grammarNote": "eighteen euros = 18 euro. Euro thêm -s khi nói số tiền lớn hơn một."
+    },
+    {
+      "id": "memory-7-4",
+      "kind": "memory",
+      "group": "memory-7",
+      "label": "Bài 7 · Câu 4",
+      "prompt": "Viết đáp án tiếng Anh: Giáo viên.",
+      "answer": "Teacher",
+      "status": "notes",
+      "accepted": [
+        "Teacher",
+        "a teacher"
+      ],
+      "explanation": "Gợi nhớ: Giáo viên.",
+      "grammarTitle": "A/an + nghề nghiệp",
+      "grammarNote": "I’m a teacher = Tôi là giáo viên. Nghề đếm được số ít thường cần a/an."
+    },
+    {
+      "id": "memory-7-5",
+      "kind": "memory",
+      "group": "memory-7",
+      "label": "Bài 7 · Câu 5",
+      "prompt": "Viết đáp án tiếng Anh: Dì Susie cùng em bé.",
+      "answer": "Auntie Susie with her baby",
+      "status": "notes",
+      "accepted": [
+        "Auntie Susie with her baby",
+        "Aunt Susie with her baby",
+        "Auntie Susie and her baby",
+        "Aunt Susie and her baby"
+      ],
+      "explanation": "Gợi nhớ: Dì Susie cùng em bé.",
+      "grammarTitle": "With + người đi cùng",
+      "grammarNote": "Auntie Susie with her baby = dì Susie cùng em bé. Her + danh từ chỉ “của cô ấy”."
+    },
+    {
+      "id": "memory-8-1",
+      "kind": "memory",
+      "group": "memory-8",
+      "label": "Bài 8 · Câu 1",
+      "prompt": "Viết đáp án tiếng Anh: Lúc 6 giờ.",
+      "answer": "At 6:00",
+      "status": "notes",
+      "accepted": [
+        "At 6:00",
+        "6:00",
+        "six oclock",
+        "six o clock",
+        "at six"
+      ],
+      "explanation": "Gợi nhớ: Lúc 6 giờ.",
+      "grammarTitle": "At + giờ",
+      "grammarNote": "at six / at 6:00 = lúc 6 giờ. Dùng at với giờ cụ thể."
+    },
+    {
+      "id": "memory-8-2",
+      "kind": "memory",
+      "group": "memory-8",
+      "label": "Bài 8 · Câu 2",
+      "prompt": "Viết đáp án tiếng Anh: Quang cảnh hồ và ngôi làng.",
+      "answer": "A view of the lake and the village",
+      "status": "notes",
+      "accepted": [
+        "A view of the lake and the village",
+        "the lake and the village",
+        "lake and village",
+        "a view of the village and the lake"
+      ],
+      "explanation": "Gợi nhớ: Quang cảnh hồ và ngôi làng.",
+      "grammarTitle": "A view of + cảnh",
+      "grammarNote": "a view of the lake = quang cảnh hồ. Of nối view với cảnh vật được nhìn thấy."
+    },
+    {
+      "id": "memory-8-3",
+      "kind": "memory",
+      "group": "memory-8",
+      "label": "Bài 8 · Câu 3",
+      "prompt": "Viết đáp án tiếng Anh: Một ít bánh quy.",
+      "answer": "Some biscuits",
+      "status": "notes",
+      "accepted": [
+        "Some biscuits",
+        "biscuits",
+        "cookies",
+        "some cookies"
+      ],
+      "explanation": "Gợi nhớ: Một ít bánh quy.",
+      "grammarTitle": "Some + danh từ",
+      "grammarNote": "some biscuits = một ít/vài chiếc bánh quy. Biscuit là danh từ đếm được, ở đây dùng số nhiều."
+    },
+    {
+      "id": "memory-8-4",
+      "kind": "memory",
+      "group": "memory-8",
+      "label": "Bài 8 · Câu 4",
+      "prompt": "Viết đáp án tiếng Anh: Bút hoặc hộp bút của cô ấy.",
+      "answer": "Her pen or pencil case",
+      "status": "notes",
+      "accepted": [
+        "Her pen or pencil case",
+        "her pen",
+        "her pencil case",
+        "pen",
+        "pencil case",
+        "her pen or her pencil case"
+      ],
+      "explanation": "Gợi nhớ: Bút hoặc hộp bút của cô ấy.",
+      "grammarTitle": "Or chỉ lựa chọn",
+      "grammarNote": "her pen or pencil case = bút hoặc hộp bút của cô ấy. Or = hoặc; đáp án gốc còn mang tính lựa chọn."
+    },
+    {
+      "id": "memory-8-5",
+      "kind": "memory",
+      "group": "memory-8",
+      "label": "Bài 8 · Câu 5",
+      "prompt": "Viết đáp án tiếng Anh: Giúp mang thang từ nhà bên về.",
+      "answer": "Help carry a ladder back from next door",
+      "status": "notes",
+      "accepted": [
+        "Help carry a ladder back from next door",
+        "carry a ladder back from next door",
+        "help carry the ladder back from next door"
+      ],
+      "explanation": "Gợi nhớ: Giúp mang thang từ nhà bên về.",
+      "grammarTitle": "Help (to) + V",
+      "grammarNote": "help carry a ladder = giúp mang thang. Sau help có thể dùng V hoặc to V."
+    },
+    {
+      "id": "memory-8-6",
+      "kind": "memory",
+      "group": "memory-8",
+      "label": "Bài 8 · Câu 6",
+      "prompt": "Viết đáp án tiếng Anh: Phim hoạt hình The Mighty Heroes.",
+      "answer": "The cartoon film The Mighty Heroes",
+      "status": "notes",
+      "accepted": [
+        "The cartoon film The Mighty Heroes",
+        "The Mighty Heroes",
+        "Mighty Heroes"
+      ],
+      "explanation": "Gợi nhớ: Phim hoạt hình The Mighty Heroes.",
+      "grammarTitle": "Tên phim và loại phim",
+      "grammarNote": "the cartoon film The Mighty Heroes = phim hoạt hình mang tên The Mighty Heroes. Cartoon bổ nghĩa cho film."
+    },
+    {
+      "id": "memory-8-7",
+      "kind": "memory",
+      "group": "memory-8",
+      "label": "Bài 8 · Câu 7",
+      "prompt": "Viết đáp án tiếng Anh: Đi đến thư viện.",
+      "answer": "Go to the library",
+      "status": "notes",
+      "accepted": [
+        "Go to the library",
+        "go to library"
+      ],
+      "explanation": "Gợi nhớ: Đi đến thư viện.",
+      "grammarTitle": "Go to + địa điểm",
+      "grammarNote": "go to the library = đi đến thư viện. Chú ý có to trước địa điểm."
+    },
+    {
+      "id": "memory-9-1",
+      "kind": "memory",
+      "group": "memory-9",
+      "label": "Bài 9 · Câu 1",
+      "prompt": "Viết đáp án tiếng Anh: Cả sa lát và khoai tây chiên.",
+      "answer": "Both salad and chips",
+      "status": "notes",
+      "accepted": [
+        "Both salad and chips",
+        "salad and chips",
+        "chips and salad"
+      ],
+      "explanation": "Gợi nhớ: Cả sa lát và khoai tây chiên.",
+      "grammarTitle": "Both A and B",
+      "grammarNote": "both salad and chips = cả sa lát lẫn khoai tây chiên. Both phải đi cùng and trong mẫu này."
+    },
+    {
+      "id": "memory-9-2",
+      "kind": "memory",
+      "group": "memory-9",
+      "label": "Bài 9 · Câu 2",
+      "prompt": "Viết đáp án tiếng Anh: Cỡ 38.",
+      "answer": "Size 38",
+      "status": "notes",
+      "accepted": [
+        "Size 38",
+        "38",
+        "size thirty eight"
+      ],
+      "explanation": "Gợi nhớ: Cỡ 38.",
+      "grammarTitle": "Size + số",
+      "grammarNote": "size 38 = cỡ 38. Do you have size 38? = Bạn có cỡ 38 không?"
+    },
+    {
+      "id": "memory-9-3",
+      "kind": "memory",
+      "group": "memory-9",
+      "label": "Bài 9 · Câu 3",
+      "prompt": "Viết đáp án tiếng Anh: Công viên.",
+      "answer": "Park",
+      "status": "notes",
+      "accepted": [
+        "Park",
+        "the park",
+        "a park"
+      ],
+      "explanation": "Gợi nhớ: Công viên.",
+      "grammarTitle": "Park là danh từ",
+      "grammarNote": "the park = công viên. Don’t confuse park (công viên/đỗ xe) với car park (bãi đỗ xe)."
+    },
+    {
+      "id": "memory-9-4",
+      "kind": "memory",
+      "group": "memory-9",
+      "label": "Bài 9 · Câu 4",
+      "prompt": "Viết đáp án tiếng Anh: Ba.",
+      "answer": "Three",
+      "status": "notes",
+      "accepted": [
+        "Three",
+        "3"
+      ],
+      "explanation": "Gợi nhớ: Ba.",
+      "grammarTitle": "Three + danh từ số nhiều",
+      "grammarNote": "three people = ba người; three books = ba cuốn sách. Sau three dùng danh từ đếm được số nhiều."
+    },
+    {
+      "id": "memory-9-5",
+      "kind": "memory",
+      "group": "memory-9",
+      "label": "Bài 9 · Câu 5",
+      "prompt": "Viết đáp án tiếng Anh: Nam phục vụ bàn.",
+      "answer": "Waiter",
+      "status": "notes",
+      "accepted": [
+        "Waiter",
+        "a waiter",
+        "the waiter"
+      ],
+      "explanation": "Gợi nhớ: Nam phục vụ bàn.",
+      "grammarTitle": "A waiter",
+      "grammarNote": "a waiter = một nam phục vụ bàn. He works as a waiter = Anh ấy làm phục vụ bàn."
+    },
+    {
+      "id": "memory-10-1",
+      "kind": "memory",
+      "group": "memory-10",
+      "label": "Bài 10 · Câu 1",
+      "prompt": "Viết đáp án tiếng Anh: Màu xanh dương.",
+      "answer": "Blue",
+      "status": "notes",
+      "accepted": [
+        "Blue"
+      ],
+      "explanation": "Gợi nhớ: Màu xanh dương.",
+      "grammarTitle": "Tính từ chỉ màu",
+      "grammarNote": "a blue coat = một chiếc áo khoác xanh. Tính từ blue đứng trước danh từ coat."
+    },
+    {
+      "id": "memory-10-2",
+      "kind": "memory",
+      "group": "memory-10",
+      "label": "Bài 10 · Câu 2",
+      "prompt": "Viết đáp án tiếng Anh: Sân ga số 2.",
+      "answer": "Platform 2",
+      "status": "notes",
+      "accepted": [
+        "Platform 2",
+        "platform two",
+        "2"
+      ],
+      "explanation": "Gợi nhớ: Sân ga số 2.",
+      "grammarTitle": "Địa điểm + số",
+      "grammarNote": "platform two = sân ga số 2. Go to platform two = Đến sân ga số 2."
+    },
+    {
+      "id": "memory-10-3",
+      "kind": "memory",
+      "group": "memory-10",
+      "label": "Bài 10 · Câu 3",
+      "prompt": "Viết đáp án tiếng Anh: Xe khách đường dài.",
+      "answer": "Coach",
+      "status": "notes",
+      "accepted": [
+        "Coach",
+        "a coach",
+        "the coach"
+      ],
+      "explanation": "Gợi nhớ: Xe khách đường dài.",
+      "grammarTitle": "A coach",
+      "grammarNote": "a coach = một xe khách đường dài trong ngữ cảnh giao thông. By coach = đi bằng xe khách."
+    },
+    {
+      "id": "memory-10-4",
+      "kind": "memory",
+      "group": "memory-10",
+      "label": "Bài 10 · Câu 4",
+      "prompt": "Viết đáp án tiếng Anh: Bố cao tóc sẫm, mẹ thấp hơn tóc vàng, và một anh/em trai.",
+      "answer": "Tall dark-haired father, shorter blonde mother, and a brother",
+      "status": "notes",
+      "accepted": [
+        "Tall dark-haired father, shorter blonde mother, and a brother",
+        "a tall dark haired father a shorter blonde mother and a brother",
+        "tall dark haired father shorter blond mother and a brother"
+      ],
+      "explanation": "Gợi nhớ: Bố cao tóc sẫm, mẹ thấp hơn tóc vàng, và một anh/em trai.",
+      "grammarTitle": "Miêu tả người",
+      "grammarNote": "a tall, dark-haired father = người bố cao, tóc sẫm. Tính từ miêu tả đứng trước danh từ."
+    },
+    {
+      "id": "memory-11-1",
+      "kind": "memory",
+      "group": "memory-11",
+      "label": "Bài 11 · Câu 1",
+      "prompt": "Viết đáp án tiếng Anh: Áo phông có hình bông hoa.",
+      "answer": "T-shirt with a flower",
+      "status": "notes",
+      "accepted": [
+        "T-shirt with a flower",
+        "a t shirt with a flower",
+        "a tshirt with a flower",
+        "tshirt with a flower"
+      ],
+      "explanation": "Gợi nhớ: Áo phông có hình bông hoa.",
+      "grammarTitle": "With + đặc điểm",
+      "grammarNote": "a T-shirt with a flower = áo phông có hình bông hoa. With thêm đặc điểm cho danh từ."
+    },
+    {
+      "id": "memory-11-2",
+      "kind": "memory",
+      "group": "memory-11",
+      "label": "Bài 11 · Câu 2",
+      "prompt": "Viết đáp án tiếng Anh: 11 giờ.",
+      "answer": "11:00",
+      "status": "notes",
+      "accepted": [
+        "11:00",
+        "eleven",
+        "11",
+        "eleven oclock",
+        "eleven o clock"
+      ],
+      "explanation": "Gợi nhớ: 11 giờ.",
+      "grammarTitle": "At + giờ",
+      "grammarNote": "at eleven / at 11:00 = lúc 11 giờ."
+    },
+    {
+      "id": "memory-11-3",
+      "kind": "memory",
+      "group": "memory-11",
+      "label": "Bài 11 · Câu 3",
+      "prompt": "Viết đáp án tiếng Anh: Trạm xe buýt cạnh tàu (theo ghi chú).",
+      "answer": "Bus stop by the train",
+      "status": "notes",
+      "accepted": [
+        "Bus stop by the train",
+        "the bus stop by the train",
+        "bus stop by the train station",
+        "bus stop next to the train station"
+      ],
+      "explanation": "Gợi nhớ: Trạm xe buýt cạnh tàu (theo ghi chú).",
+      "grammarTitle": "By / next to",
+      "grammarNote": "a bus stop by the train = trạm xe buýt cạnh tàu, theo ghi chú. By chỉ vị trí ở cạnh."
+    },
+    {
+      "id": "memory-11-4",
+      "kind": "memory",
+      "group": "memory-11",
+      "label": "Bài 11 · Câu 4",
+      "prompt": "Viết đáp án tiếng Anh: Áo mưa ngắn không có thắt lưng.",
+      "answer": "Short raincoat with no belt",
+      "status": "notes",
+      "accepted": [
+        "Short raincoat with no belt",
+        "a short raincoat with no belt",
+        "short raincoat without a belt"
+      ],
+      "explanation": "Gợi nhớ: Áo mưa ngắn không có thắt lưng.",
+      "grammarTitle": "With no / without",
+      "grammarNote": "with no belt = without a belt = không có thắt lưng. A short raincoat = áo mưa ngắn."
+    },
+    {
+      "id": "memory-11-5",
+      "kind": "memory",
+      "group": "memory-11",
+      "label": "Bài 11 · Câu 5",
+      "prompt": "Viết đáp án tiếng Anh: Người phụ nữ tóc ngắn, không đeo kính.",
+      "answer": "Woman with short hair and no glasses",
+      "status": "notes",
+      "accepted": [
+        "Woman with short hair and no glasses",
+        "a woman with short hair and no glasses",
+        "woman with short hair without glasses"
+      ],
+      "explanation": "Gợi nhớ: Người phụ nữ tóc ngắn, không đeo kính.",
+      "grammarTitle": "With + đặc điểm người",
+      "grammarNote": "a woman with short hair and no glasses = phụ nữ tóc ngắn, không đeo kính. Hair ở đây không đếm được."
+    },
+    {
+      "id": "memory-12-1",
+      "kind": "memory",
+      "group": "memory-12",
+      "label": "Bài 12 · Câu 1",
+      "prompt": "Viết đáp án tiếng Anh: Máy nghe đĩa CD.",
+      "answer": "CD player",
+      "status": "notes",
+      "accepted": [
+        "CD player",
+        "a cd player",
+        "the cd player"
+      ],
+      "explanation": "Gợi nhớ: Máy nghe đĩa CD.",
+      "grammarTitle": "Danh từ ghép",
+      "grammarNote": "CD player = máy nghe CD. Player là vật phát/chơi; CD cho biết loại đĩa."
+    },
+    {
+      "id": "memory-12-2",
+      "kind": "memory",
+      "group": "memory-12",
+      "label": "Bài 12 · Câu 2",
+      "prompt": "Viết đáp án tiếng Anh: Đi bộ.",
+      "answer": "On foot",
+      "status": "notes",
+      "accepted": [
+        "On foot",
+        "walk",
+        "walking",
+        "on foot walk"
+      ],
+      "explanation": "Gợi nhớ: Đi bộ.",
+      "grammarTitle": "On foot",
+      "grammarNote": "on foot = đi bộ. Không nói by foot trong cách diễn đạt thông dụng này."
+    },
+    {
+      "id": "memory-12-3",
+      "kind": "memory",
+      "group": "memory-12",
+      "label": "Bài 12 · Câu 3",
+      "prompt": "Viết đáp án tiếng Anh: Hai trăm.",
+      "answer": "200",
+      "status": "notes",
+      "accepted": [
+        "200",
+        "two hundred"
+      ],
+      "explanation": "Gợi nhớ: Hai trăm.",
+      "grammarTitle": "Two hundred",
+      "grammarNote": "two hundred = 200. Không thêm -s vào hundred sau two."
+    },
+    {
+      "id": "memory-12-4",
+      "kind": "memory",
+      "group": "memory-12",
+      "label": "Bài 12 · Câu 4",
+      "prompt": "Viết đáp án tiếng Anh: Trời có gió.",
+      "answer": "Windy",
+      "status": "notes",
+      "accepted": [
+        "Windy"
+      ],
+      "explanation": "Gợi nhớ: Trời có gió.",
+      "grammarTitle": "It is windy",
+      "grammarNote": "It is windy = Trời có gió. Wind là danh từ; windy là tính từ."
+    },
+    {
+      "id": "memory-12-5",
+      "kind": "memory",
+      "group": "memory-12",
+      "label": "Bài 12 · Câu 5",
+      "prompt": "Viết đáp án tiếng Anh: 7 giờ 50.",
+      "answer": "7:50",
+      "status": "notes",
+      "accepted": [
+        "7:50",
+        "ten to eight",
+        "seven fifty"
+      ],
+      "explanation": "Gợi nhớ: 7 giờ 50.",
+      "grammarTitle": "Ten to eight",
+      "grammarNote": "ten to eight = 7:50: còn mười phút nữa đến tám giờ. To chỉ số phút còn thiếu."
+    },
+    {
+      "id": "memory-13-1",
+      "kind": "memory",
+      "group": "memory-13",
+      "label": "Bài 13 · Câu 1",
+      "prompt": "Viết đáp án tiếng Anh: Trên tường, cạnh cửa sổ.",
+      "answer": "On the wall next to the window",
+      "status": "notes",
+      "accepted": [
+        "On the wall next to the window",
+        "on the wall by the window",
+        "on the wall next to a window"
+      ],
+      "explanation": "Gợi nhớ: Trên tường, cạnh cửa sổ.",
+      "grammarTitle": "On / next to",
+      "grammarNote": "on the wall = trên tường; next to the window = bên cạnh cửa sổ."
+    },
+    {
+      "id": "memory-13-2",
+      "kind": "memory",
+      "group": "memory-13",
+      "label": "Bài 13 · Câu 2",
+      "prompt": "Viết đáp án tiếng Anh: Ngày mùng chín.",
+      "answer": "9th",
+      "status": "notes",
+      "accepted": [
+        "9th",
+        "the ninth",
+        "ninth",
+        "9",
+        "the 9th"
+      ],
+      "explanation": "Gợi nhớ: Ngày mùng chín.",
+      "grammarTitle": "Số thứ tự",
+      "grammarNote": "9th = the ninth. Nói ngày có thể dùng the ninth; khác nine (số đếm)."
+    },
+    {
+      "id": "memory-13-3",
+      "kind": "memory",
+      "group": "memory-13",
+      "label": "Bài 13 · Câu 3",
+      "prompt": "Viết đáp án tiếng Anh: Căn hộ cạnh bãi biển.",
+      "answer": "Apartment by the beach",
+      "status": "notes",
+      "accepted": [
+        "Apartment by the beach",
+        "an apartment by the beach",
+        "apartment near the beach",
+        "an apartment near the beach"
+      ],
+      "explanation": "Gợi nhớ: Căn hộ cạnh bãi biển.",
+      "grammarTitle": "By + địa điểm",
+      "grammarNote": "an apartment by the beach = căn hộ cạnh bãi biển. Apartment bắt đầu bằng âm nguyên âm nên dùng an."
+    },
+    {
+      "id": "memory-13-4",
+      "kind": "memory",
+      "group": "memory-13",
+      "label": "Bài 13 · Câu 4",
+      "prompt": "Viết đáp án tiếng Anh: Cánh tay.",
+      "answer": "Arm",
+      "status": "notes",
+      "accepted": [
+        "Arm",
+        "an arm",
+        "the arm"
+      ],
+      "explanation": "Gợi nhớ: Cánh tay.",
+      "grammarTitle": "An + âm nguyên âm",
+      "grammarNote": "an arm = một cánh tay. Dùng an trước arm vì từ bắt đầu bằng âm nguyên âm."
+    },
+    {
+      "id": "memory-13-5",
+      "kind": "memory",
+      "group": "memory-13",
+      "label": "Bài 13 · Câu 5",
+      "prompt": "Viết đáp án tiếng Anh: 5 giờ 45.",
+      "answer": "5:45",
+      "status": "notes",
+      "accepted": [
+        "5:45",
+        "quarter to six",
+        "a quarter to six",
+        "five forty five"
+      ],
+      "explanation": "Gợi nhớ: 5 giờ 45.",
+      "grammarTitle": "Quarter to six",
+      "grammarNote": "a quarter to six = 5:45: còn một phần tư giờ nữa đến sáu giờ."
+    },
+    {
+      "id": "memory-14-1",
+      "kind": "memory",
+      "group": "memory-14",
+      "label": "Bài 14 · Câu 1",
+      "prompt": "Viết đáp án tiếng Anh: Cổ tròn và tay ngắn.",
+      "answer": "Round neck and short sleeves",
+      "status": "notes",
+      "accepted": [
+        "Round neck and short sleeves",
+        "a round neck and short sleeves",
+        "round neck short sleeves"
+      ],
+      "explanation": "Gợi nhớ: Cổ tròn và tay ngắn.",
+      "grammarTitle": "Tính từ + danh từ",
+      "grammarNote": "round neck = cổ tròn; short sleeves = tay ngắn. Neck/sleeves là các danh từ chính."
+    },
+    {
+      "id": "memory-14-2",
+      "kind": "memory",
+      "group": "memory-14",
+      "label": "Bài 14 · Câu 2",
+      "prompt": "Viết đáp án tiếng Anh: Người chơi trống, ghi ta và nữ ca sĩ.",
+      "answer": "Drummer, guitarist, female singer",
+      "status": "notes",
+      "accepted": [
+        "Drummer, guitarist, female singer",
+        "a drummer a guitarist and a female singer",
+        "drummer guitarist and female singer"
+      ],
+      "explanation": "Gợi nhớ: Người chơi trống, ghi ta và nữ ca sĩ.",
+      "grammarTitle": "Liệt kê bằng and",
+      "grammarNote": "a drummer, a guitarist and a female singer = người chơi trống, người chơi ghi ta và nữ ca sĩ."
+    },
+    {
+      "id": "memory-14-3",
+      "kind": "memory",
+      "group": "memory-14",
+      "label": "Bài 14 · Câu 3",
+      "prompt": "Viết đáp án tiếng Anh: 5 giờ 20.",
+      "answer": "5:20",
+      "status": "notes",
+      "accepted": [
+        "5:20",
+        "twenty past five",
+        "five twenty"
+      ],
+      "explanation": "Gợi nhớ: 5 giờ 20.",
+      "grammarTitle": "Twenty past five",
+      "grammarNote": "twenty past five = 5:20. Past chỉ số phút đã qua mốc giờ đó."
+    },
+    {
+      "id": "memory-14-4",
+      "kind": "memory",
+      "group": "memory-14",
+      "label": "Bài 14 · Câu 4",
+      "prompt": "Viết đáp án tiếng Anh: Ảnh cô ấy mặc chiếc váy.",
+      "answer": "Photo of her in the dress",
+      "status": "notes",
+      "accepted": [
+        "Photo of her in the dress",
+        "a photo of her in the dress",
+        "a photograph of her in the dress"
+      ],
+      "explanation": "Gợi nhớ: Ảnh cô ấy mặc chiếc váy.",
+      "grammarTitle": "A photo of + người",
+      "grammarNote": "a photo of her in the dress = bức ảnh cô ấy đang mặc chiếc váy. Of her nói ảnh chụp ai."
+    },
+    {
+      "id": "memory-14-5",
+      "kind": "memory",
+      "group": "memory-14",
+      "label": "Bài 14 · Câu 5",
+      "prompt": "Viết đáp án tiếng Anh: Trái cây, tiền lẻ và bút chì màu.",
+      "answer": "Fruit, some change and coloured pencils",
+      "status": "notes",
+      "accepted": [
+        "Fruit, some change and coloured pencils",
+        "fruit some change and colored pencils",
+        "fruit change and coloured pencils"
+      ],
+      "explanation": "Gợi nhớ: Trái cây, tiền lẻ và bút chì màu.",
+      "grammarTitle": "Some + lượng không xác định",
+      "grammarNote": "some change = một ít tiền lẻ; coloured pencils = bút chì màu. Change nghĩa tiền lẻ là không đếm được."
+    },
+    {
+      "id": "memory-14-6",
+      "kind": "memory",
+      "group": "memory-14",
+      "label": "Bài 14 · Câu 6",
+      "prompt": "Viết đáp án tiếng Anh: Xem phim / đi rạp.",
+      "answer": "Watch the film",
+      "status": "notes",
+      "accepted": [
+        "Watch the film",
+        "cinema",
+        "go to the cinema",
+        "watch the film cinema",
+        "watch a film"
+      ],
+      "explanation": "Gợi nhớ: Xem phim / đi rạp.",
+      "grammarTitle": "Watch / go to",
+      "grammarNote": "watch a film = xem phim; go to the cinema = đi rạp chiếu phim."
+    },
+    {
+      "id": "memory-14-7",
+      "kind": "memory",
+      "group": "memory-14",
+      "label": "Bài 14 · Câu 7",
+      "prompt": "Viết đáp án tiếng Anh: Ví nhỏ / ví tiền.",
+      "answer": "Purse",
+      "status": "notes",
+      "accepted": [
+        "Purse",
+        "a purse",
+        "her purse",
+        "the purse"
+      ],
+      "explanation": "Gợi nhớ: Ví nhỏ / ví tiền.",
+      "grammarTitle": "A purse",
+      "grammarNote": "a purse = một chiếc ví nhỏ/ví tiền. Purse là danh từ đếm được."
+    },
+    {
+      "id": "tf-1-1",
+      "kind": "tf",
+      "group": "tf-1",
+      "label": "1. Jessica (Bookshop) · Câu 1",
+      "prompt": "Jessica did not enjoy her old job.",
+      "answer": "False",
+      "status": "verified",
+      "accepted": [
+        "F",
+        "False"
+      ],
+      "source": "048 Unit 7 Rec 1.mp3 · 00:31–00:40",
+      "explanation": "She was doing what she loved. Cô yêu công việc cũ tại NASA.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-1-2",
+      "kind": "tf",
+      "group": "tf-1",
+      "label": "1. Jessica (Bookshop) · Câu 2",
+      "prompt": "Jessica now lives in New York.",
+      "answer": "False",
+      "status": "verified",
+      "accepted": [
+        "F",
+        "False"
+      ],
+      "source": "048 Unit 7 Rec 1.mp3 · 00:26–00:40; 03:46–03:50",
+      "explanation": "Cô bắt đầu ở Los Angeles và sau chuyển đến Scotland; không phải New York.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-1-3",
+      "kind": "tf",
+      "group": "tf-1",
+      "label": "1. Jessica (Bookshop) · Câu 3",
+      "prompt": "Jessica dreamed of working in a new bookshop by the sea.",
+      "answer": "False",
+      "status": "verified",
+      "accepted": [
+        "F",
+        "False"
+      ],
+      "source": "048 Unit 7 Rec 1.mp3 · 01:03–01:13",
+      "explanation": "Lời thoại là used bookshop: hiệu sách cũ, không phải new bookshop.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-1-4",
+      "kind": "tf",
+      "group": "tf-1",
+      "label": "1. Jessica (Bookshop) · Câu 4",
+      "prompt": "She initially emailed lots of different bookshops.",
+      "answer": "False",
+      "status": "verified",
+      "accepted": [
+        "F",
+        "False"
+      ],
+      "source": "048 Unit 7 Rec 1.mp3 · 01:44–02:00",
+      "explanation": "Cô gửi một email ban đầu cho hiệu sách đầu tiên, rồi mới trao đổi tiếp.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-1-5",
+      "kind": "tf",
+      "group": "tf-1",
+      "label": "1. Jessica (Bookshop) · Câu 5",
+      "prompt": "She used Google to find a bookshop in Scotland.",
+      "answer": "True",
+      "status": "verified",
+      "accepted": [
+        "T",
+        "True"
+      ],
+      "source": "048 Unit 7 Rec 1.mp3 · 01:27–01:34",
+      "explanation": "Cô tìm “used bookshop Scotland” bằng Google.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-1-6",
+      "kind": "tf",
+      "group": "tf-1",
+      "label": "1. Jessica (Bookshop) · Câu 6",
+      "prompt": "There were about 26 bookshops in Wigtown.",
+      "answer": "False",
+      "status": "verified",
+      "accepted": [
+        "F",
+        "False"
+      ],
+      "source": "048 Unit 7 Rec 1.mp3 · 01:34–01:37",
+      "explanation": "Đã sửa đáp án tài liệu: audio nói khoảng 16 hiệu sách, không phải 26.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-2-1",
+      "kind": "tf",
+      "group": "tf-2",
+      "label": "2. Directions & School · Câu 1",
+      "prompt": "You can register for your course at main reception.",
+      "answer": "True",
+      "status": "verified",
+      "accepted": [
+        "T",
+        "True"
+      ],
+      "source": "052 Unit 7 Rec 5.mp3 · 00:10–00:23",
+      "explanation": "Quầy đăng ký ở main reception.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-2-2",
+      "kind": "tf",
+      "group": "tf-2",
+      "label": "2. Directions & School · Câu 2",
+      "prompt": "The study centre is next to the cafeteria.",
+      "answer": "True",
+      "status": "verified",
+      "accepted": [
+        "T",
+        "True"
+      ],
+      "source": "052 Unit 7 Rec 5.mp3 · 00:32–00:44",
+      "explanation": "Khu tự học cạnh căng tin.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-2-3",
+      "kind": "tf",
+      "group": "tf-2",
+      "label": "2. Directions & School · Câu 3",
+      "prompt": "There is no internet access in the library.",
+      "answer": "False",
+      "status": "verified",
+      "accepted": [
+        "F",
+        "False"
+      ],
+      "source": "052 Unit 7 Rec 5.mp3 · 00:50–01:06",
+      "explanation": "Có máy tính dùng internet ở thư viện và khu tự học, miễn phí cho sinh viên.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-2-4",
+      "kind": "tf",
+      "group": "tf-2",
+      "label": "2. Directions & School · Câu 4",
+      "prompt": "The library opens from 10 a.m. to 5 p.m.",
+      "answer": "False",
+      "status": "verified",
+      "accepted": [
+        "F",
+        "False"
+      ],
+      "source": "052 Unit 7 Rec 5.mp3 · 01:12–01:30",
+      "explanation": "Đúng là 9 giờ sáng đến 6 giờ chiều, mỗi ngày.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-2-5",
+      "kind": "tf",
+      "group": "tf-2",
+      "label": "2. Directions & School · Câu 5",
+      "prompt": "You can get a replacement student card at main reception.",
+      "answer": "True",
+      "status": "verified",
+      "accepted": [
+        "T",
+        "True"
+      ],
+      "source": "052 Unit 7 Rec 5.mp3 · 01:37–01:51",
+      "explanation": "Đến quầy lễ tân chính để xin thẻ sinh viên mới.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-2-6",
+      "kind": "tf",
+      "group": "tf-2",
+      "label": "2. Directions & School · Câu 6",
+      "prompt": "Room 301 is on the third floor, on the right.",
+      "answer": "True",
+      "status": "verified",
+      "accepted": [
+        "T",
+        "True"
+      ],
+      "source": "052 Unit 7 Rec 5.mp3 · 01:58–02:13",
+      "explanation": "Phòng 301 ở tầng ba, bên phải.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-2-7",
+      "kind": "tf",
+      "group": "tf-2",
+      "label": "2. Directions & School · Câu 7",
+      "prompt": "The stationery shop is upstairs.",
+      "answer": "False",
+      "status": "verified",
+      "accepted": [
+        "F",
+        "False"
+      ],
+      "source": "052 Unit 7 Rec 5.mp3 · 02:23–02:33",
+      "explanation": "Cửa hàng văn phòng phẩm ở downstairs: tầng dưới.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-2-8",
+      "kind": "tf",
+      "group": "tf-2",
+      "label": "2. Directions & School · Câu 8",
+      "prompt": "The welfare office is next to the stationery shop.",
+      "answer": "False",
+      "status": "verified",
+      "accepted": [
+        "F",
+        "False"
+      ],
+      "source": "052 Unit 7 Rec 5.mp3 · 02:44–02:58",
+      "explanation": "Văn phòng phúc lợi cạnh bookshop: hiệu sách.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-3-1",
+      "kind": "tf",
+      "group": "tf-3",
+      "label": "3. Jobs (Nanny & Firefighter) · Câu 1",
+      "prompt": "Nanny: long hours, extra work",
+      "answer": "True",
+      "status": "notes",
+      "accepted": [
+        "T",
+        "True"
+      ],
+      "source": "chuẩn ta3.docx",
+      "explanation": "Đáp án trong tài liệu: T. Ghi chú gốc: Nanny: long hours, extra work. Chưa đối chiếu đúng âm thanh; đây là bài ghi nhớ đáp án.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-3-2",
+      "kind": "tf",
+      "group": "tf-3",
+      "label": "3. Jobs (Nanny & Firefighter) · Câu 2",
+      "prompt": "Nanny isn't important",
+      "answer": "False",
+      "status": "notes",
+      "accepted": [
+        "F",
+        "False"
+      ],
+      "source": "chuẩn ta3.docx",
+      "explanation": "Đáp án trong tài liệu: F. Ghi chú gốc: Nanny isn't important (is). Chưa đối chiếu đúng âm thanh; đây là bài ghi nhớ đáp án.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-3-3",
+      "kind": "tf",
+      "group": "tf-3",
+      "label": "3. Jobs (Nanny & Firefighter) · Câu 3",
+      "prompt": "Firefighters save people",
+      "answer": "True",
+      "status": "notes",
+      "accepted": [
+        "T",
+        "True"
+      ],
+      "source": "chuẩn ta3.docx",
+      "explanation": "Đáp án trong tài liệu: T. Ghi chú gốc: Firefighters save people. Chưa đối chiếu đúng âm thanh; đây là bài ghi nhớ đáp án.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-3-4",
+      "kind": "tf",
+      "group": "tf-3",
+      "label": "3. Jobs (Nanny & Firefighter) · Câu 4",
+      "prompt": "Firefighter easy/safe",
+      "answer": "False",
+      "status": "notes",
+      "accepted": [
+        "F",
+        "False"
+      ],
+      "source": "chuẩn ta3.docx",
+      "explanation": "Đáp án trong tài liệu: F. Ghi chú gốc: Firefighter easy/safe (dangerous). Chưa đối chiếu đúng âm thanh; đây là bài ghi nhớ đáp án.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-4-1",
+      "kind": "tf",
+      "group": "tf-4",
+      "label": "4. Recycling (Bags) · Câu 1",
+      "prompt": "Make beautiful bags = recycled",
+      "answer": "True",
+      "status": "notes",
+      "accepted": [
+        "T",
+        "True"
+      ],
+      "source": "chuẩn ta3.docx",
+      "explanation": "Đáp án trong tài liệu: T. Ghi chú gốc: Make beautiful bags = recycled. Chưa đối chiếu đúng âm thanh; đây là bài ghi nhớ đáp án.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-4-2",
+      "kind": "tf",
+      "group": "tf-4",
+      "label": "4. Recycling (Bags) · Câu 2",
+      "prompt": "High-quality & attractive -> success",
+      "answer": "True",
+      "status": "notes",
+      "accepted": [
+        "T",
+        "True"
+      ],
+      "source": "chuẩn ta3.docx",
+      "explanation": "Đáp án trong tài liệu: T. Ghi chú gốc: High-quality & attractive -> success. Chưa đối chiếu đúng âm thanh; đây là bài ghi nhớ đáp án.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-4-3",
+      "kind": "tf",
+      "group": "tf-4",
+      "label": "4. Recycling (Bags) · Câu 3",
+      "prompt": "Need large money",
+      "answer": "False",
+      "status": "notes",
+      "accepted": [
+        "F",
+        "False"
+      ],
+      "source": "chuẩn ta3.docx",
+      "explanation": "Đáp án trong tài liệu: F. Ghi chú gốc: Need large money (don't need). Chưa đối chiếu đúng âm thanh; đây là bài ghi nhớ đáp án.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-4-4",
+      "kind": "tf",
+      "group": "tf-4",
+      "label": "4. Recycling (Bags) · Câu 4",
+      "prompt": "Factory",
+      "answer": "False",
+      "status": "notes",
+      "accepted": [
+        "F",
+        "False"
+      ],
+      "source": "chuẩn ta3.docx",
+      "explanation": "Đáp án trong tài liệu: F. Ghi chú gốc: Factory (at home). Chưa đối chiếu đúng âm thanh; đây là bài ghi nhớ đáp án.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-4-5",
+      "kind": "tf",
+      "group": "tf-4",
+      "label": "4. Recycling (Bags) · Câu 5",
+      "prompt": "Sold on the internet",
+      "answer": "True",
+      "status": "notes",
+      "accepted": [
+        "T",
+        "True"
+      ],
+      "source": "chuẩn ta3.docx",
+      "explanation": "Đáp án trong tài liệu: T. Ghi chú gốc: Sold on the internet. Chưa đối chiếu đúng âm thanh; đây là bài ghi nhớ đáp án.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-5-1",
+      "kind": "tf",
+      "group": "tf-5",
+      "label": "5. Green Ideas (Bottles & Park) · Câu 1",
+      "prompt": "Plastic boxes",
+      "answer": "False",
+      "status": "notes",
+      "accepted": [
+        "F",
+        "False"
+      ],
+      "source": "chuẩn ta3.docx",
+      "explanation": "Đáp án trong tài liệu: F. Ghi chú gốc: Plastic boxes. Chưa đối chiếu đúng âm thanh; đây là bài ghi nhớ đáp án.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-5-2",
+      "kind": "tf",
+      "group": "tf-5",
+      "label": "5. Green Ideas (Bottles & Park) · Câu 2",
+      "prompt": "100%",
+      "answer": "False",
+      "status": "notes",
+      "accepted": [
+        "F",
+        "False"
+      ],
+      "source": "chuẩn ta3.docx",
+      "explanation": "Đáp án trong tài liệu: F. Ghi chú gốc: 100% (60%). Chưa đối chiếu đúng âm thanh; đây là bài ghi nhớ đáp án.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-5-3",
+      "kind": "tf",
+      "group": "tf-5",
+      "label": "5. Green Ideas (Bottles & Park) · Câu 3",
+      "prompt": "Main shopping centres",
+      "answer": "False",
+      "status": "notes",
+      "accepted": [
+        "F",
+        "False"
+      ],
+      "source": "chuẩn ta3.docx",
+      "explanation": "Đáp án trong tài liệu: F. Ghi chú gốc: Main shopping centres (highway). Chưa đối chiếu đúng âm thanh; đây là bài ghi nhớ đáp án.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-5-4",
+      "kind": "tf",
+      "group": "tf-5",
+      "label": "5. Green Ideas (Bottles & Park) · Câu 4",
+      "prompt": "Walk or cycle -> free entry",
+      "answer": "True",
+      "status": "notes",
+      "accepted": [
+        "T",
+        "True"
+      ],
+      "source": "chuẩn ta3.docx",
+      "explanation": "Đáp án trong tài liệu: T. Ghi chú gốc: Walk or cycle -> free entry. Chưa đối chiếu đúng âm thanh; đây là bài ghi nhớ đáp án.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-5-5a",
+      "kind": "tf",
+      "group": "tf-5",
+      "label": "5. Green Ideas (Bottles & Park) · Câu 5a",
+      "prompt": "River Park: made traffic worse",
+      "answer": "False",
+      "status": "notes",
+      "accepted": [
+        "F",
+        "False"
+      ],
+      "source": "chuẩn ta3.docx",
+      "explanation": "Đáp án trong tài liệu: F. Ghi chú gốc: River Park: made traffic worse. Chưa đối chiếu đúng âm thanh; đây là bài ghi nhớ đáp án.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-5-5b",
+      "kind": "tf",
+      "group": "tf-5",
+      "label": "5. Green Ideas (Bottles & Park) · Câu 5b",
+      "prompt": "River Park: reduced traffic chaos",
+      "answer": "True",
+      "status": "notes",
+      "accepted": [
+        "T",
+        "True"
+      ],
+      "source": "chuẩn ta3.docx",
+      "explanation": "Đáp án trong tài liệu: T. Ghi chú gốc: River Park: reduced traffic chaos. Chưa đối chiếu đúng âm thanh; đây là bài ghi nhớ đáp án.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-6-M1",
+      "kind": "tf",
+      "group": "tf-6",
+      "label": "6. Places (Melbourne, Dubai, Prague) · Câu M1",
+      "prompt": "Melbourne: Great, friendly & fun",
+      "answer": "True",
+      "status": "notes",
+      "accepted": [
+        "T",
+        "True"
+      ],
+      "source": "chuẩn ta3.docx",
+      "explanation": "Đáp án trong tài liệu: T. Ghi chú gốc: Melbourne: Great, friendly & fun. Chưa đối chiếu đúng âm thanh; đây là bài ghi nhớ đáp án.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-6-M2",
+      "kind": "tf",
+      "group": "tf-6",
+      "label": "6. Places (Melbourne, Dubai, Prague) · Câu M2",
+      "prompt": "Not many things to do",
+      "answer": "False",
+      "status": "notes",
+      "accepted": [
+        "F",
+        "False"
+      ],
+      "source": "chuẩn ta3.docx",
+      "explanation": "Đáp án trong tài liệu: F. Ghi chú gốc: Not many things to do (lot of). Chưa đối chiếu đúng âm thanh; đây là bài ghi nhớ đáp án.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-6-M3",
+      "kind": "tf",
+      "group": "tf-6",
+      "label": "6. Places (Melbourne, Dubai, Prague) · Câu M3",
+      "prompt": "Good nightlife",
+      "answer": "True",
+      "status": "notes",
+      "accepted": [
+        "T",
+        "True"
+      ],
+      "source": "chuẩn ta3.docx",
+      "explanation": "Đáp án trong tài liệu: T. Ghi chú gốc: Good nightlife. Chưa đối chiếu đúng âm thanh; đây là bài ghi nhớ đáp án.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-6-M4",
+      "kind": "tf",
+      "group": "tf-6",
+      "label": "6. Places (Melbourne, Dubai, Prague) · Câu M4",
+      "prompt": "Expensive, inefficient",
+      "answer": "False",
+      "status": "notes",
+      "accepted": [
+        "F",
+        "False"
+      ],
+      "source": "chuẩn ta3.docx",
+      "explanation": "Đáp án trong tài liệu: F. Ghi chú gốc: Expensive, inefficient. Chưa đối chiếu đúng âm thanh; đây là bài ghi nhớ đáp án.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-6-M5",
+      "kind": "tf",
+      "group": "tf-6",
+      "label": "6. Places (Melbourne, Dubai, Prague) · Câu M5",
+      "prompt": "Atmosphere fantastic / great",
+      "answer": "True",
+      "status": "notes",
+      "accepted": [
+        "T",
+        "True"
+      ],
+      "source": "chuẩn ta3.docx",
+      "explanation": "Đáp án trong tài liệu: T. Ghi chú gốc: Atmosphere fantastic / great. Chưa đối chiếu đúng âm thanh; đây là bài ghi nhớ đáp án.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-6-D1",
+      "kind": "tf",
+      "group": "tf-6",
+      "label": "6. Places (Melbourne, Dubai, Prague) · Câu D1",
+      "prompt": "Dubai: Slow growing",
+      "answer": "False",
+      "status": "notes",
+      "accepted": [
+        "F",
+        "False"
+      ],
+      "source": "chuẩn ta3.docx",
+      "explanation": "Đáp án trong tài liệu: F. Ghi chú gốc: Dubai: Slow growing (Fastest). Chưa đối chiếu đúng âm thanh; đây là bài ghi nhớ đáp án.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-6-D2",
+      "kind": "tf",
+      "group": "tf-6",
+      "label": "6. Places (Melbourne, Dubai, Prague) · Câu D2",
+      "prompt": "Great shopping, nightlife, bars",
+      "answer": "True",
+      "status": "notes",
+      "accepted": [
+        "T",
+        "True"
+      ],
+      "source": "chuẩn ta3.docx",
+      "explanation": "Đáp án trong tài liệu: T. Ghi chú gốc: Great shopping, nightlife, bars. Chưa đối chiếu đúng âm thanh; đây là bài ghi nhớ đáp án.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-6-D3",
+      "kind": "tf",
+      "group": "tf-6",
+      "label": "6. Places (Melbourne, Dubai, Prague) · Câu D3",
+      "prompt": "A lot of crime",
+      "answer": "False",
+      "status": "notes",
+      "accepted": [
+        "F",
+        "False"
+      ],
+      "source": "chuẩn ta3.docx",
+      "explanation": "Đáp án trong tài liệu: F. Ghi chú gốc: A lot of crime (not a lot). Chưa đối chiếu đúng âm thanh; đây là bài ghi nhớ đáp án.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-6-D4",
+      "kind": "tf",
+      "group": "tf-6",
+      "label": "6. Places (Melbourne, Dubai, Prague) · Câu D4",
+      "prompt": "Traffic terrible & cheap taxis",
+      "answer": "True",
+      "status": "notes",
+      "accepted": [
+        "T",
+        "True"
+      ],
+      "source": "chuẩn ta3.docx",
+      "explanation": "Đáp án trong tài liệu: T. Ghi chú gốc: Traffic terrible & cheap taxis. Chưa đối chiếu đúng âm thanh; đây là bài ghi nhớ đáp án.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-6-P1",
+      "kind": "tf",
+      "group": "tf-6",
+      "label": "6. Places (Melbourne, Dubai, Prague) · Câu P1",
+      "prompt": "Prague: Don't like",
+      "answer": "False",
+      "status": "notes",
+      "accepted": [
+        "F",
+        "False"
+      ],
+      "source": "chuẩn ta3.docx",
+      "explanation": "Đáp án trong tài liệu: F. Ghi chú gốc: Prague: Don't like. Chưa đối chiếu đúng âm thanh; đây là bài ghi nhớ đáp án.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-6-P2",
+      "kind": "tf",
+      "group": "tf-6",
+      "label": "6. Places (Melbourne, Dubai, Prague) · Câu P2",
+      "prompt": "Sunny throughout year",
+      "answer": "False",
+      "status": "notes",
+      "accepted": [
+        "F",
+        "False"
+      ],
+      "source": "chuẩn ta3.docx",
+      "explanation": "Đáp án trong tài liệu: F. Ghi chú gốc: Sunny throughout year (in summer). Chưa đối chiếu đúng âm thanh; đây là bài ghi nhớ đáp án.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-6-P3",
+      "kind": "tf",
+      "group": "tf-6",
+      "label": "6. Places (Melbourne, Dubai, Prague) · Câu P3",
+      "prompt": "Lot of snow",
+      "answer": "True",
+      "status": "notes",
+      "accepted": [
+        "T",
+        "True"
+      ],
+      "source": "chuẩn ta3.docx",
+      "explanation": "Đáp án trong tài liệu: T. Ghi chú gốc: Lot of snow. Chưa đối chiếu đúng âm thanh; đây là bài ghi nhớ đáp án.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-7-1",
+      "kind": "tf",
+      "group": "tf-7",
+      "label": "7. Social Media & Communication · Câu 1",
+      "prompt": "Speaker 1 uses text messages",
+      "answer": "True",
+      "status": "notes",
+      "accepted": [
+        "T",
+        "True"
+      ],
+      "source": "chuẩn ta3.docx",
+      "explanation": "Đáp án trong tài liệu: T. Ghi chú gốc: Speaker 1 uses text messages. Chưa đối chiếu đúng âm thanh; đây là bài ghi nhớ đáp án.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-7-2",
+      "kind": "tf",
+      "group": "tf-7",
+      "label": "7. Social Media & Communication · Câu 2",
+      "prompt": "Happy when talking someone",
+      "answer": "False",
+      "status": "notes",
+      "accepted": [
+        "F",
+        "False"
+      ],
+      "source": "chuẩn ta3.docx",
+      "explanation": "Đáp án trong tài liệu: F. Ghi chú gốc: Happy when talking someone (annoyed). Chưa đối chiếu đúng âm thanh; đây là bài ghi nhớ đáp án.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-7-3",
+      "kind": "tf",
+      "group": "tf-7",
+      "label": "7. Social Media & Communication · Câu 3",
+      "prompt": "Skype video calls = free",
+      "answer": "True",
+      "status": "notes",
+      "accepted": [
+        "T",
+        "True"
+      ],
+      "source": "chuẩn ta3.docx",
+      "explanation": "Đáp án trong tài liệu: T. Ghi chú gốc: Skype video calls = free. Chưa đối chiếu đúng âm thanh; đây là bài ghi nhớ đáp án.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-7-4",
+      "kind": "tf",
+      "group": "tf-7",
+      "label": "7. Social Media & Communication · Câu 4",
+      "prompt": "Good internet",
+      "answer": "False",
+      "status": "notes",
+      "accepted": [
+        "F",
+        "False"
+      ],
+      "source": "chuẩn ta3.docx",
+      "explanation": "Đáp án trong tài liệu: F. Ghi chú gốc: Good internet. Chưa đối chiếu đúng âm thanh; đây là bài ghi nhớ đáp án.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-7-5",
+      "kind": "tf",
+      "group": "tf-7",
+      "label": "7. Social Media & Communication · Câu 5",
+      "prompt": "Speaker 3 writes blog - great way",
+      "answer": "True",
+      "status": "notes",
+      "accepted": [
+        "T",
+        "True"
+      ],
+      "source": "chuẩn ta3.docx",
+      "explanation": "Đáp án trong tài liệu: T. Ghi chú gốc: Speaker 3 writes blog - great way. Chưa đối chiếu đúng âm thanh; đây là bài ghi nhớ đáp án.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-8-1",
+      "kind": "tf",
+      "group": "tf-8",
+      "label": "8. Using the Internet · Câu 1",
+      "prompt": "Reading book as addictive as internet",
+      "answer": "False",
+      "status": "notes",
+      "accepted": [
+        "F",
+        "False"
+      ],
+      "source": "chuẩn ta3.docx",
+      "explanation": "Đáp án trong tài liệu: F. Ghi chú gốc: Reading book as addictive as internet. Chưa đối chiếu đúng âm thanh; đây là bài ghi nhớ đáp án.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-8-2",
+      "kind": "tf",
+      "group": "tf-8",
+      "label": "8. Using the Internet · Câu 2",
+      "prompt": "Men both use internet at work",
+      "answer": "True",
+      "status": "notes",
+      "accepted": [
+        "T",
+        "True"
+      ],
+      "source": "chuẩn ta3.docx",
+      "explanation": "Đáp án trong tài liệu: T. Ghi chú gốc: Men both use internet at work. Chưa đối chiếu đúng âm thanh; đây là bài ghi nhớ đáp án.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-8-3",
+      "kind": "tf",
+      "group": "tf-8",
+      "label": "8. Using the Internet · Câu 3",
+      "prompt": "Shouldn't use internet at work",
+      "answer": "True",
+      "status": "notes",
+      "accepted": [
+        "T",
+        "True"
+      ],
+      "source": "chuẩn ta3.docx",
+      "explanation": "Đáp án trong tài liệu: T. Ghi chú gốc: Shouldn't use internet at work. Chưa đối chiếu đúng âm thanh; đây là bài ghi nhớ đáp án.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-8-4",
+      "kind": "tf",
+      "group": "tf-8",
+      "label": "8. Using the Internet · Câu 4",
+      "prompt": "Men both think waste of time",
+      "answer": "False",
+      "status": "notes",
+      "accepted": [
+        "F",
+        "False"
+      ],
+      "source": "chuẩn ta3.docx",
+      "explanation": "Đáp án trong tài liệu: F. Ghi chú gốc: Men both think waste of time (neither). Chưa đối chiếu đúng âm thanh; đây là bài ghi nhớ đáp án.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-8-5",
+      "kind": "tf",
+      "group": "tf-8",
+      "label": "8. Using the Internet · Câu 5",
+      "prompt": "Some people prefer internet to sport",
+      "answer": "True",
+      "status": "notes",
+      "accepted": [
+        "T",
+        "True"
+      ],
+      "source": "chuẩn ta3.docx",
+      "explanation": "Đáp án trong tài liệu: T. Ghi chú gốc: Some people prefer internet to sport. Chưa đối chiếu đúng âm thanh; đây là bài ghi nhớ đáp án.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-9-1",
+      "kind": "tf",
+      "group": "tf-9",
+      "label": "Unit 2: Rob & Jenny · Câu 1",
+      "prompt": "Rob broke up few months before Jenny",
+      "answer": "True",
+      "status": "notes",
+      "accepted": [
+        "T",
+        "True"
+      ],
+      "source": "chuẩn ta3.docx",
+      "explanation": "Đáp án trong tài liệu: T. Ghi chú gốc: Rob broke up few months before Jenny. Chưa đối chiếu đúng âm thanh; đây là bài ghi nhớ đáp án.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-9-2",
+      "kind": "tf",
+      "group": "tf-9",
+      "label": "Unit 2: Rob & Jenny · Câu 2",
+      "prompt": "Jenny hasn't had time for relationship",
+      "answer": "True",
+      "status": "notes",
+      "accepted": [
+        "T",
+        "True"
+      ],
+      "source": "chuẩn ta3.docx",
+      "explanation": "Đáp án trong tài liệu: T. Ghi chú gốc: Jenny hasn't had time for relationship. Chưa đối chiếu đúng âm thanh; đây là bài ghi nhớ đáp án.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-9-3",
+      "kind": "tf",
+      "group": "tf-9",
+      "label": "Unit 2: Rob & Jenny · Câu 3",
+      "prompt": "Jenny knew Rob wasn't well in morning",
+      "answer": "False",
+      "status": "notes",
+      "accepted": [
+        "F",
+        "False"
+      ],
+      "source": "chuẩn ta3.docx",
+      "explanation": "Đáp án trong tài liệu: F. Ghi chú gốc: Jenny knew Rob wasn't well in morning. Chưa đối chiếu đúng âm thanh; đây là bài ghi nhớ đáp án.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-9-4",
+      "kind": "tf",
+      "group": "tf-9",
+      "label": "Unit 2: Rob & Jenny · Câu 4",
+      "prompt": "Rob wants go back hotel",
+      "answer": "False",
+      "status": "notes",
+      "accepted": [
+        "F",
+        "False"
+      ],
+      "source": "chuẩn ta3.docx",
+      "explanation": "Đáp án trong tài liệu: F. Ghi chú gốc: Rob wants go back hotel (tired). Chưa đối chiếu đúng âm thanh; đây là bài ghi nhớ đáp án.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-9-5",
+      "kind": "tf",
+      "group": "tf-9",
+      "label": "Unit 2: Rob & Jenny · Câu 5",
+      "prompt": "Jenny doesn't call a taxi",
+      "answer": "True",
+      "status": "notes",
+      "accepted": [
+        "T",
+        "True"
+      ],
+      "source": "chuẩn ta3.docx",
+      "explanation": "Đáp án trong tài liệu: T. Ghi chú gốc: Jenny doesn't call a taxi. Chưa đối chiếu đúng âm thanh; đây là bài ghi nhớ đáp án.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-10-1",
+      "kind": "tf",
+      "group": "tf-10",
+      "label": "Unit 3: Everyday Situations · Câu 1",
+      "prompt": "Waiter understood Max",
+      "answer": "True",
+      "status": "notes",
+      "accepted": [
+        "T",
+        "True"
+      ],
+      "source": "chuẩn ta3.docx",
+      "explanation": "Đáp án trong tài liệu: T. Ghi chú gốc: Waiter understood Max. Chưa đối chiếu đúng âm thanh; đây là bài ghi nhớ đáp án.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-10-2",
+      "kind": "tf",
+      "group": "tf-10",
+      "label": "Unit 3: Everyday Situations · Câu 2",
+      "prompt": "Bill is 6.50",
+      "answer": "False",
+      "status": "notes",
+      "accepted": [
+        "F",
+        "False"
+      ],
+      "source": "chuẩn ta3.docx",
+      "explanation": "Đáp án trong tài liệu: F. Ghi chú gốc: Bill is 6.50. Chưa đối chiếu đúng âm thanh; đây là bài ghi nhớ đáp án.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-10-3",
+      "kind": "tf",
+      "group": "tf-10",
+      "label": "Unit 3: Everyday Situations · Câu 3",
+      "prompt": "Chemist: second street on right",
+      "answer": "True",
+      "status": "notes",
+      "accepted": [
+        "T",
+        "True"
+      ],
+      "source": "chuẩn ta3.docx",
+      "explanation": "Đáp án trong tài liệu: T. Ghi chú gốc: Chemist: second street on right. Chưa đối chiếu đúng âm thanh; đây là bài ghi nhớ đáp án.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-10-4",
+      "kind": "tf",
+      "group": "tf-10",
+      "label": "Unit 3: Everyday Situations · Câu 4",
+      "prompt": "Max made grammar mistake",
+      "answer": "True",
+      "status": "notes",
+      "accepted": [
+        "T",
+        "True"
+      ],
+      "source": "chuẩn ta3.docx",
+      "explanation": "Đáp án trong tài liệu: T. Ghi chú gốc: Max made grammar mistake (voicemail). Chưa đối chiếu đúng âm thanh; đây là bài ghi nhớ đáp án.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-10-5",
+      "kind": "tf",
+      "group": "tf-10",
+      "label": "Unit 3: Everyday Situations · Câu 5",
+      "prompt": "Max's final mark was six",
+      "answer": "False",
+      "status": "notes",
+      "accepted": [
+        "F",
+        "False"
+      ],
+      "source": "chuẩn ta3.docx",
+      "explanation": "Đáp án trong tài liệu: F. Ghi chú gốc: Max's final mark was six. Chưa đối chiếu đúng âm thanh; đây là bài ghi nhớ đáp án.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-11-1",
+      "kind": "tf",
+      "group": "tf-11",
+      "label": "Unit 4 (1): Rob, Jenny & Barbara · Câu 1",
+      "prompt": "Rob going home today",
+      "answer": "False",
+      "status": "notes",
+      "accepted": [
+        "F",
+        "False"
+      ],
+      "source": "chuẩn ta3.docx",
+      "explanation": "Đáp án trong tài liệu: F. Ghi chú gốc: Rob going home today. Chưa đối chiếu đúng âm thanh; đây là bài ghi nhớ đáp án.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-11-2",
+      "kind": "tf",
+      "group": "tf-11",
+      "label": "Unit 4 (1): Rob, Jenny & Barbara · Câu 2",
+      "prompt": "Jenny suggests going to London",
+      "answer": "True",
+      "status": "notes",
+      "accepted": [
+        "T",
+        "True"
+      ],
+      "source": "chuẩn ta3.docx",
+      "explanation": "Đáp án trong tài liệu: T. Ghi chú gốc: Jenny suggests going to London. Chưa đối chiếu đúng âm thanh; đây là bài ghi nhớ đáp án.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-11-3",
+      "kind": "tf",
+      "group": "tf-11",
+      "label": "Unit 4 (1): Rob, Jenny & Barbara · Câu 3",
+      "prompt": "Rob thinks it's a good idea",
+      "answer": "False",
+      "status": "notes",
+      "accepted": [
+        "F",
+        "False"
+      ],
+      "source": "chuẩn ta3.docx",
+      "explanation": "Đáp án trong tài liệu: F. Ghi chú gốc: Rob thinks it's a good idea. Chưa đối chiếu đúng âm thanh; đây là bài ghi nhớ đáp án.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-11-4",
+      "kind": "tf",
+      "group": "tf-11",
+      "label": "Unit 4 (1): Rob, Jenny & Barbara · Câu 4",
+      "prompt": "Going to restaurant tonight",
+      "answer": "True",
+      "status": "notes",
+      "accepted": [
+        "T",
+        "True"
+      ],
+      "source": "chuẩn ta3.docx",
+      "explanation": "Đáp án trong tài liệu: T. Ghi chú gốc: Going to restaurant tonight. Chưa đối chiếu đúng âm thanh; đây là bài ghi nhớ đáp án.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-11-5",
+      "kind": "tf",
+      "group": "tf-11",
+      "label": "Unit 4 (1): Rob, Jenny & Barbara · Câu 5",
+      "prompt": "Barbara wants to talk to Jenny",
+      "answer": "False",
+      "status": "notes",
+      "accepted": [
+        "F",
+        "False"
+      ],
+      "source": "chuẩn ta3.docx",
+      "explanation": "Đáp án trong tài liệu: F. Ghi chú gốc: Barbara wants to talk to Jenny. Chưa đối chiếu đúng âm thanh; đây là bài ghi nhớ đáp án.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-12-1",
+      "kind": "tf",
+      "group": "tf-12",
+      "label": "Unit 4 (2): Inventions · Câu 1",
+      "prompt": "Dishwasher invented in 1886",
+      "answer": "True",
+      "status": "notes",
+      "accepted": [
+        "T",
+        "True"
+      ],
+      "source": "chuẩn ta3.docx",
+      "explanation": "Đáp án trong tài liệu: T. Ghi chú gốc: Dishwasher invented in 1886. Chưa đối chiếu đúng âm thanh; đây là bài ghi nhớ đáp án.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-12-2",
+      "kind": "tf",
+      "group": "tf-12",
+      "label": "Unit 4 (2): Inventions · Câu 2",
+      "prompt": "Windscreen wipers invented 1913",
+      "answer": "False",
+      "status": "notes",
+      "accepted": [
+        "F",
+        "False"
+      ],
+      "source": "chuẩn ta3.docx",
+      "explanation": "Đáp án trong tài liệu: F. Ghi chú gốc: Windscreen wipers invented 1913. Chưa đối chiếu đúng âm thanh; đây là bài ghi nhớ đáp án.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-12-3",
+      "kind": "tf",
+      "group": "tf-12",
+      "label": "Unit 4 (2): Inventions · Câu 3",
+      "prompt": "Disposable nappies invented 1915",
+      "answer": "False",
+      "status": "notes",
+      "accepted": [
+        "F",
+        "False"
+      ],
+      "source": "chuẩn ta3.docx",
+      "explanation": "Đáp án trong tài liệu: F. Ghi chú gốc: Disposable nappies invented 1915. Chưa đối chiếu đúng âm thanh; đây là bài ghi nhớ đáp án.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-12-4",
+      "kind": "tf",
+      "group": "tf-12",
+      "label": "Unit 4 (2): Inventions · Câu 4",
+      "prompt": "Tipp-Ex invented 1936",
+      "answer": "False",
+      "status": "notes",
+      "accepted": [
+        "F",
+        "False"
+      ],
+      "source": "chuẩn ta3.docx",
+      "explanation": "Đáp án trong tài liệu: F. Ghi chú gốc: Tipp-Ex invented 1936. Chưa đối chiếu đúng âm thanh; đây là bài ghi nhớ đáp án.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-12-5",
+      "kind": "tf",
+      "group": "tf-12",
+      "label": "Unit 4 (2): Inventions · Câu 5",
+      "prompt": "Bullet-proof vest invented 1966",
+      "answer": "True",
+      "status": "notes",
+      "accepted": [
+        "T",
+        "True"
+      ],
+      "source": "chuẩn ta3.docx",
+      "explanation": "Đáp án trong tài liệu: T. Ghi chú gốc: Bullet-proof vest invented 1966. Chưa đối chiếu đúng âm thanh; đây là bài ghi nhớ đáp án.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-13-1",
+      "kind": "tf",
+      "group": "tf-13",
+      "label": "Unit 5: Gemma's Singing Course · Câu 1",
+      "prompt": "Learning to sing -> dress correctly",
+      "answer": "False",
+      "status": "notes",
+      "accepted": [
+        "F",
+        "False"
+      ],
+      "source": "chuẩn ta3.docx",
+      "explanation": "Đáp án trong tài liệu: F. Ghi chú gốc: Learning to sing -> dress correctly. Chưa đối chiếu đúng âm thanh; đây là bài ghi nhớ đáp án.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-13-2",
+      "kind": "tf",
+      "group": "tf-13",
+      "label": "Unit 5: Gemma's Singing Course · Câu 2",
+      "prompt": "Singing well is 55% listening",
+      "answer": "False",
+      "status": "notes",
+      "accepted": [
+        "F",
+        "False"
+      ],
+      "source": "chuẩn ta3.docx",
+      "explanation": "Đáp án trong tài liệu: F. Ghi chú gốc: Singing well is 55% listening. Chưa đối chiếu đúng âm thanh; đây là bài ghi nhớ đáp án.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-13-3",
+      "kind": "tf",
+      "group": "tf-13",
+      "label": "Unit 5: Gemma's Singing Course · Câu 3",
+      "prompt": "Gemma's course lasted one day",
+      "answer": "True",
+      "status": "notes",
+      "accepted": [
+        "T",
+        "True"
+      ],
+      "source": "chuẩn ta3.docx",
+      "explanation": "Đáp án trong tài liệu: T. Ghi chú gốc: Gemma's course lasted one day. Chưa đối chiếu đúng âm thanh; đây là bài ghi nhớ đáp án.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-13-4",
+      "kind": "tf",
+      "group": "tf-13",
+      "label": "Unit 5: Gemma's Singing Course · Câu 4",
+      "prompt": "Gemma has always liked singing",
+      "answer": "True",
+      "status": "notes",
+      "accepted": [
+        "T",
+        "True"
+      ],
+      "source": "chuẩn ta3.docx",
+      "explanation": "Đáp án trong tài liệu: T. Ghi chú gốc: Gemma has always liked singing. Chưa đối chiếu đúng âm thanh; đây là bài ghi nhớ đáp án.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-13-5",
+      "kind": "tf",
+      "group": "tf-13",
+      "label": "Unit 5: Gemma's Singing Course · Câu 5",
+      "prompt": "At first learnt to breathe & sing",
+      "answer": "False",
+      "status": "notes",
+      "accepted": [
+        "F",
+        "False"
+      ],
+      "source": "chuẩn ta3.docx",
+      "explanation": "Đáp án trong tài liệu: F. Ghi chú gốc: At first learnt to breathe & sing. Chưa đối chiếu đúng âm thanh; đây là bài ghi nhớ đáp án.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-14-1",
+      "kind": "tf",
+      "group": "tf-14",
+      "label": "Unit 6: Nigel & Suzy · Câu 1",
+      "prompt": "Nigel isn't on time",
+      "answer": "True",
+      "status": "notes",
+      "accepted": [
+        "T",
+        "True"
+      ],
+      "source": "chuẩn ta3.docx",
+      "explanation": "Đáp án trong tài liệu: T. Ghi chú gốc: Nigel isn't on time. Chưa đối chiếu đúng âm thanh; đây là bài ghi nhớ đáp án.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-14-2",
+      "kind": "tf",
+      "group": "tf-14",
+      "label": "Unit 6: Nigel & Suzy · Câu 2",
+      "prompt": "Nigel thinks eating animals healthy",
+      "answer": "False",
+      "status": "notes",
+      "accepted": [
+        "F",
+        "False"
+      ],
+      "source": "chuẩn ta3.docx",
+      "explanation": "Đáp án trong tài liệu: F. Ghi chú gốc: Nigel thinks eating animals healthy. Chưa đối chiếu đúng âm thanh; đây là bài ghi nhớ đáp án.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-14-3",
+      "kind": "tf",
+      "group": "tf-14",
+      "label": "Unit 6: Nigel & Suzy · Câu 3",
+      "prompt": "Offered to do washing up after meal",
+      "answer": "False",
+      "status": "notes",
+      "accepted": [
+        "F",
+        "False"
+      ],
+      "source": "chuẩn ta3.docx",
+      "explanation": "Đáp án trong tài liệu: F. Ghi chú gốc: Offered to do washing up after meal. Chưa đối chiếu đúng âm thanh; đây là bài ghi nhớ đáp án.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-14-4",
+      "kind": "tf",
+      "group": "tf-14",
+      "label": "Unit 6: Nigel & Suzy · Câu 4",
+      "prompt": "Suzy's father doesn't like football",
+      "answer": "True",
+      "status": "notes",
+      "accepted": [
+        "T",
+        "True"
+      ],
+      "source": "chuẩn ta3.docx",
+      "explanation": "Đáp án trong tài liệu: T. Ghi chú gốc: Suzy's father doesn't like football. Chưa đối chiếu đúng âm thanh; đây là bài ghi nhớ đáp án.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-14-5",
+      "kind": "tf",
+      "group": "tf-14",
+      "label": "Unit 6: Nigel & Suzy · Câu 5",
+      "prompt": "Went to Disneyland when 3 years old",
+      "answer": "True",
+      "status": "notes",
+      "accepted": [
+        "T",
+        "True"
+      ],
+      "source": "chuẩn ta3.docx",
+      "explanation": "Đáp án trong tài liệu: T. Ghi chú gốc: Went to Disneyland when 3 years old. Chưa đối chiếu đúng âm thanh; đây là bài ghi nhớ đáp án.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-15-1",
+      "kind": "tf",
+      "group": "tf-15",
+      "label": "Unit 7: Travel Experiences · Câu 1",
+      "prompt": "Wait at airport for 9 hours",
+      "answer": "False",
+      "status": "notes",
+      "accepted": [
+        "F",
+        "False"
+      ],
+      "source": "chuẩn ta3.docx",
+      "explanation": "Đáp án trong tài liệu: F. Ghi chú gốc: Wait at airport for 9 hours. Chưa đối chiếu đúng âm thanh; đây là bài ghi nhớ đáp án.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-15-2",
+      "kind": "tf",
+      "group": "tf-15",
+      "label": "Unit 7: Travel Experiences · Câu 2",
+      "prompt": "Weather in Bali was sunny",
+      "answer": "True",
+      "status": "notes",
+      "accepted": [
+        "T",
+        "True"
+      ],
+      "source": "chuẩn ta3.docx",
+      "explanation": "Đáp án trong tài liệu: T. Ghi chú gốc: Weather in Bali was sunny. Chưa đối chiếu đúng âm thanh; đây là bài ghi nhớ đáp án.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-15-3",
+      "kind": "tf",
+      "group": "tf-15",
+      "label": "Unit 7: Travel Experiences · Câu 3",
+      "prompt": "Arrived Perth: terrible forest fire",
+      "answer": "True",
+      "status": "notes",
+      "accepted": [
+        "T",
+        "True"
+      ],
+      "source": "chuẩn ta3.docx",
+      "explanation": "Đáp án trong tài liệu: T. Ghi chú gốc: Arrived Perth: terrible forest fire. Chưa đối chiếu đúng âm thanh; đây là bài ghi nhớ đáp án.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-15-4",
+      "kind": "tf",
+      "group": "tf-15",
+      "label": "Unit 7: Travel Experiences · Câu 4",
+      "prompt": "Japanese earthquake: in shopping centre",
+      "answer": "False",
+      "status": "notes",
+      "accepted": [
+        "F",
+        "False"
+      ],
+      "source": "chuẩn ta3.docx",
+      "explanation": "Đáp án trong tài liệu: F. Ghi chú gốc: Japanese earthquake: in shopping centre. Chưa đối chiếu đúng âm thanh; đây là bài ghi nhớ đáp án.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-15-5",
+      "kind": "tf",
+      "group": "tf-15",
+      "label": "Unit 7: Travel Experiences · Câu 5",
+      "prompt": "Went to China for last part of holiday",
+      "answer": "True",
+      "status": "notes",
+      "accepted": [
+        "T",
+        "True"
+      ],
+      "source": "chuẩn ta3.docx",
+      "explanation": "Đáp án trong tài liệu: T. Ghi chú gốc: Went to China for last part of holiday. Chưa đối chiếu đúng âm thanh; đây là bài ghi nhớ đáp án.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-16-1",
+      "kind": "tf",
+      "group": "tf-16",
+      "label": "Unit 8: Kelly's Story · Câu 1",
+      "prompt": "Put name on FB because nosey",
+      "answer": "False",
+      "status": "notes",
+      "accepted": [
+        "F",
+        "False"
+      ],
+      "source": "chuẩn ta3.docx",
+      "explanation": "Đáp án trong tài liệu: F. Ghi chú gốc: Put name on FB because nosey. Chưa đối chiếu đúng âm thanh; đây là bài ghi nhớ đáp án.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-16-2",
+      "kind": "tf",
+      "group": "tf-16",
+      "label": "Unit 8: Kelly's Story · Câu 2",
+      "prompt": "Man had exact same name & surname",
+      "answer": "True",
+      "status": "notes",
+      "accepted": [
+        "T",
+        "True"
+      ],
+      "source": "chuẩn ta3.docx",
+      "explanation": "Đáp án trong tài liệu: T. Ghi chú gốc: Man had exact same name & surname. Chưa đối chiếu đúng âm thanh; đây là bài ghi nhớ đáp án.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-16-3",
+      "kind": "tf",
+      "group": "tf-16",
+      "label": "Unit 8: Kelly's Story · Câu 3",
+      "prompt": "Nothing in common except name",
+      "answer": "False",
+      "status": "notes",
+      "accepted": [
+        "F",
+        "False"
+      ],
+      "source": "chuẩn ta3.docx",
+      "explanation": "Đáp án trong tài liệu: F. Ghi chú gốc: Nothing in common except name. Chưa đối chiếu đúng âm thanh; đây là bài ghi nhớ đáp án.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-16-4",
+      "kind": "tf",
+      "group": "tf-16",
+      "label": "Unit 8: Kelly's Story · Câu 4",
+      "prompt": "Boyfriend asked to marry in October",
+      "answer": "True",
+      "status": "notes",
+      "accepted": [
+        "T",
+        "True"
+      ],
+      "source": "chuẩn ta3.docx",
+      "explanation": "Đáp án trong tài liệu: T. Ghi chú gốc: Boyfriend asked to marry in October. Chưa đối chiếu đúng âm thanh; đây là bài ghi nhớ đáp án.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-16-5",
+      "kind": "tf",
+      "group": "tf-16",
+      "label": "Unit 8: Kelly's Story · Câu 5",
+      "prompt": "Problem when booked travel tickets",
+      "answer": "True",
+      "status": "notes",
+      "accepted": [
+        "T",
+        "True"
+      ],
+      "source": "chuẩn ta3.docx",
+      "explanation": "Đáp án trong tài liệu: T. Ghi chú gốc: Problem when booked travel tickets. Chưa đối chiếu đúng âm thanh; đây là bài ghi nhớ đáp án.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-17-1",
+      "kind": "tf",
+      "group": "tf-17",
+      "label": "Unit 9: Enrique Iglesias · Câu 1",
+      "prompt": "Born in Madrid in 1979",
+      "answer": "False",
+      "status": "notes",
+      "accepted": [
+        "F",
+        "False"
+      ],
+      "source": "chuẩn ta3.docx",
+      "explanation": "Đáp án trong tài liệu: F. Ghi chú gốc: Born in Madrid in 1979. Chưa đối chiếu đúng âm thanh; đây là bài ghi nhớ đáp án.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-17-2",
+      "kind": "tf",
+      "group": "tf-17",
+      "label": "Unit 9: Enrique Iglesias · Câu 2",
+      "prompt": "First album 'Enrique Iglesias' 1995",
+      "answer": "True",
+      "status": "notes",
+      "accepted": [
+        "T",
+        "True"
+      ],
+      "source": "chuẩn ta3.docx",
+      "explanation": "Đáp án trong tài liệu: T. Ghi chú gốc: First album 'Enrique Iglesias' 1995. Chưa đối chiếu đúng âm thanh; đây là bài ghi nhớ đáp án.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-17-3",
+      "kind": "tf",
+      "group": "tf-17",
+      "label": "Unit 9: Enrique Iglesias · Câu 3",
+      "prompt": "3rd album 'Escape' 2001 biggest success",
+      "answer": "False",
+      "status": "notes",
+      "accepted": [
+        "F",
+        "False"
+      ],
+      "source": "chuẩn ta3.docx",
+      "explanation": "Đáp án trong tài liệu: F. Ghi chú gốc: 3rd album 'Escape' 2001 biggest success. Chưa đối chiếu đúng âm thanh; đây là bài ghi nhớ đáp án.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-17-4",
+      "kind": "tf",
+      "group": "tf-17",
+      "label": "Unit 9: Enrique Iglesias · Câu 4",
+      "prompt": "Anna Kournikova is football player",
+      "answer": "False",
+      "status": "notes",
+      "accepted": [
+        "F",
+        "False"
+      ],
+      "source": "chuẩn ta3.docx",
+      "explanation": "Đáp án trong tài liệu: F. Ghi chú gốc: Anna Kournikova is football player. Chưa đối chiếu đúng âm thanh; đây là bài ghi nhớ đáp án.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-17-5",
+      "kind": "tf",
+      "group": "tf-17",
+      "label": "Unit 9: Enrique Iglesias · Câu 5",
+      "prompt": "Has sold 100 million albums",
+      "answer": "True",
+      "status": "notes",
+      "accepted": [
+        "T",
+        "True"
+      ],
+      "source": "chuẩn ta3.docx",
+      "explanation": "Đáp án trong tài liệu: T. Ghi chú gốc: Has sold 100 million albums. Chưa đối chiếu đúng âm thanh; đây là bài ghi nhớ đáp án.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-18-1",
+      "kind": "tf",
+      "group": "tf-18",
+      "label": "Unit 10: Personal Opinions · Câu 1",
+      "prompt": "Stacey: happiness = lot of money & family",
+      "answer": "False",
+      "status": "notes",
+      "accepted": [
+        "F",
+        "False"
+      ],
+      "source": "chuẩn ta3.docx",
+      "explanation": "Đáp án trong tài liệu: F. Ghi chú gốc: Stacey: happiness = lot of money & family. Chưa đối chiếu đúng âm thanh; đây là bài ghi nhớ đáp án.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-18-2",
+      "kind": "tf",
+      "group": "tf-18",
+      "label": "Unit 10: Personal Opinions · Câu 2",
+      "prompt": "Heba speaks Arabic & French well",
+      "answer": "False",
+      "status": "notes",
+      "accepted": [
+        "F",
+        "False"
+      ],
+      "source": "chuẩn ta3.docx",
+      "explanation": "Đáp án trong tài liệu: F. Ghi chú gốc: Heba speaks Arabic & French well. Chưa đối chiếu đúng âm thanh; đây là bài ghi nhớ đáp án.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-18-3",
+      "kind": "tf",
+      "group": "tf-18",
+      "label": "Unit 10: Personal Opinions · Câu 3",
+      "prompt": "Ruth relationship problems -> talks friends",
+      "answer": "True",
+      "status": "notes",
+      "accepted": [
+        "T",
+        "True"
+      ],
+      "source": "chuẩn ta3.docx",
+      "explanation": "Đáp án trong tài liệu: T. Ghi chú gốc: Ruth relationship problems -> talks friends. Chưa đối chiếu đúng âm thanh; đây là bài ghi nhớ đáp án.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-18-4",
+      "kind": "tf",
+      "group": "tf-18",
+      "label": "Unit 10: Personal Opinions · Câu 4",
+      "prompt": "Ben: hard sleeping -> physical work",
+      "answer": "False",
+      "status": "notes",
+      "accepted": [
+        "F",
+        "False"
+      ],
+      "source": "chuẩn ta3.docx",
+      "explanation": "Đáp án trong tài liệu: F. Ghi chú gốc: Ben: hard sleeping -> physical work. Chưa đối chiếu đúng âm thanh; đây là bài ghi nhớ đáp án.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-18-5",
+      "kind": "tf",
+      "group": "tf-18",
+      "label": "Unit 10: Personal Opinions · Câu 5",
+      "prompt": "Nick: Americans bad at languages",
+      "answer": "True",
+      "status": "notes",
+      "accepted": [
+        "T",
+        "True"
+      ],
+      "source": "chuẩn ta3.docx",
+      "explanation": "Đáp án trong tài liệu: T. Ghi chú gốc: Nick: Americans bad at languages (don't want). Chưa đối chiếu đúng âm thanh; đây là bài ghi nhớ đáp án.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-19-1",
+      "kind": "tf",
+      "group": "tf-19",
+      "label": "Unit 11: Hobbies & Work · Câu 1",
+      "prompt": "David doesn't like being in caves",
+      "answer": "True",
+      "status": "notes",
+      "accepted": [
+        "T",
+        "True"
+      ],
+      "source": "chuẩn ta3.docx",
+      "explanation": "Đáp án trong tài liệu: T. Ghi chú gốc: David doesn't like being in caves. Chưa đối chiếu đúng âm thanh; đây là bài ghi nhớ đáp án.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-19-2",
+      "kind": "tf",
+      "group": "tf-19",
+      "label": "Unit 11: Hobbies & Work · Câu 2",
+      "prompt": "Joanna: leopards favourite animals",
+      "answer": "False",
+      "status": "notes",
+      "accepted": [
+        "F",
+        "False"
+      ],
+      "source": "chuẩn ta3.docx",
+      "explanation": "Đáp án trong tài liệu: F. Ghi chú gốc: Joanna: leopards favourite animals. Chưa đối chiếu đúng âm thanh; đây là bài ghi nhớ đáp án.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-19-3",
+      "kind": "tf",
+      "group": "tf-19",
+      "label": "Unit 11: Hobbies & Work · Câu 3",
+      "prompt": "Polly at school: liked most subjects",
+      "answer": "True",
+      "status": "notes",
+      "accepted": [
+        "T",
+        "True"
+      ],
+      "source": "chuẩn ta3.docx",
+      "explanation": "Đáp án trong tài liệu: T. Ghi chú gốc: Polly at school: liked most subjects. Chưa đối chiếu đúng âm thanh; đây là bài ghi nhớ đáp án.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-19-4",
+      "kind": "tf",
+      "group": "tf-19",
+      "label": "Unit 11: Hobbies & Work · Câu 4",
+      "prompt": "Sarah Jane teacher for 10 years",
+      "answer": "False",
+      "status": "notes",
+      "accepted": [
+        "F",
+        "False"
+      ],
+      "source": "chuẩn ta3.docx",
+      "explanation": "Đáp án trong tài liệu: F. Ghi chú gốc: Sarah Jane teacher for 10 years. Chưa đối chiếu đúng âm thanh; đây là bài ghi nhớ đáp án.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-19-5",
+      "kind": "tf",
+      "group": "tf-19",
+      "label": "Unit 11: Hobbies & Work · Câu 5",
+      "prompt": "Justin loves Empire State Building",
+      "answer": "True",
+      "status": "notes",
+      "accepted": [
+        "T",
+        "True"
+      ],
+      "source": "chuẩn ta3.docx",
+      "explanation": "Đáp án trong tài liệu: T. Ghi chú gốc: Justin loves Empire State Building. Chưa đối chiếu đúng âm thanh; đây là bài ghi nhớ đáp án.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-20-1",
+      "kind": "tf",
+      "group": "tf-20",
+      "label": "Unit 12: School Memories (1-5) · Câu 1",
+      "prompt": "Speaker 1 hated doing sport at school",
+      "answer": "True",
+      "status": "notes",
+      "accepted": [
+        "T",
+        "True"
+      ],
+      "source": "chuẩn ta3.docx",
+      "explanation": "Đáp án trong tài liệu: T. Ghi chú gốc: Speaker 1 hated doing sport at school. Chưa đối chiếu đúng âm thanh; đây là bài ghi nhớ đáp án.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-20-2",
+      "kind": "tf",
+      "group": "tf-20",
+      "label": "Unit 12: School Memories (1-5) · Câu 2",
+      "prompt": "Speaker 2 liked 1 school, not another",
+      "answer": "True",
+      "status": "notes",
+      "accepted": [
+        "T",
+        "True"
+      ],
+      "source": "chuẩn ta3.docx",
+      "explanation": "Đáp án trong tài liệu: T. Ghi chú gốc: Speaker 2 liked 1 school, not another. Chưa đối chiếu đúng âm thanh; đây là bài ghi nhớ đáp án.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-20-3",
+      "kind": "tf",
+      "group": "tf-20",
+      "label": "Unit 12: School Memories (1-5) · Câu 3",
+      "prompt": "Speaker 3 didn't use to read a lot",
+      "answer": "False",
+      "status": "notes",
+      "accepted": [
+        "F",
+        "False"
+      ],
+      "source": "chuẩn ta3.docx",
+      "explanation": "Đáp án trong tài liệu: F. Ghi chú gốc: Speaker 3 didn't use to read a lot. Chưa đối chiếu đúng âm thanh; đây là bài ghi nhớ đáp án.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-20-4",
+      "kind": "tf",
+      "group": "tf-20",
+      "label": "Unit 12: School Memories (1-5) · Câu 4",
+      "prompt": "Speaker 4 liked same-sex school",
+      "answer": "False",
+      "status": "notes",
+      "accepted": [
+        "F",
+        "False"
+      ],
+      "source": "chuẩn ta3.docx",
+      "explanation": "Đáp án trong tài liệu: F. Ghi chú gốc: Speaker 4 liked same-sex school. Chưa đối chiếu đúng âm thanh; đây là bài ghi nhớ đáp án.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "tf-20-5",
+      "kind": "tf",
+      "group": "tf-20",
+      "label": "Unit 12: School Memories (1-5) · Câu 5",
+      "prompt": "Speaker 5 had good physics teacher",
+      "answer": "True",
+      "status": "notes",
+      "accepted": [
+        "T",
+        "True"
+      ],
+      "source": "chuẩn ta3.docx",
+      "explanation": "Đáp án trong tài liệu: T. Ghi chú gốc: Speaker 5 had good physics teacher. Chưa đối chiếu đúng âm thanh; đây là bài ghi nhớ đáp án.",
+      "grammarTitle": "Nhận biết mệnh đề",
+      "grammarNote": "Chú ý not, never, số lượng, địa điểm và thời gian. Chỉ một chi tiết khác cũng có thể làm cả mệnh đề sai."
+    },
+    {
+      "id": "grammar-1-1",
+      "kind": "grammar",
+      "group": "grammar-1",
+      "label": "Unit 1 · Câu 1",
+      "prompt": "Where ___ you live?",
+      "answer": "do",
+      "status": "grammar",
+      "accepted": [
+        "do"
+      ],
+      "options": [
+        "do",
+        "are",
+        "is",
+        "does"
+      ],
+      "explanation": "Câu hỏi hiện tại đơn với you: do + you + động từ nguyên mẫu.",
+      "grammarTitle": "Life",
+      "grammarNote": "Wh- + do/does/did + S + V?; với be: Wh- + be + S?"
+    },
+    {
+      "id": "grammar-1-2",
+      "kind": "grammar",
+      "group": "grammar-1",
+      "label": "Unit 1 · Câu 2",
+      "prompt": "___ she a student?",
+      "answer": "Is",
+      "status": "grammar",
+      "accepted": [
+        "Is"
+      ],
+      "options": [
+        "Does",
+        "Is",
+        "Do",
+        "Did"
+      ],
+      "explanation": "Với be, đưa is lên trước she; không thêm do/does.",
+      "grammarTitle": "Life",
+      "grammarNote": "Wh- + do/does/did + S + V?; với be: Wh- + be + S?"
+    },
+    {
+      "id": "grammar-1-3",
+      "kind": "grammar",
+      "group": "grammar-1",
+      "label": "Unit 1 · Câu 3",
+      "prompt": "Yesterday, we ___ to the beach.",
+      "answer": "went",
+      "status": "grammar",
+      "accepted": [
+        "went"
+      ],
+      "options": [
+        "go",
+        "gone",
+        "went",
+        "going"
+      ],
+      "explanation": "Yesterday chỉ quá khứ đã kết thúc; go có V2 là went.",
+      "grammarTitle": "Life",
+      "grammarNote": "S + V2/ed; S + didn’t + V; Did + S + V?; be: was/were."
+    },
+    {
+      "id": "grammar-1-4",
+      "kind": "grammar",
+      "group": "grammar-1",
+      "label": "Unit 1 · Câu 4",
+      "prompt": "Did he ___ you yesterday?",
+      "answer": "call",
+      "status": "grammar",
+      "accepted": [
+        "call"
+      ],
+      "options": [
+        "called",
+        "calling",
+        "calls",
+        "call"
+      ],
+      "explanation": "Sau did dùng động từ nguyên mẫu: call.",
+      "grammarTitle": "Life",
+      "grammarNote": "S + V2/ed; S + didn’t + V; Did + S + V?; be: was/were."
+    },
+    {
+      "id": "grammar-2-1",
+      "kind": "grammar",
+      "group": "grammar-2",
+      "label": "Unit 2 · Câu 1",
+      "prompt": "She usually ___ up at seven.",
+      "answer": "gets",
+      "status": "grammar",
+      "accepted": [
+        "gets"
+      ],
+      "options": [
+        "gets",
+        "get",
+        "getting",
+        "is get"
+      ],
+      "explanation": "Thói quen với she: động từ thêm -s, gets.",
+      "grammarTitle": "Work",
+      "grammarNote": "Đơn: S + V(s/es), don’t/doesn’t + V. Tiếp diễn: S + am/is/are + V-ing."
+    },
+    {
+      "id": "grammar-2-2",
+      "kind": "grammar",
+      "group": "grammar-2",
+      "label": "Unit 2 · Câu 2",
+      "prompt": "Look! It ___ outside.",
+      "answer": "is raining",
+      "status": "grammar",
+      "accepted": [
+        "is raining"
+      ],
+      "options": [
+        "rain",
+        "is raining",
+        "rains every day",
+        "was rain"
+      ],
+      "explanation": "Look! báo việc đang xảy ra: is + V-ing.",
+      "grammarTitle": "Work",
+      "grammarNote": "Đơn: S + V(s/es), don’t/doesn’t + V. Tiếp diễn: S + am/is/are + V-ing."
+    },
+    {
+      "id": "grammar-2-3",
+      "kind": "grammar",
+      "group": "grammar-2",
+      "label": "Unit 2 · Câu 3",
+      "prompt": "Chọn câu đúng vị trí của never.",
+      "answer": "She is never late.",
+      "status": "grammar",
+      "accepted": [
+        "She is never late."
+      ],
+      "options": [
+        "She never is late.",
+        "She is late never.",
+        "She is never late.",
+        "She doesn’t never late."
+      ],
+      "explanation": "Trạng từ tần suất đứng sau be: is never.",
+      "grammarTitle": "Work",
+      "grammarNote": "S + usually/often/never + V; S + be + usually/often/never; once/twice a week."
+    },
+    {
+      "id": "grammar-2-4",
+      "kind": "grammar",
+      "group": "grammar-2",
+      "label": "Unit 2 · Câu 4",
+      "prompt": "I enjoy ___ English.",
+      "answer": "learning",
+      "status": "grammar",
+      "accepted": [
+        "learning"
+      ],
+      "options": [
+        "to learning",
+        "learn",
+        "to learn",
+        "learning"
+      ],
+      "explanation": "Enjoy + V-ing: enjoy learning.",
+      "grammarTitle": "Work",
+      "grammarNote": "enjoy / don’t mind / can’t stand + V-ing: I enjoy learning English. = Tôi thích học tiếng Anh."
+    },
+    {
+      "id": "grammar-3-1",
+      "kind": "grammar",
+      "group": "grammar-3",
+      "label": "Unit 3 · Câu 1",
+      "prompt": "I ___ going to study tonight.",
+      "answer": "am",
+      "status": "grammar",
+      "accepted": [
+        "am"
+      ],
+      "options": [
+        "am",
+        "do",
+        "have",
+        "will"
+      ],
+      "explanation": "Be going to phải có be: I am going to + V.",
+      "grammarTitle": "Time out",
+      "grammarNote": "S + am/is/are going to + V; S + am/is/are + V-ing + thời gian tương lai."
+    },
+    {
+      "id": "grammar-3-2",
+      "kind": "grammar",
+      "group": "grammar-3",
+      "label": "Unit 3 · Câu 2",
+      "prompt": "Tôi đã hẹn Lan lúc 6 giờ ngày mai. Chọn cách diễn đạt đúng.",
+      "answer": "I’m meeting Lan at six tomorrow.",
+      "status": "grammar",
+      "accepted": [
+        "I’m meeting Lan at six tomorrow."
+      ],
+      "options": [
+        "I meeting Lan at six tomorrow.",
+        "I’m meeting Lan at six tomorrow.",
+        "I’m meet Lan at six tomorrow.",
+        "I going meet Lan at six tomorrow."
+      ],
+      "explanation": "Hiện tại tiếp diễn có thể chỉ việc tương lai đã sắp xếp.",
+      "grammarTitle": "Time out",
+      "grammarNote": "S + am/is/are going to + V; S + am/is/are + V-ing + thời gian tương lai."
+    },
+    {
+      "id": "grammar-3-3",
+      "kind": "grammar",
+      "group": "grammar-3",
+      "label": "Unit 3 · Câu 3",
+      "prompt": "___ called you last night? (Hỏi ai đã gọi bạn.)",
+      "answer": "Who",
+      "status": "grammar",
+      "accepted": [
+        "Who"
+      ],
+      "options": [
+        "Who did",
+        "Who does",
+        "Who",
+        "Who was did"
+      ],
+      "explanation": "Who là chủ ngữ của called: không thêm did.",
+      "grammarTitle": "Time out",
+      "grammarNote": "Who/What + động từ chia đúng thì?"
+    },
+    {
+      "id": "grammar-3-4",
+      "kind": "grammar",
+      "group": "grammar-3",
+      "label": "Unit 3 · Câu 4",
+      "prompt": "Bạn đã gọi ai?",
+      "answer": "Who did you call?",
+      "status": "grammar",
+      "accepted": [
+        "Who did you call?"
+      ],
+      "options": [
+        "Who you called?",
+        "Who called you?",
+        "Who did called you?",
+        "Who did you call?"
+      ],
+      "explanation": "Hỏi tân ngữ: Who + did + you + call?",
+      "grammarTitle": "Time out",
+      "grammarNote": "Who/What + động từ chia đúng thì?"
+    },
+    {
+      "id": "grammar-4-1",
+      "kind": "grammar",
+      "group": "grammar-4",
+      "label": "Unit 4 · Câu 1",
+      "prompt": "Have you ever ___ in a plane?",
+      "answer": "flown",
+      "status": "grammar",
+      "accepted": [
+        "flown"
+      ],
+      "options": [
+        "flown",
+        "flew",
+        "fly",
+        "flying"
+      ],
+      "explanation": "Hiện tại hoàn thành: have/has + V3; fly–flew–flown.",
+      "grammarTitle": "Great minds",
+      "grammarNote": "S + have/has + V3; Have/Has + S + ever + V3?; S + have/has never + V3."
+    },
+    {
+      "id": "grammar-4-2",
+      "kind": "grammar",
+      "group": "grammar-4",
+      "label": "Unit 4 · Câu 2",
+      "prompt": "I ___ never been to London.",
+      "answer": "have",
+      "status": "grammar",
+      "accepted": [
+        "have"
+      ],
+      "options": [
+        "am",
+        "have",
+        "did",
+        "was"
+      ],
+      "explanation": "I đi với have; never đứng giữa have và V3.",
+      "grammarTitle": "Great minds",
+      "grammarNote": "S + have/has + V3; Have/Has + S + ever + V3?; S + have/has never + V3."
+    },
+    {
+      "id": "grammar-4-3",
+      "kind": "grammar",
+      "group": "grammar-4",
+      "label": "Unit 4 · Câu 3",
+      "prompt": "Biển cấm gian lận: You ___ cheat.",
+      "answer": "mustn’t",
+      "status": "grammar",
+      "accepted": [
+        "mustn’t"
+      ],
+      "options": [
+        "don’t have to",
+        "doesn’t have to",
+        "mustn’t",
+        "haven’t to"
+      ],
+      "explanation": "Mustn’t = không được phép. Don’t have to = không cần.",
+      "grammarTitle": "Great minds",
+      "grammarNote": "can/must/mustn’t + V; have/has to + V; don’t/doesn’t have to + V."
+    },
+    {
+      "id": "grammar-4-4",
+      "kind": "grammar",
+      "group": "grammar-4",
+      "label": "Unit 4 · Câu 4",
+      "prompt": "Việc tham gia là tùy chọn. You ___ go if you don’t want to.",
+      "answer": "don’t have to",
+      "status": "grammar",
+      "accepted": [
+        "don’t have to"
+      ],
+      "options": [
+        "mustn’t",
+        "can’t",
+        "must",
+        "don’t have to"
+      ],
+      "explanation": "Don’t have to = không bắt buộc.",
+      "grammarTitle": "Great minds",
+      "grammarNote": "can/must/mustn’t + V; have/has to + V; don’t/doesn’t have to + V."
+    },
+    {
+      "id": "grammar-5-1",
+      "kind": "grammar",
+      "group": "grammar-5",
+      "label": "Unit 5 · Câu 1",
+      "prompt": "I was reading when the phone ___.",
+      "answer": "rang",
+      "status": "grammar",
+      "accepted": [
+        "rang"
+      ],
+      "options": [
+        "rang",
+        "ringing",
+        "rings every morning",
+        "was ring"
+      ],
+      "explanation": "Đang đọc làm nền; điện thoại reo xen vào dùng quá khứ đơn rang.",
+      "grammarTitle": "Travel",
+      "grammarNote": "S + was/were + V-ing + when + S + V2/ed; while + S + was/were + V-ing."
+    },
+    {
+      "id": "grammar-5-2",
+      "kind": "grammar",
+      "group": "grammar-5",
+      "label": "Unit 5 · Câu 2",
+      "prompt": "While she ___, he called. (Lúc đó cô ấy đang học.)",
+      "answer": "was studying",
+      "status": "grammar",
+      "accepted": [
+        "was studying"
+      ],
+      "options": [
+        "study",
+        "was studying",
+        "studies every day",
+        "is study"
+      ],
+      "explanation": "Hành động đang diễn ra trong quá khứ: was studying.",
+      "grammarTitle": "Travel",
+      "grammarNote": "S + was/were + V-ing + when + S + V2/ed; while + S + was/were + V-ing."
+    },
+    {
+      "id": "grammar-5-3",
+      "kind": "grammar",
+      "group": "grammar-5",
+      "label": "Unit 5 · Câu 3",
+      "prompt": "I avoid ___ at night.",
+      "answer": "driving",
+      "status": "grammar",
+      "accepted": [
+        "driving"
+      ],
+      "options": [
+        "drive",
+        "to drive",
+        "driving",
+        "to driving"
+      ],
+      "explanation": "Avoid + V-ing.",
+      "grammarTitle": "Travel",
+      "grammarNote": "enjoy/finish/avoid/imagine/don’t mind + V-ing; want/need/decide/hope/choose/would like + to V."
+    },
+    {
+      "id": "grammar-5-4",
+      "kind": "grammar",
+      "group": "grammar-5",
+      "label": "Unit 5 · Câu 4",
+      "prompt": "We decided ___ early.",
+      "answer": "to leave",
+      "status": "grammar",
+      "accepted": [
+        "to leave"
+      ],
+      "options": [
+        "leave",
+        "leaving",
+        "left",
+        "to leave"
+      ],
+      "explanation": "Decide + to V.",
+      "grammarTitle": "Travel",
+      "grammarNote": "enjoy/finish/avoid/imagine/don’t mind + V-ing; want/need/decide/hope/choose/would like + to V."
+    },
+    {
+      "id": "grammar-6-1",
+      "kind": "grammar",
+      "group": "grammar-6",
+      "label": "Unit 6 · Câu 1",
+      "prompt": "I’ve lived here ___ two years.",
+      "answer": "for",
+      "status": "grammar",
+      "accepted": [
+        "for"
+      ],
+      "options": [
+        "for",
+        "since",
+        "at",
+        "during"
+      ],
+      "explanation": "For + khoảng thời gian: two years.",
+      "grammarTitle": "Fitness",
+      "grammarNote": "have/has + V3 + for + khoảng thời gian; ... + since + mốc bắt đầu."
+    },
+    {
+      "id": "grammar-6-2",
+      "kind": "grammar",
+      "group": "grammar-6",
+      "label": "Unit 6 · Câu 2",
+      "prompt": "I’ve known her ___ 2020.",
+      "answer": "since",
+      "status": "grammar",
+      "accepted": [
+        "since"
+      ],
+      "options": [
+        "for",
+        "since",
+        "during",
+        "in"
+      ],
+      "explanation": "Since + mốc bắt đầu: 2020.",
+      "grammarTitle": "Fitness",
+      "grammarNote": "have/has + V3 + for + khoảng thời gian; ... + since + mốc bắt đầu."
+    },
+    {
+      "id": "grammar-6-3",
+      "kind": "grammar",
+      "group": "grammar-6",
+      "label": "Unit 6 · Câu 3",
+      "prompt": "It might ___ tomorrow.",
+      "answer": "rain",
+      "status": "grammar",
+      "accepted": [
+        "rain"
+      ],
+      "options": [
+        "rains",
+        "to rain",
+        "rain",
+        "raining"
+      ],
+      "explanation": "Sau might dùng V nguyên mẫu, không to.",
+      "grammarTitle": "Fitness",
+      "grammarNote": "S + may/might/will + V; may not / might not / won’t + V."
+    },
+    {
+      "id": "grammar-6-4",
+      "kind": "grammar",
+      "group": "grammar-6",
+      "label": "Unit 6 · Câu 4",
+      "prompt": "Chọn dạng đúng sau will.",
+      "answer": "will come",
+      "status": "grammar",
+      "accepted": [
+        "will come"
+      ],
+      "options": [
+        "will comes",
+        "will to come",
+        "will coming",
+        "will come"
+      ],
+      "explanation": "Will + động từ nguyên mẫu: will come.",
+      "grammarTitle": "Fitness",
+      "grammarNote": "S + may/might/will + V; may not / might not / won’t + V."
+    },
+    {
+      "id": "grammar-7-1",
+      "kind": "grammar",
+      "group": "grammar-7",
+      "label": "Unit 7 · Câu 1",
+      "prompt": "I used to ___ to school.",
+      "answer": "walk",
+      "status": "grammar",
+      "accepted": [
+        "walk"
+      ],
+      "options": [
+        "walk",
+        "walked",
+        "walking",
+        "walks"
+      ],
+      "explanation": "Used to + V nguyên mẫu.",
+      "grammarTitle": "Changes",
+      "grammarNote": "S + used to + V; S + didn’t use to + V; Did + S + use to + V?"
+    },
+    {
+      "id": "grammar-7-2",
+      "kind": "grammar",
+      "group": "grammar-7",
+      "label": "Unit 7 · Câu 2",
+      "prompt": "She didn’t ___ live here.",
+      "answer": "use to",
+      "status": "grammar",
+      "accepted": [
+        "use to"
+      ],
+      "options": [
+        "used to",
+        "use to",
+        "uses to",
+        "using to"
+      ],
+      "explanation": "Sau didn’t: use to, bỏ d.",
+      "grammarTitle": "Changes",
+      "grammarNote": "S + used to + V; S + didn’t use to + V; Did + S + use to + V?"
+    },
+    {
+      "id": "grammar-7-3",
+      "kind": "grammar",
+      "group": "grammar-7",
+      "label": "Unit 7 · Câu 3",
+      "prompt": "I study English ___ get a better job.",
+      "answer": "to",
+      "status": "grammar",
+      "accepted": [
+        "to"
+      ],
+      "options": [
+        "because",
+        "so",
+        "to",
+        "for to"
+      ],
+      "explanation": "To + V nói mục đích: để có công việc tốt hơn.",
+      "grammarTitle": "Changes",
+      "grammarNote": "to/in order to + V; because + S + V; so + S + V; so that + S + can/could + V."
+    },
+    {
+      "id": "grammar-7-4",
+      "kind": "grammar",
+      "group": "grammar-7",
+      "label": "Unit 7 · Câu 4",
+      "prompt": "I was tired, ___ I went to bed.",
+      "answer": "so",
+      "status": "grammar",
+      "accepted": [
+        "so"
+      ],
+      "options": [
+        "because",
+        "to",
+        "in order to",
+        "so"
+      ],
+      "explanation": "So nối kết quả: mệt nên đi ngủ.",
+      "grammarTitle": "Changes",
+      "grammarNote": "to/in order to + V; because + S + V; so + S + V; so that + S + can/could + V."
+    },
+    {
+      "id": "grammar-8-1",
+      "kind": "grammar",
+      "group": "grammar-8",
+      "label": "Unit 8 · Câu 1",
+      "prompt": "A teacher is a person ___ helps students learn.",
+      "answer": "who",
+      "status": "grammar",
+      "accepted": [
+        "who"
+      ],
+      "options": [
+        "who",
+        "where",
+        "when",
+        "what"
+      ],
+      "explanation": "Who thay cho người trong mệnh đề quan hệ.",
+      "grammarTitle": "Money",
+      "grammarNote": "người + who/that + ...; vật + which/that + ...; nơi + where + S + V."
+    },
+    {
+      "id": "grammar-8-2",
+      "kind": "grammar",
+      "group": "grammar-8",
+      "label": "Unit 8 · Câu 2",
+      "prompt": "This is the shop ___ I work.",
+      "answer": "where",
+      "status": "grammar",
+      "accepted": [
+        "where"
+      ],
+      "options": [
+        "which",
+        "where",
+        "who",
+        "what"
+      ],
+      "explanation": "Where chỉ nơi chốn; I work ở nơi đó.",
+      "grammarTitle": "Money",
+      "grammarNote": "người + who/that + ...; vật + which/that + ...; nơi + where + S + V."
+    },
+    {
+      "id": "grammar-8-3",
+      "kind": "grammar",
+      "group": "grammar-8",
+      "label": "Unit 8 · Câu 3",
+      "prompt": "Trời nóng quá. It’s ___ hot.",
+      "answer": "too",
+      "status": "grammar",
+      "accepted": [
+        "too"
+      ],
+      "options": [
+        "enough",
+        "many",
+        "too",
+        "much"
+      ],
+      "explanation": "Too + tính từ = quá mức.",
+      "grammarTitle": "Money",
+      "grammarNote": "too/very + adj; adj + enough; enough + N; too many + N số nhiều; too much + N không đếm được."
+    },
+    {
+      "id": "grammar-8-4",
+      "kind": "grammar",
+      "group": "grammar-8",
+      "label": "Unit 8 · Câu 4",
+      "prompt": "Chọn cụm đúng: đủ tiền.",
+      "answer": "enough money",
+      "status": "grammar",
+      "accepted": [
+        "enough money"
+      ],
+      "options": [
+        "money enough",
+        "many money",
+        "enough many money",
+        "enough money"
+      ],
+      "explanation": "Enough đứng trước danh từ; money không đếm được.",
+      "grammarTitle": "Money",
+      "grammarNote": "too/very + adj; adj + enough; enough + N; too many + N số nhiều; too much + N không đếm được."
+    },
+    {
+      "id": "grammar-9-1",
+      "kind": "grammar",
+      "group": "grammar-9",
+      "label": "Unit 9 · Câu 1",
+      "prompt": "Lan is ___ than Mai.",
+      "answer": "taller",
+      "status": "grammar",
+      "accepted": [
+        "taller"
+      ],
+      "options": [
+        "taller",
+        "tallest",
+        "the taller",
+        "more taller"
+      ],
+      "explanation": "So sánh hơn với tall: taller than.",
+      "grammarTitle": "Nature",
+      "grammarNote": "adj ngắn + -er + than; the + adj ngắn + -est; more / the most + adj dài; as + adj + as."
+    },
+    {
+      "id": "grammar-9-2",
+      "kind": "grammar",
+      "group": "grammar-9",
+      "label": "Unit 9 · Câu 2",
+      "prompt": "This is ___ building in town. (cao nhất)",
+      "answer": "the tallest",
+      "status": "grammar",
+      "accepted": [
+        "the tallest"
+      ],
+      "options": [
+        "taller",
+        "the tallest",
+        "tall",
+        "the most tallest"
+      ],
+      "explanation": "So sánh nhất: the tallest.",
+      "grammarTitle": "Nature",
+      "grammarNote": "adj ngắn + -er + than; the + adj ngắn + -est; more / the most + adj dài; as + adj + as."
+    },
+    {
+      "id": "grammar-9-3",
+      "kind": "grammar",
+      "group": "grammar-9",
+      "label": "Unit 9 · Câu 3",
+      "prompt": "I waited for ___ hour.",
+      "answer": "an",
+      "status": "grammar",
+      "accepted": [
+        "an"
+      ],
+      "options": [
+        "a",
+        "the a",
+        "an",
+        "no"
+      ],
+      "explanation": "Hour bắt đầu bằng âm nguyên âm, dùng an.",
+      "grammarTitle": "Nature",
+      "grammarNote": "a/an + N đếm được số ít; the + N xác định; Dogs are friendly."
+    },
+    {
+      "id": "grammar-9-4",
+      "kind": "grammar",
+      "group": "grammar-9",
+      "label": "Unit 9 · Câu 4",
+      "prompt": "I saw a dog. ___ dog was wet.",
+      "answer": "The",
+      "status": "grammar",
+      "accepted": [
+        "The"
+      ],
+      "options": [
+        "A",
+        "An",
+        "No",
+        "The"
+      ],
+      "explanation": "Đã nhắc đến con chó, lần sau dùng the.",
+      "grammarTitle": "Nature",
+      "grammarNote": "a/an + N đếm được số ít; the + N xác định; Dogs are friendly."
+    },
+    {
+      "id": "grammar-10-1",
+      "kind": "grammar",
+      "group": "grammar-10",
+      "label": "Unit 10 · Câu 1",
+      "prompt": "What is your town ___? — It’s quiet.",
+      "answer": "like",
+      "status": "grammar",
+      "accepted": [
+        "like"
+      ],
+      "options": [
+        "like",
+        "likes",
+        "liking",
+        "liked"
+      ],
+      "explanation": "What is ... like? hỏi đặc điểm, không hỏi sở thích.",
+      "grammarTitle": "Society",
+      "grammarNote": "like + N / V-ing; What + be + S + like?"
+    },
+    {
+      "id": "grammar-10-2",
+      "kind": "grammar",
+      "group": "grammar-10",
+      "label": "Unit 10 · Câu 2",
+      "prompt": "Bạn thích làm gì?",
+      "answer": "What do you like doing?",
+      "status": "grammar",
+      "accepted": [
+        "What do you like doing?"
+      ],
+      "options": [
+        "What are you like?",
+        "What do you like doing?",
+        "What you like doing?",
+        "What are you like doing?"
+      ],
+      "explanation": "Hỏi sở thích với động từ like: What do you like doing?",
+      "grammarTitle": "Society",
+      "grammarNote": "like + N / V-ing; What + be + S + like?"
+    },
+    {
+      "id": "grammar-10-3",
+      "kind": "grammar",
+      "group": "grammar-10",
+      "label": "Unit 10 · Câu 3",
+      "prompt": "The room ___ every day. (được dọn)",
+      "answer": "is cleaned",
+      "status": "grammar",
+      "accepted": [
+        "is cleaned"
+      ],
+      "options": [
+        "clean",
+        "cleaning",
+        "is cleaned",
+        "was clean"
+      ],
+      "explanation": "Bị động hiện tại: is + V3.",
+      "grammarTitle": "Society",
+      "grammarNote": "S + am/is/are + V3; S + was/were + V3; thêm by + người làm nếu cần."
+    },
+    {
+      "id": "grammar-10-4",
+      "kind": "grammar",
+      "group": "grammar-10",
+      "label": "Unit 10 · Câu 4",
+      "prompt": "My bike ___ yesterday. (đã bị lấy trộm)",
+      "answer": "was stolen",
+      "status": "grammar",
+      "accepted": [
+        "was stolen"
+      ],
+      "options": [
+        "steal",
+        "is stealing",
+        "was stole",
+        "was stolen"
+      ],
+      "explanation": "Bị động quá khứ: was + stolen (V3).",
+      "grammarTitle": "Society",
+      "grammarNote": "S + am/is/are + V3; S + was/were + V3; thêm by + người làm nếu cần."
+    },
+    {
+      "id": "grammar-11-1",
+      "kind": "grammar",
+      "group": "grammar-11",
+      "label": "Unit 11 · Câu 1",
+      "prompt": "I’ve ___ finished my homework. (vừa mới)",
+      "answer": "just",
+      "status": "grammar",
+      "accepted": [
+        "just"
+      ],
+      "options": [
+        "just",
+        "yet",
+        "since",
+        "for"
+      ],
+      "explanation": "Just đứng giữa have/has và V3, nghĩa là vừa mới.",
+      "grammarTitle": "Technology",
+      "grammarNote": "have/has + just/already + V3; haven’t/hasn’t + V3 + yet; Have/Has + S + V3 + yet?"
+    },
+    {
+      "id": "grammar-11-2",
+      "kind": "grammar",
+      "group": "grammar-11",
+      "label": "Unit 11 · Câu 2",
+      "prompt": "Have you finished ___? (đã xong chưa?)",
+      "answer": "yet",
+      "status": "grammar",
+      "accepted": [
+        "yet"
+      ],
+      "options": [
+        "since",
+        "yet",
+        "for",
+        "never"
+      ],
+      "explanation": "Yet thường đứng cuối câu hỏi hoặc câu phủ định.",
+      "grammarTitle": "Technology",
+      "grammarNote": "have/has + just/already + V3; haven’t/hasn’t + V3 + yet; Have/Has + S + V3 + yet?"
+    },
+    {
+      "id": "grammar-11-3",
+      "kind": "grammar",
+      "group": "grammar-11",
+      "label": "Unit 11 · Câu 3",
+      "prompt": "If it ___, I’ll stay home.",
+      "answer": "rains",
+      "status": "grammar",
+      "accepted": [
+        "rains"
+      ],
+      "options": [
+        "will rain",
+        "would rain",
+        "rains",
+        "raining"
+      ],
+      "explanation": "Điều kiện loại 1: vế if dùng hiện tại đơn.",
+      "grammarTitle": "Technology",
+      "grammarNote": "If/When + S + hiện tại đơn, S + will + V. Có thể dùng may/might/can ở mệnh đề kết quả."
+    },
+    {
+      "id": "grammar-11-4",
+      "kind": "grammar",
+      "group": "grammar-11",
+      "label": "Unit 11 · Câu 4",
+      "prompt": "When she arrives, I ___ you.",
+      "answer": "will call",
+      "status": "grammar",
+      "accepted": [
+        "will call"
+      ],
+      "options": [
+        "would called",
+        "will calling",
+        "called yesterday",
+        "will call"
+      ],
+      "explanation": "When + hiện tại đơn, will + V cho việc tương lai.",
+      "grammarTitle": "Technology",
+      "grammarNote": "If/When + S + hiện tại đơn, S + will + V. Có thể dùng may/might/can ở mệnh đề kết quả."
+    },
+    {
+      "id": "grammar-12-1",
+      "kind": "grammar",
+      "group": "grammar-12",
+      "label": "Unit 12 · Câu 1",
+      "prompt": "Lan said, “I can swim.” → Lan said she ___ swim.",
+      "answer": "could",
+      "status": "grammar",
+      "accepted": [
+        "could"
+      ],
+      "options": [
+        "could",
+        "can to",
+        "could to",
+        "will to"
+      ],
+      "explanation": "Khi lùi thì: can → could.",
+      "grammarTitle": "Fame",
+      "grammarNote": "said (that) + mệnh đề; told + người nghe + (that) + mệnh đề; thường: present → past, will → would, can → could."
+    },
+    {
+      "id": "grammar-12-2",
+      "kind": "grammar",
+      "group": "grammar-12",
+      "label": "Unit 12 · Câu 2",
+      "prompt": "Chọn câu đúng.",
+      "answer": "She told me she was tired.",
+      "status": "grammar",
+      "accepted": [
+        "She told me she was tired."
+      ],
+      "options": [
+        "She said me she was tired.",
+        "She told me she was tired.",
+        "She told she was tired.",
+        "She said to me tired."
+      ],
+      "explanation": "Tell cần người nghe: told me. Không dùng said me.",
+      "grammarTitle": "Fame",
+      "grammarNote": "said (that) + mệnh đề; told + người nghe + (that) + mệnh đề; thường: present → past, will → would, can → could."
+    },
+    {
+      "id": "grammar-12-3",
+      "kind": "grammar",
+      "group": "grammar-12",
+      "label": "Unit 12 · Câu 3",
+      "prompt": "If I ___ more money, I would travel.",
+      "answer": "had",
+      "status": "grammar",
+      "accepted": [
+        "had"
+      ],
+      "options": [
+        "have",
+        "will have",
+        "had",
+        "having"
+      ],
+      "explanation": "Giả định loại 2: If + quá khứ đơn, would + V.",
+      "grammarTitle": "Fame",
+      "grammarNote": "If + S + quá khứ đơn, S + would/could + V; lời khuyên: If I were you, I would + V."
+    },
+    {
+      "id": "grammar-12-4",
+      "kind": "grammar",
+      "group": "grammar-12",
+      "label": "Unit 12 · Câu 4",
+      "prompt": "If I ___ you, I would rest.",
+      "answer": "were",
+      "status": "grammar",
+      "accepted": [
+        "were"
+      ],
+      "options": [
+        "am",
+        "will be",
+        "would be",
+        "were"
+      ],
+      "explanation": "Mẫu khuyên quen thuộc: If I were you, I would + V.",
+      "grammarTitle": "Fame",
+      "grammarNote": "If + S + quá khứ đơn, S + would/could + V; lời khuyên: If I were you, I would + V."
+    }
+  ],
+  "grammar": [
+    {
+      "unit": 1,
+      "name": "Life",
+      "page": 128,
+      "items": [
+        {
+          "title": "Đặt câu hỏi",
+          "use": "Hỏi thông tin hoặc hỏi có/không.",
+          "formula": "Wh- + do/does/did + S + V?; với be: Wh- + be + S?",
+          "example": "Where do you study? = Bạn học ở đâu?",
+          "pitfall": "Does/Did đi với động từ nguyên mẫu: Did she go?, không phải Did she went?."
+        },
+        {
+          "title": "Quá khứ đơn",
+          "use": "Việc đã kết thúc trong quá khứ; thường có yesterday, last..., ...ago.",
+          "formula": "S + V2/ed; S + didn’t + V; Did + S + V?; be: was/were.",
+          "example": "I met Lan yesterday. = Hôm qua tôi gặp Lan.",
+          "pitfall": "Phủ định của be là wasn’t/weren’t. Không dùng didn’t be."
+        }
+      ],
+      "talkTitle": "Bắt chuyện",
+      "talk": "How was your weekend? = Cuối tuần của bạn thế nào?"
+    },
+    {
+      "unit": 2,
+      "name": "Work",
+      "page": 130,
+      "items": [
+        {
+          "title": "Hiện tại đơn và tiếp diễn",
+          "use": "Đơn: thói quen/sự thật. Tiếp diễn: đang xảy ra hoặc tạm thời.",
+          "formula": "Đơn: S + V(s/es), don’t/doesn’t + V. Tiếp diễn: S + am/is/are + V-ing.",
+          "example": "I work here. / I’m working at home today. = Tôi làm ở đây. / Hôm nay tôi đang làm tại nhà.",
+          "pitfall": "He works, nhưng Does he work? Các động từ như know, want thường không dùng dạng tiếp diễn."
+        },
+        {
+          "title": "Tần suất",
+          "use": "Nói việc xảy ra thường xuyên đến mức nào.",
+          "formula": "S + usually/often/never + V; S + be + usually/often/never; once/twice a week.",
+          "example": "She often walks to work. She is never late. = Cô ấy hay đi bộ đi làm và không bao giờ muộn.",
+          "pitfall": "Never đã mang nghĩa phủ định: I never smoke, không dùng I don’t never smoke."
+        }
+      ],
+      "talkTitle": "Sở thích",
+      "talk": "enjoy / don’t mind / can’t stand + V-ing: I enjoy learning English. = Tôi thích học tiếng Anh."
+    },
+    {
+      "unit": 3,
+      "name": "Time out",
+      "page": 132,
+      "items": [
+        {
+          "title": "Kế hoạch tương lai",
+          "use": "Going to: dự định hoặc dự đoán có căn cứ. Tiếp diễn: việc đã sắp xếp, thường rõ giờ/người/địa điểm.",
+          "formula": "S + am/is/are going to + V; S + am/is/are + V-ing + thời gian tương lai.",
+          "example": "I’m meeting Mai at six. = Tôi đã hẹn gặp Mai lúc sáu giờ.",
+          "pitfall": "I’m going to study, không phải I going to study. Với dấu hiệu tương lai, V-ing không nhất thiết có nghĩa là đang làm."
+        },
+        {
+          "title": "Hỏi ai/cái gì thực hiện hành động",
+          "use": "Who/What làm chủ ngữ: không thêm do/does/did.",
+          "formula": "Who/What + động từ chia đúng thì?",
+          "example": "Who called you? = Ai gọi bạn? Who did you call? = Bạn đã gọi ai?",
+          "pitfall": "Xác định ai là người làm hành động trước khi chọn mẫu câu."
+        }
+      ],
+      "talkTitle": "Gọi điện",
+      "talk": "Hello, this is Phong. Can I leave a message? = Phong đây. Tôi có thể để lại lời nhắn không?"
+    },
+    {
+      "unit": 4,
+      "name": "Great minds",
+      "page": 134,
+      "items": [
+        {
+          "title": "Hiện tại hoàn thành: ever / never",
+          "use": "Hỏi hoặc kể trải nghiệm từ trước đến nay, không nêu thời điểm quá khứ cụ thể.",
+          "formula": "S + have/has + V3; Have/Has + S + ever + V3?; S + have/has never + V3.",
+          "example": "Have you ever made a video? = Bạn đã từng làm video chưa?",
+          "pitfall": "Có yesterday/last year chỉ thời gian đã hết thì dùng quá khứ đơn, không dùng hiện tại hoàn thành."
+        },
+        {
+          "title": "Được phép, bắt buộc và không cần",
+          "use": "can = có thể/được phép; must/have to = phải; mustn’t = cấm; don’t have to = không cần.",
+          "formula": "can/must/mustn’t + V; have/has to + V; don’t/doesn’t have to + V.",
+          "example": "You mustn’t cheat. You don’t have to wear a tie. = Cấm gian lận. Bạn không cần đeo cà vạt.",
+          "pitfall": "Mustn’t và don’t have to khác nghĩa. She has to, nhưng She doesn’t have to."
+        }
+      ],
+      "talkTitle": "Khuyên nhủ",
+      "talk": "You should + V; Why don’t you + V? You should take a break. = Bạn nên nghỉ một chút."
+    },
+    {
+      "unit": 5,
+      "name": "Travel",
+      "page": 136,
+      "items": [
+        {
+          "title": "Quá khứ đơn và tiếp diễn",
+          "use": "Tiếp diễn làm nền: đang làm gì tại một lúc trong quá khứ. Đơn: sự việc xảy ra hoặc chen vào.",
+          "formula": "S + was/were + V-ing + when + S + V2/ed; while + S + was/were + V-ing.",
+          "example": "I was walking home when it started to rain. = Tôi đang đi bộ về thì trời bắt đầu mưa.",
+          "pitfall": "Không chọn thì chỉ bằng when/while; phải xem hành động đang diễn ra hay xảy ra xen vào."
+        },
+        {
+          "title": "Động từ đi với to V hay V-ing",
+          "use": "Học thành cụm; động từ đứng trước quyết định dạng theo sau.",
+          "formula": "enjoy/finish/avoid/imagine/don’t mind + V-ing; want/need/decide/hope/choose/would like + to V.",
+          "example": "I enjoy travelling. I want to travel. = Tôi thích đi du lịch. Tôi muốn đi du lịch.",
+          "pitfall": "Avoid doing, không phải avoid to do. Like/love/hate có thể đi với cả hai dạng trong nhiều ngữ cảnh."
+        }
+      ],
+      "talkTitle": "Chỉ đường",
+      "talk": "Go straight on, then take the first right. = Đi thẳng, rồi rẽ phải ở lối đầu tiên."
+    },
+    {
+      "unit": 6,
+      "name": "Fitness",
+      "page": 138,
+      "items": [
+        {
+          "title": "Hiện tại hoàn thành: for / since",
+          "use": "Việc bắt đầu trước đây và còn tiếp tục hoặc còn liên quan hiện tại.",
+          "formula": "have/has + V3 + for + khoảng thời gian; ... + since + mốc bắt đầu.",
+          "example": "I’ve lived here for two years / since 2024. = Tôi sống ở đây được hai năm / từ năm 2024.",
+          "pitfall": "For two years; since Monday. Hỏi độ dài: How long have you ...?"
+        },
+        {
+          "title": "Dự đoán: may / might / will",
+          "use": "May/might: có thể. Will: dự đoán hoặc điều người nói tin sẽ xảy ra.",
+          "formula": "S + may/might/will + V; may not / might not / won’t + V.",
+          "example": "It might rain, so I’ll take an umbrella. = Có thể trời mưa, nên tôi sẽ mang ô.",
+          "pitfall": "Không thêm to, không thêm -s sau các động từ này: She might come, không phải might comes."
+        }
+      ],
+      "talkTitle": "Nói về triệu chứng",
+      "talk": "I feel sick. It hurts when I walk. = Tôi thấy buồn nôn/không khỏe. Tôi đau khi đi bộ."
+    },
+    {
+      "unit": 7,
+      "name": "Changes",
+      "page": 140,
+      "items": [
+        {
+          "title": "Used to",
+          "use": "Thói quen hoặc tình trạng trước kia, nay đã khác.",
+          "formula": "S + used to + V; S + didn’t use to + V; Did + S + use to + V?",
+          "example": "I used to walk to school. = Trước đây tôi thường đi bộ đến trường.",
+          "pitfall": "Sau did/didn’t dùng use to. Không dùng used to cho một việc chỉ xảy ra một lần vào hôm qua."
+        },
+        {
+          "title": "Mục đích, nguyên nhân, kết quả",
+          "use": "to/in order to = để; because = vì; so = nên; so that = để cho.",
+          "formula": "to/in order to + V; because + S + V; so + S + V; so that + S + can/could + V.",
+          "example": "I study to get a job. I was tired, so I rested. = Tôi học để có việc. Tôi mệt nên nghỉ.",
+          "pitfall": "Phân biệt nguyên nhân và kết quả. Ở bài thi cơ bản, tránh nối cùng một cặp mệnh đề bằng because...so..."
+        }
+      ],
+      "talkTitle": "Hỏi thông tin",
+      "talk": "Excuse me, where can I find the library? = Xin lỗi, tôi có thể tìm thư viện ở đâu?"
+    },
+    {
+      "unit": 8,
+      "name": "Money",
+      "page": 142,
+      "items": [
+        {
+          "title": "Mệnh đề quan hệ",
+          "use": "Thêm thông tin để biết đang nói đến người, vật hay nơi nào.",
+          "formula": "người + who/that + ...; vật + which/that + ...; nơi + where + S + V.",
+          "example": "This is the shop where I work. = Đây là cửa hàng nơi tôi làm việc.",
+          "pitfall": "The city which I visited: which làm tân ngữ của visited. The city where I live: where chỉ nơi chốn."
+        },
+        {
+          "title": "Too / very / enough và lượng từ",
+          "use": "too = quá mức; very = rất; enough = đủ; many đi với danh từ đếm được số nhiều, much với không đếm được.",
+          "formula": "too/very + adj; adj + enough; enough + N; too many + N số nhiều; too much + N không đếm được.",
+          "example": "too hot / warm enough / enough money / too many books. = quá nóng / đủ ấm / đủ tiền / quá nhiều sách.",
+          "pitfall": "enough đứng trước danh từ nhưng sau tính từ. Money không đếm được; không dùng many money."
+        }
+      ],
+      "talkTitle": "Mua hàng",
+      "talk": "Can I try this on? Do you have a smaller size? = Tôi thử cái này được không? Có cỡ nhỏ hơn không?"
+    },
+    {
+      "unit": 9,
+      "name": "Nature",
+      "page": 144,
+      "items": [
+        {
+          "title": "So sánh hơn và nhất",
+          "use": "Hơn: so hai đối tượng. Nhất: đứng đầu một nhóm.",
+          "formula": "adj ngắn + -er + than; the + adj ngắn + -est; more / the most + adj dài; as + adj + as.",
+          "example": "This lake is larger than that one. = Hồ này lớn hơn hồ kia.",
+          "pitfall": "good-better-best; bad-worse-worst; big-bigger-biggest. Không ghép more larger hoặc the most largest."
+        },
+        {
+          "title": "A / an / the và không mạo từ",
+          "use": "a/an: một người/vật chưa xác định; the: đã biết hoặc duy nhất; không mạo từ khi nói chung với danh từ số nhiều/không đếm được.",
+          "formula": "a/an + N đếm được số ít; the + N xác định; Dogs are friendly.",
+          "example": "I saw a dog. The dog was wet. = Tôi thấy một con chó. Con chó đó bị ướt.",
+          "pitfall": "A/an theo âm: an hour nhưng a university. Không thêm the trước mọi danh từ."
+        }
+      ],
+      "talkTitle": "Phỏng đoán",
+      "talk": "It could/might be a fox. It can’t be a cat. = Nó có thể là cáo. Nó không thể là mèo."
+    },
+    {
+      "unit": 10,
+      "name": "Society",
+      "page": 146,
+      "items": [
+        {
+          "title": "Hai cách dùng like",
+          "use": "What do you like? hỏi sở thích. What is ... like? yêu cầu miêu tả đặc điểm.",
+          "formula": "like + N / V-ing; What + be + S + like?",
+          "example": "What is your town like? - It’s quiet. = Thị trấn của bạn thế nào? - Nó yên tĩnh.",
+          "pitfall": "Không trả lời What is it like? chỉ bằng Yes, I like it; hãy miêu tả."
+        },
+        {
+          "title": "Bị động hiện tại và quá khứ",
+          "use": "Đặt người/vật chịu tác động lên đầu câu; người làm có thể không quan trọng hoặc chưa rõ.",
+          "formula": "S + am/is/are + V3; S + was/were + V3; thêm by + người làm nếu cần.",
+          "example": "The room is cleaned daily. My bike was stolen. = Phòng được dọn hằng ngày. Xe đạp của tôi đã bị lấy trộm.",
+          "pitfall": "Phải có be và V3. Chọn is/are hay was/were theo thời gian và chủ ngữ."
+        }
+      ],
+      "talkTitle": "Phản ánh vấn đề",
+      "talk": "Excuse me, there’s a problem with my room. = Xin lỗi, phòng của tôi có vấn đề."
+    },
+    {
+      "unit": 11,
+      "name": "Technology",
+      "page": 148,
+      "items": [
+        {
+          "title": "Hiện tại hoàn thành: just / already / yet",
+          "use": "just = vừa mới; already = đã rồi; yet = chưa/đã...chưa, thường cuối câu hỏi hoặc phủ định.",
+          "formula": "have/has + just/already + V3; haven’t/hasn’t + V3 + yet; Have/Has + S + V3 + yet?",
+          "example": "I’ve just sent it. I haven’t received a reply yet. = Tôi vừa gửi. Tôi chưa nhận được hồi âm.",
+          "pitfall": "Just/already thường ở giữa have/has và V3; yet thường cuối câu."
+        },
+        {
+          "title": "Điều kiện có thể xảy ra và when",
+          "use": "If = nếu, còn chưa chắc. When = khi, người nói dự kiến việc sẽ xảy ra.",
+          "formula": "If/When + S + hiện tại đơn, S + will + V. Có thể dùng may/might/can ở mệnh đề kết quả.",
+          "example": "If it rains, we’ll stay home. = Nếu trời mưa, chúng tôi sẽ ở nhà.",
+          "pitfall": "Trong mẫu điều kiện tương lai cơ bản, không dùng will ở mệnh đề if/when: when she arrives, không phải when she will arrive."
+        }
+      ],
+      "talkTitle": "Nêu quan điểm",
+      "talk": "In my opinion, ... / I’m not sure I agree. = Theo tôi,... / Tôi chưa chắc mình đồng ý."
+    },
+    {
+      "unit": 12,
+      "name": "Fame",
+      "page": 150,
+      "items": [
+        {
+          "title": "Câu tường thuật",
+          "use": "Kể lại lời người khác; thường đổi đại từ và lùi thì khi thuật lại một lời nói trong quá khứ.",
+          "formula": "said (that) + mệnh đề; told + người nghe + (that) + mệnh đề; thường: present → past, will → would, can → could.",
+          "example": "“I can swim,” Lan said. → Lan said she could swim. = Lan nói cô ấy biết bơi.",
+          "pitfall": "Tell cần tân ngữ chỉ người: told me. Không dùng said me. Việc lùi thì còn phụ thuộc ngữ cảnh, không phải lúc nào cũng bắt buộc."
+        },
+        {
+          "title": "Điều kiện giả định loại 2",
+          "use": "Tưởng tượng điều khó xảy ra hoặc trái hiện tại/tương lai.",
+          "formula": "If + S + quá khứ đơn, S + would/could + V; lời khuyên: If I were you, I would + V.",
+          "example": "If I had a car, I would drive to work. = Nếu có ô tô, tôi sẽ lái đi làm.",
+          "pitfall": "Quá khứ trong mệnh đề if ở đây diễn tả giả định, không nhất thiết là thời gian quá khứ. Không dùng would ở cả hai vế."
+        }
+      ],
+      "talkTitle": "Nhờ giúp và đề nghị giúp",
+      "talk": "Could you open the door? / Shall I help you? = Bạn mở cửa giúp tôi nhé? / Để tôi giúp bạn nhé?"
+    }
+  ],
+  "pending": [
+    {
+      "label": "Bài 10 · Câu 5",
+      "answer": "June 11 / the e",
+      "reason": "Ghi chú bị dở ở “the e”. Giữ để tra cứu, chưa đưa vào câu luyện chấm tự động."
+    },
+    {
+      "label": "3. Jobs (Nanny & Firefighter) · Câu 5",
+      "answer": "False",
+      "reason": "Mệnh đề bị thiếu: “Only a few people…”. Cần đề gốc để biết đầy đủ ý."
+    }
+  ],
+  "sourceNote": "Câu luyện ghi nhớ được biên soạn từ chuẩn ta3.docx và ảnh đáp án; không phải nguyên bản đề nghe. Chỉ nhóm Jessica và Directions đã đối chiếu Unit7TA3.zip. Ngữ pháp theo Speakout Pre-intermediate, 2nd edition, Language Bank trang 128–150."
+}

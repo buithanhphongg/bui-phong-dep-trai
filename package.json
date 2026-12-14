@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "test:ta3": "node --test tests/ta3.test.mjs",
     "build": "tsc && vite build",
     "preview": "vite preview"
   },
