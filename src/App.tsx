@@ -2,6 +2,7 @@ import React, { useState, useEffect, useMemo, useCallback } from 'react';
 import { SUBJECTS } from './data/subjects';
 import { QuizQuestion, AnswerRecord } from './types';
 import { TA3Study } from './features/ta3/TA3Study';
+import { KoiStudy } from './features/koi/KoiStudy';
 import {
   BookOpen,
   CheckCircle2,
@@ -181,7 +182,7 @@ export const App: React.FC = () => {
     [activeSubject.id]
   );
 
-  const handleTA3Answer = (id: string, isCorrect: boolean) => {
+  const handleStudyAnswer = (id: string, isCorrect: boolean) => {
     updateActiveAnswers((previous) => ({ ...previous, [id]: { selectedIndex: -1, isCorrect } }));
     updateActiveWrongIds((previous) => isCorrect ? previous.filter((item) => item !== id) : previous.includes(id) ? previous : [...previous, id]);
   };
@@ -412,7 +413,7 @@ export const App: React.FC = () => {
 
   // Keyboard shortcuts (A/B/C/D or 1/2/3/4, ArrowLeft/ArrowRight, Enter)
   useEffect(() => {
-    if (activeSubjectId === 'ta3' || studyMode !== 'quiz' || !currentQuestion) return;
+    if (activeSubjectId === 'ta3' || activeSubjectId === 'koi' || studyMode !== 'quiz' || !currentQuestion) return;
 
     const onKeyDown = (e: KeyboardEvent) => {
       if (e.target instanceof HTMLInputElement || e.target instanceof HTMLTextAreaElement) return;
@@ -498,7 +499,7 @@ export const App: React.FC = () => {
 
           {/* Global Controls */}
           <div style={{ display: 'flex', alignItems: 'center', gap: '8px', flexWrap: 'wrap' }}>
-            {activeSubjectId !== 'ta3' && <div
+            {activeSubjectId !== 'ta3' && activeSubjectId !== 'koi' && <div
               style={{
                 display: 'inline-flex',
                 background: 'var(--bg-subtle)',
@@ -614,7 +615,8 @@ export const App: React.FC = () => {
           </div>
         </div>
 
-        {activeSubjectId === 'ta3' ? <TA3Study answers={answers} onAnswer={handleTA3Answer} /> : <>
+        {activeSubjectId === 'koi' ? <KoiStudy answers={answers} onAnswer={handleStudyAnswer} /> :
+          activeSubjectId === 'ta3' ? <TA3Study answers={answers} onAnswer={handleStudyAnswer} /> : <>
         {/* Mobile Compact Chapter Selector (Visible <= 820px) */}
         <div className="mobile-chapter-bar">
           <div style={{ display: 'flex', gap: '8px', alignItems: 'center' }}>
@@ -1309,7 +1311,7 @@ export const App: React.FC = () => {
       </div>
 
       {/* Mobile Question Palette Drawer */}
-      {activeSubjectId !== 'ta3' && showMobilePalette && studyMode === 'quiz' && (
+      {activeSubjectId !== 'ta3' && activeSubjectId !== 'koi' && showMobilePalette && studyMode === 'quiz' && (
         <div className="mobile-drawer-overlay" onClick={() => setShowMobilePalette(false)}>
           <div className="mobile-drawer-card" onClick={(e) => e.stopPropagation()}>
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '12px' }}>

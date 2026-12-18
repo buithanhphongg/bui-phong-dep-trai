@@ -1,0 +1,73 @@
+.koi {
+  --tea: #235646;
+  --tea-soft: #edf4ef;
+  --tea-line: #bfd4c9;
+  grid-column: 1 / -1;
+  min-width: 0;
+  color: var(--text-primary);
+}
+[data-theme="dark"] .koi { --tea: #9bd6b9; --tea-soft: #1a302b; --tea-line: #3d6256; }
+.koi h2, .koi h3 { line-height: 1.25; letter-spacing: -.025em; }
+.koi h2 { font-size: clamp(26px, 4vw, 36px); }
+.koi h3 { font-size: clamp(20px, 3vw, 26px); }
+.koi p { color: var(--text-secondary); margin: 9px 0 16px; }
+.koi button, .koi input, .koi textarea, .koi select { font: inherit; }
+.koi button { cursor: pointer; }
+.koi button:disabled { opacity: .55; cursor: default; }
+.koi :focus-visible { outline: 3px solid var(--primary); outline-offset: 3px; }
+.koi-lock, .koi-panel {
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: var(--bg-card);
+  padding: clamp(20px, 4vw, 38px);
+}
+.koi-lock { width: min(100%, 440px); justify-self: center; margin: 18px 0 32px; border-top: 4px solid var(--tea); }
+.koi-lock-mark { color: var(--tea); background: var(--tea-soft); border-radius: 12px; display: inline-flex; padding: 12px; margin-bottom: 17px; }
+.koi label { display: block; font-size: 14px; font-weight: 650; }
+.koi input, .koi textarea, .koi select {
+  display: block; width: 100%; max-width: 100%; margin: 6px 0 14px; padding: 11px 12px;
+  font-size: 16px; color: var(--text-primary); background: var(--bg-card); border: 1px solid var(--border-strong); border-radius: 8px;
+}
+.koi textarea { resize: vertical; }
+.koi input[type="password"] { letter-spacing: .28em; }
+.koi #koi-error { color: var(--danger); }
+.koi-action, .koi-secondary, .koi-link {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px;
+  font-weight: 650 !important; border-radius: 9px; padding: 9px 16px;
+}
+.koi-action { background: var(--tea); border: 1px solid var(--tea); color: white; }
+[data-theme="dark"] .koi-action { color: #11281f; }
+.koi-secondary { background: var(--bg-card); border: 1px solid var(--border-strong); color: var(--text-primary); }
+.koi-link { background: transparent; border: 0; color: var(--tea); padding: 7px 2px; font-size: 14px !important; }
+.koi-study { width: min(100%, 800px); justify-self: center; padding-bottom: 30px; }
+.koi-heading, .koi-meta { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.koi-heading { margin: 8px 0 18px; }
+.koi .koi-caption { color: var(--tea); font-weight: 700; font-size: 15px; margin: 0 0 4px; }
+.koi-tabs { display: flex; flex-wrap: wrap; gap: 3px 8px; border-bottom: 1px solid var(--border); margin: 0 0 16px; }
+.koi-tabs button { padding: 8px 8px 10px; font-size: 14px; min-height: 44px; border: 0; border-bottom: 3px solid transparent; background: none; color: var(--text-secondary); }
+.koi-tabs button[aria-pressed="true"] { color: var(--tea); border-bottom-color: var(--tea); font-weight: 700; }
+.koi-selects { display: grid; grid-template-columns: 3fr 2fr; gap: 15px; }
+.koi-selects label { min-width: 0; }
+.koi-buttons { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 7px; }
+.koi-meta { color: var(--text-muted); font-size: 14px; }
+.koi-meta button { flex-shrink: 0; }
+.koi progress { display: block; height: 6px; width: 100%; margin: 3px 0 22px; accent-color: var(--tea); }
+.koi-prompt { margin-bottom: 20px; }
+.koi-feedback { border-left: 3px solid var(--tea); background: var(--tea-soft); border-radius: 5px; padding: 16px; margin-top: 18px; }
+.koi-feedback li { margin: 7px 0 0 18px; }
+.koi .koi-foot { font-size: 13px; color: var(--text-secondary); }
+.koi table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; margin-bottom: 12px; }
+.koi caption { text-align: left; padding: 4px 0 9px; }
+.koi th, .koi td { padding: 9px 6px; text-align: center; border-bottom: 1px solid var(--border); }
+.koi th:first-child { text-align: left; }
+.koi thead { background: var(--tea-soft); color: var(--tea); }
+.koi details { border-top: 1px solid var(--border); }
+.koi summary { padding: 13px 0; cursor: pointer; font-weight: 600; }
+@media (max-width: 520px) {
+  .koi-selects { grid-template-columns: 1fr; gap: 0; }
+  .koi-tabs { gap: 3px; }
+  .koi-tabs button { font-size: 12px; padding-inline: 5px; }
+  .koi-lock { margin-top: 2px; }
+  .koi-panel { padding: 17px; }
+  .koi-buttons > button { flex-grow: 1; }
+}

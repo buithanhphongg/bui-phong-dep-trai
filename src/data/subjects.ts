@@ -24,5 +24,12 @@ export const SUBJECTS: SubjectItem[] = [
     name: 'TA3 · Tiếng Anh 3',
     icon: '🇬🇧',
     bank: ta3Bank
+  },
+  {
+    id: 'koi',
+    shortName: 'KOI',
+    name: 'KOI Thé',
+    icon: '🔒',
+    bank: { title: 'KOI Thé', total: 75, chapters: [], questions: [] }
   }
 ];
