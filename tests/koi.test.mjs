@@ -6,7 +6,7 @@ import ts from 'typescript';
 
 const src = readFileSync(new URL('../src/features/koi/study.ts', import.meta.url), 'utf8');
 const js = ts.transpileModule(src, { compilerOptions: { target: ts.ScriptTarget.ES2020, module: ts.ModuleKind.ES2020 } }).outputText;
-const { unlock, matchesValue, makeRound } = await import('data:text/javascript;base64,' + Buffer.from(js).toString('base64'));
+const { unlock, choiceOrder, makeRound } = await import('data:text/javascript;base64,' + Buffer.from(js).toString('base64'));
 const envelope = JSON.parse(readFileSync(new URL('../src/features/koi/bank.enc.json', import.meta.url), 'utf8'));
 
 test('Shipping envelope contains only cipher parameters and authenticated ciphertext', () => {
@@ -27,11 +27,16 @@ test('Browser decryptor preserves a leading zero and rejects wrong PIN or change
   data[0] ^= 1;
   await assert.rejects(unlock(pin, { ...file, data: data.toString('base64') }));
 });
-test('Numeric answers allow the expected unit but reject a wrong unit, second number or partial match', () => {
-  const card = { value: 17, unit: 'g' };
-  for (const s of ['17', ' 17 GR ', '17,0 gam']) assert.equal(matchesValue(card,s), true);
-  for (const s of ['', '1', '17 ml', '17 19', 'năm 17', '117']) assert.equal(matchesValue(card,s), false);
-  assert.equal(matchesValue({ value: 17, unit: 'năm' }, 'năm 17'), true);
+test('Shuffling keeps four choices and associates the key with its text even when it moves', t => {
+  t.mock.method(Math, 'random', () => 0);
+  const card = { options: ['17 g', '12 g', '20 g', '25 g'] };
+  assert.deepEqual(choiceOrder(card), [
+    { text: '12 g', correct: false },
+    { text: '20 g', correct: false },
+    { text: '25 g', correct: false },
+    { text: '17 g', correct: true }
+  ]);
+  assert.deepEqual(card.options, ['17 g', '12 g', '20 g', '25 g']);
 });
 test('Round prioritizes misses then new cards without repeats or changing the source', () => {
   const cards = ['a','b','c'].map(id => ({ id }));

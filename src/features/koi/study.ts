@@ -4,6 +4,7 @@ export interface Card {
   prompt: string;
   points: string[];
   source: string;
+  options: [string, string, string, string];
   value?: number;
   unit?: 'g' | 'ml' | '%' | 'năm';
 }
@@ -27,20 +28,21 @@ export async function unlock(pin: string, file: Envelope): Promise<Bank> {
   return JSON.parse(new TextDecoder().decode(plain));
 }
 
-export function matchesValue(card: Card, answer: string) {
-  const text = answer.trim().toLowerCase();
-  const match = /^(\d+(?:[.,]\d+)?)\s*(.*)$/u.exec(card.unit === 'năm' ? text.replace(/^năm\s+/u, '') : text);
-  if (!match || card.value === undefined || !card.unit) return false;
-  const units = { g: ['g', 'gr', 'gam', 'gram'], ml: ['ml', 'mililit'], '%': ['%', 'phần trăm'], 'năm': ['năm'] };
-  return Number(match[1].replace(',', '.')) === card.value && (!match[2] || units[card.unit].includes(match[2]));
-}
-
-export function makeRound(cards: Card[], progress: Record<string, { isCorrect: boolean }>, limit: number) {
-  const mixed = [...cards];
+function shuffled<T>(items: readonly T[]) {
+  const mixed = [...items];
   for (let i = mixed.length - 1; i > 0; i--) {
     const j = Math.floor(Math.random() * (i + 1));
     [mixed[i], mixed[j]] = [mixed[j], mixed[i]];
   }
+  return mixed;
+}
+
+export function choiceOrder(card: Card) {
+  // Option 0 in the bank is the key. Keep its identity when moving the labels.
+  return shuffled(card.options.map((text, index) => ({ text, correct: index === 0 })));
+}
+
+export function makeRound(cards: Card[], progress: Record<string, { isCorrect: boolean }>, limit: number) {
   const rank = (card: Card) => progress[card.id] === undefined ? 1 : progress[card.id].isCorrect ? 2 : 0;
-  return mixed.sort((a, b) => rank(a) - rank(b)).slice(0, limit);
+  return shuffled(cards).sort((a, b) => rank(a) - rank(b)).slice(0, limit);
 }

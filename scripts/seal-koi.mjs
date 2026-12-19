@@ -8,6 +8,14 @@ if (!/^\d{6}$/.test(pin)) throw new Error('Expected a six-digit PIN on stdin.');
 const plain = readFileSync(process.argv[2]);
 const { cards, checks, table } = JSON.parse(plain);
 if (!cards?.length || !checks || !table) throw new Error('Invalid study bank.');
+for (const card of cards) {
+  const options = card.options;
+  if (!Array.isArray(options) || options.length !== 4 ||
+    options.some(option => typeof option !== 'string' || !option.trim()) ||
+    new Set(options.map(option => option.trim().toLowerCase())).size !== 4) {
+    throw new Error(`Expected four distinct choices for ${card.id}.`);
+  }
+}
 const salt = randomBytes(16);
 const iv = randomBytes(12);
 const rounds = 600000;

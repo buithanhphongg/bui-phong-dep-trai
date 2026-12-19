@@ -1,7 +1,7 @@
 import { FormEvent, useState } from 'react';
-import { ArrowRight, Check, LockKeyhole, RotateCcw } from 'lucide-react';
+import { ArrowRight, LockKeyhole, RotateCcw } from 'lucide-react';
 import type { AnswerRecord } from '../../types';
-import { Bank, Card, Envelope, makeRound, matchesValue, unlock } from './study';
+import { Bank, Card, Envelope, choiceOrder, makeRound, unlock } from './study';
 import './koi.css';
 
 interface StudyProps {
@@ -75,10 +75,6 @@ function Practice({ bank, answers, onAnswer, lock }: StudyProps & { bank: Bank; 
     setMarks([]);
   }
   function leaveRound() { setQueue([]); setMarks([]); }
-  function record(correct: boolean) {
-    onAnswer(current.id, correct);
-    setMarks(old => [...old, correct]);
-  }
 
   return <main className="koi koi-study">
     <header className="koi-heading">
@@ -90,23 +86,26 @@ function Practice({ bank, answers, onAnswer, lock }: StudyProps & { bank: Bank; 
         <div className="koi-meta"><span>Câu {marks.length + 1} / {queue.length} · {current.group}</span>
           <button className="koi-link" onClick={leaveRound}>Về chọn bài</button></div>
         <progress aria-label="Tiến độ lượt ôn" value={marks.length} max={queue.length} />
-        <Question key={current.id} card={current} record={record} last={marks.length + 1 === queue.length} />
+        <Question key={current.id} card={current}
+          grade={correct => onAnswer(current.id, correct)}
+          advance={correct => setMarks(old => [...old, correct])}
+          last={marks.length + 1 === queue.length} />
       </div> : <section className="koi-panel">
-        <h3>Xong lượt ôn</h3><p>Bạn đã nhớ <strong>{marks.filter(Boolean).length}/{queue.length}</strong> câu trong lượt này.</p>
+        <h3>Xong lượt ôn</h3><p>Bạn trả lời đúng <strong>{marks.filter(Boolean).length}/{queue.length}</strong> câu trong lượt này.</p>
         <div className="koi-buttons">
           {marks.includes(false) && <button className="koi-action" onClick={() => start(queue.filter((_, i) => !marks[i]), queue.length)}>
-            <RotateCcw size={16} /> Ôn lại {marks.filter(v => !v).length} câu chưa nhớ</button>}
+            <RotateCcw size={16} /> Ôn lại {marks.filter(v => !v).length} câu sai</button>}
           <button className="koi-secondary" onClick={leaveRound}>Chọn lượt mới</button>
         </div>
       </section>}
     </> : <>
       <nav className="koi-tabs" aria-label="Nội dung KOI Thé">
-        {[['practice','Luyện hỏi – đáp'],['memo','Tra định lượng'],['check','Hỏi lại quản lý']].map(([id,label]) =>
+        {[['practice','Luyện trắc nghiệm'],['memo','Tra định lượng'],['check','Hỏi lại quản lý']].map(([id,label]) =>
           <button key={id} aria-pressed={tab === id} onClick={() => setTab(id)}>{label}</button>)}
       </nav>
       {tab === 'practice' && <section className="koi-panel">
         <h3>Bạn muốn ôn phần nào?</h3>
-        <p>Câu định lượng được chấm theo số bạn nhập. Với câu vấn đáp, hãy thử nói thành lời rồi gõ các ý chính.</p>
+        <p>Chọn một đáp án A, B, C hoặc D. Web chấm ngay và giải thích sau mỗi câu.</p>
         <div className="koi-selects">
           <label>Chủ đề<select value={topic} onChange={e => setTopic(e.target.value)}>
             <option value="">Tất cả chủ đề ({bank.cards.length} câu)</option>
@@ -118,7 +117,7 @@ function Practice({ bank, answers, onAnswer, lock }: StudyProps & { bank: Bank; 
         </div>
         <div className="koi-buttons">
           <button className="koi-action" onClick={() => start(selected, limit)}>Bắt đầu {Math.min(limit, selected.length)} câu <ArrowRight size={17}/></button>
-          {retry.length > 0 && <button className="koi-secondary" onClick={() => start(retry, retry.length)}>Ôn {retry.length} câu chưa nhớ</button>}
+          {retry.length > 0 && <button className="koi-secondary" onClick={() => start(retry, retry.length)}>Ôn {retry.length} câu sai</button>}
         </div>
       </section>}
       {tab === 'memo' && <section className="koi-panel">
@@ -151,33 +150,45 @@ function QuantityTable({ bank }: { bank: Bank }) {
   </>;
 }
 
-function Question({ card, record, last }: { card: Card; record: (correct: boolean) => void; last: boolean }) {
-  const [input, setInput] = useState('');
-  const [shown, setShown] = useState(false);
-  const [skipped, setSkipped] = useState(false);
-  const numeric = card.value !== undefined;
-  const right = !skipped && matchesValue(card, input);
-  function submit(event: FormEvent) { event.preventDefault(); if (input.trim()) setShown(true); }
+interface QuestionProps {
+  card: Card;
+  grade: (correct: boolean) => void;
+  advance: (correct: boolean) => void;
+  last: boolean;
+}
+
+function Question({ card, grade, advance, last }: QuestionProps) {
+  const [options] = useState(() => choiceOrder(card));
+  const [selected, setSelected] = useState<number | null>(null);
+  const labels = ['A', 'B', 'C', 'D'];
+  const correctIndex = options.findIndex(option => option.correct);
+  const answered = selected !== null;
+  const correct = selected === correctIndex;
+
+  function choose(index: number) {
+    if (answered) return;
+    setSelected(index);
+    grade(options[index].correct);
+  }
+
   return <>
-    <h3 className="koi-prompt">{card.prompt}</h3>
-    <form onSubmit={submit}>
-      <label htmlFor="koi-answer">{numeric ? `Đáp số (${card.unit})` : 'Câu trả lời của bạn'}</label>
-      {numeric ? <input id="koi-answer" autoComplete="off" inputMode="numeric" value={input} readOnly={shown} onChange={e => setInput(e.target.value)} /> :
-        <textarea id="koi-answer" rows={3} value={input} readOnly={shown} onChange={e => setInput(e.target.value)} />}
-      {!shown && <div className="koi-buttons">
-        <button className="koi-action" disabled={!input.trim()}>{numeric ? 'Chấm đáp số' : 'Đối chiếu ý trả lời'}</button>
-        <button type="button" className="koi-secondary" onClick={() => { setSkipped(true); setShown(true); }}>Chưa nhớ</button>
-      </div>}
-    </form>
-    {shown && <div className="koi-feedback" aria-live="polite">
-      <h4>{skipped ? 'Xem lại để nhớ' : numeric ? right ? 'Đúng định lượng' : 'Kiểm tra lại đáp số' : 'Bạn đã nêu đủ các ý này chưa?'}</h4>
+    <h3 className="koi-prompt" id="koi-prompt">{card.prompt}</h3>
+    <div className="koi-options" role="group" aria-labelledby="koi-prompt">
+      {options.map(({ text, correct: isKey }, index) => {
+        const status = answered ? (isKey ? 'correct' : selected === index ? 'wrong' : '') : '';
+        return <button key={text} type="button" className={`option-btn ${status}`}
+          aria-disabled={answered} aria-pressed={selected === index} onClick={() => choose(index)}>
+          <span className="option-badge">{labels[index]}</span><span>{text}</span>
+        </button>;
+      })}
+    </div>
+    {answered && <div className="koi-feedback">
+      <h4 role="status">{correct ? 'Bạn chọn đúng!' : `Bạn chọn ${labels[selected]}. Đáp án đúng là ${labels[correctIndex]}.`}</h4>
       <ul>{card.points.map(point => <li key={point}>{point}</li>)}</ul>
       <p className="koi-foot">{card.source}</p>
       <div className="koi-buttons">
-        {numeric || skipped ? <button className="koi-action" onClick={() => record(numeric && right)}>
-          {last ? 'Xem kết quả' : 'Câu tiếp theo'} <ArrowRight size={16} /></button> : <>
-          <button className="koi-action" onClick={() => record(true)}><Check size={16} /> Đủ ý</button>
-          <button className="koi-secondary" onClick={() => record(false)}>Còn thiếu ý · ôn lại</button></>}
+        <button className="koi-action" onClick={() => advance(correct)}>
+          {last ? 'Xem kết quả' : 'Câu tiếp theo'} <ArrowRight size={16} /></button>
       </div>
     </div>}
   </>;

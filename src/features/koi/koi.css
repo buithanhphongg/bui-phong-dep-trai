@@ -53,6 +53,12 @@
 .koi-meta button { flex-shrink: 0; }
 .koi progress { display: block; height: 6px; width: 100%; margin: 3px 0 22px; accent-color: var(--tea); }
 .koi-prompt { margin-bottom: 20px; }
+.koi-options { display: grid; gap: 9px; }
+.koi .option-btn { align-items: center; padding: 10px 13px; min-height: 48px; gap: 12px; line-height: 1.45; }
+.koi .option-btn[aria-disabled="true"] { cursor: default; transform: none; }
+.koi .option-btn[aria-disabled="true"]:not(.correct):not(.wrong) { background: var(--bg-card); border-color: var(--border); }
+.koi .option-btn.correct[aria-disabled="true"] { background: var(--success-bg); border-color: var(--success-border); }
+.koi .option-btn.wrong[aria-disabled="true"] { background: var(--danger-bg); border-color: var(--danger-border); }
 .koi-feedback { border-left: 3px solid var(--tea); background: var(--tea-soft); border-radius: 5px; padding: 16px; margin-top: 18px; }
 .koi-feedback li { margin: 7px 0 0 18px; }
 .koi .koi-foot { font-size: 13px; color: var(--text-secondary); }
